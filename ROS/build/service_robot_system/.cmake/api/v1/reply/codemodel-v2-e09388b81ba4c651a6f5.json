@@ -1,0 +1,294 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-23af25e6f55cbc208d54.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						19,
+						20,
+						21,
+						22
+					]
+				},
+				{
+					"build" : "service_robot_system__py",
+					"jsonFile" : "directory-service_robot_system__py-e5ddfb14feb8bc020646.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/ros2/ROS/build/service_robot_system/service_robot_system__py",
+					"targetIndexes" : 
+					[
+						6
+					]
+				},
+				{
+					"build" : "service_robot_system__rs",
+					"jsonFile" : "directory-service_robot_system__rs-23ef6f4d386585f0e7c2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/ros2/ROS/build/service_robot_system/service_robot_system__rs",
+					"targetIndexes" : 
+					[
+						18
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2
+					],
+					"name" : "service_robot_system",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20,
+						21,
+						22
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_service_robot_system_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_service_robot_system_egg-0dc813d8f928283406f6.json",
+					"name" : "ament_cmake_python_build_service_robot_system_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_service_robot_system::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_service_robot_system-692472784b7a3866e933.json",
+					"name" : "ament_cmake_python_copy_service_robot_system",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "navigation_controller_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-navigation_controller_node-ee3df1fac0638898f1b3.json",
+					"name" : "navigation_controller_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "object_detector_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-object_detector_node-e044c05bd906a767a955.json",
+					"name" : "object_detector_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "service_robot_system::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-service_robot_system-b2db04f060d085256df0.json",
+					"name" : "service_robot_system",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "service_robot_system__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-service_robot_system__cpp-10dbbc9959a0d7b74d36.json",
+					"name" : "service_robot_system__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "service_robot_system__py::@5fa10b39e94734951323",
+					"jsonFile" : "target-service_robot_system__py-7966dab6b59b35703f33.json",
+					"name" : "service_robot_system__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "service_robot_system__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-service_robot_system__rosidl_generator_c-680c3116685a6d364874.json",
+					"name" : "service_robot_system__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "service_robot_system__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-service_robot_system__rosidl_generator_py-ea22ed43d6380bf9698d.json",
+					"name" : "service_robot_system__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "service_robot_system__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-service_robot_system__rosidl_typesupport_c-7b215e8b225569d21d99.json",
+					"name" : "service_robot_system__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "service_robot_system__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-service_robot_system__rosidl_typesupport_c__pyext-4d080d97af2aac876654.json",
+					"name" : "service_robot_system__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "service_robot_system__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-service_robot_system__rosidl_typesupport_cpp-4c8a962623870f4c4f65.json",
+					"name" : "service_robot_system__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "service_robot_system__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-service_robot_system__rosidl_typesupport_fastrtps_c-cc4fdd6267a184a56c7e.json",
+					"name" : "service_robot_system__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "service_robot_system__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-service_robot_system__rosidl_typesupport_fastrtps_c__pyext-793fbcfd8dec3bebfa15.json",
+					"name" : "service_robot_system__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "service_robot_system__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-service_robot_system__rosidl_typesupport_fastrtps_cpp-3995d28d7f8fa2c90728.json",
+					"name" : "service_robot_system__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "service_robot_system__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-service_robot_system__rosidl_typesupport_introspection_c-e44e845e6c06feb82385.json",
+					"name" : "service_robot_system__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "service_robot_system__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-service_robot_system__rosidl_typesupport_introspection_c__pyext-d16e44fedf552c257fb5.json",
+					"name" : "service_robot_system__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "service_robot_system__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-service_robot_system__rosidl_typesupport_introspection_cpp-e4fdaf50c60cdb2f7c0b.json",
+					"name" : "service_robot_system__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 2,
+					"id" : "service_robot_system__rs::@798f61b90b0410379a9c",
+					"jsonFile" : "target-service_robot_system__rs-0811839ad098657b59fc.json",
+					"name" : "service_robot_system__rs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "service_robot_system_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-service_robot_system_uninstall-327151011016ce2c791d.json",
+					"name" : "service_robot_system_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "task_executor_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-task_executor_node-de21a375d7ca4712f48c.json",
+					"name" : "task_executor_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "task_scheduler_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-task_scheduler_node-8b3e514b0220a8641ebb.json",
+					"name" : "task_scheduler_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-eb9943878683b1d62248.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/ros2/ROS/build/service_robot_system",
+		"source" : "/home/ros2/ROS/src/service_robot_system"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

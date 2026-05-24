@@ -1,0 +1,10 @@
+# 任务名称
+string task_name
+---
+# 结果
+bool success
+string message
+---
+# 反馈
+float32 progress_percent
+string current_step

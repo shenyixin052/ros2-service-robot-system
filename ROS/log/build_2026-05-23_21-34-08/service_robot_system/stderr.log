@@ -1,0 +1,79 @@
+/home/ros2/ROS/src/service_robot_system/src/navigation_controller_node.cpp: In member function ‘void service_robot_system::NavigationControllerNode::execute_navigation(std::shared_ptr<rclcpp_action::ServerGoalHandle<service_robot_system::action::NavigateToPose> >)’:
+/home/ros2/ROS/src/service_robot_system/src/navigation_controller_node.cpp:92:98: error: no match for ‘operator=’ (operand types are ‘rclcpp_action::Client<nav2_msgs::action::NavigateToPose>::GoalResponseCallback’ {aka ‘std::function<void(std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> >)>’} and ‘std::_Bind_helper<false, void (service_robot_system::NavigationControllerNode::*)(std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> > >), service_robot_system::NavigationControllerNode*, const std::_Placeholder<1>&>::type’)
+   92 |     std::bind(&NavigationControllerNode::nav2_goal_response_callback, this, std::placeholders::_1);
+      |                                                                                                  ^
+In file included from /usr/include/c++/11/functional:59,
+                 from /usr/include/c++/11/pstl/glue_algorithm_defs.h:13,
+                 from /usr/include/c++/11/algorithm:74,
+                 from /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/detail/list_parameters_result__struct.hpp:8,
+                 from /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/list_parameters_result.hpp:7,
+                 from /opt/ros/humble/include/rclcpp_lifecycle/rclcpp_lifecycle/lifecycle_node.hpp:50,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/navigation_controller_node.hpp:4,
+                 from /home/ros2/ROS/src/service_robot_system/src/navigation_controller_node.cpp:1:
+/usr/include/c++/11/bits/std_function.h:530:9: note: candidate: ‘template<class _Functor> std::function<_Res(_ArgTypes ...)>::_Requires<std::function<_Res(_ArgTypes ...)>::_Callable<_Functor>, std::function<_Res(_ArgTypes ...)>&> std::function<_Res(_ArgTypes ...)>::operator=(_Functor&&) [with _Functor = _Functor; _Res = void; _ArgTypes = {std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> >}]’
+  530 |         operator=(_Functor&& __f)
+      |         ^~~~~~~~
+/usr/include/c++/11/bits/std_function.h:530:9: note:   template argument deduction/substitution failed:
+In file included from /usr/include/c++/11/bits/move.h:57,
+                 from /usr/include/c++/11/bits/stl_pair.h:59,
+                 from /usr/include/c++/11/bits/stl_algobase.h:64,
+                 from /usr/include/c++/11/bits/stl_tree.h:63,
+                 from /usr/include/c++/11/map:60,
+                 from /opt/ros/humble/include/rclcpp_lifecycle/rclcpp_lifecycle/lifecycle_node.hpp:39,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/navigation_controller_node.hpp:4,
+                 from /home/ros2/ROS/src/service_robot_system/src/navigation_controller_node.cpp:1:
+/usr/include/c++/11/type_traits: In substitution of ‘template<bool _Cond, class _Tp> using __enable_if_t = typename std::enable_if::type [with bool _Cond = false; _Tp = std::function<void(std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> >)>&]’:
+/usr/include/c++/11/bits/std_function.h:353:8:   required by substitution of ‘template<class _Res, class ... _ArgTypes> template<class _Cond, class _Tp> using _Requires = std::__enable_if_t<_Cond::value, _Tp> [with _Cond = std::function<void(std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> >)>::_Callable<std::_Bind<void (service_robot_system::NavigationControllerNode::*(service_robot_system::NavigationControllerNode*, std::_Placeholder<1>))(std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> > >)>, std::_Bind<void (service_robot_system::NavigationControllerNode::*(service_robot_system::NavigationControllerNode*, std::_Placeholder<1>))(std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> > >)>, std::__invoke_result<std::_Bind<void (service_robot_system::NavigationControllerNode::*(service_robot_system::NavigationControllerNode*, std::_Placeholder<1>))(std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> > >)>&, std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> > > >; _Tp = std::function<void(std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> >)>&; _Res = void; _ArgTypes = {std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> >}]’
+/usr/include/c++/11/bits/std_function.h:530:2:   required by substitution of ‘template<class _Functor> std::function<void(std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> >)>::_Requires<std::function<void(std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> >)>::_Callable<_Functor, typename std::enable_if<(! std::is_same<typename std::remove_cv<typename std::remove_reference<_Tp>::type>::type, std::function<void(std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> >)> >::value), std::decay<_Tp> >::type::type, std::__invoke_result<typename std::enable_if<(! std::is_same<typename std::remove_cv<typename std::remove_reference<_Tp>::type>::type, std::function<void(std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> >)> >::value), std::decay<_Tp> >::type::type&, std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> > > >, std::function<void(std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> >)>&> std::function<void(std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> >)>::operator=<_Functor>(_Functor&&) [with _Functor = std::_Bind<void (service_robot_system::NavigationControllerNode::*(service_robot_system::NavigationControllerNode*, std::_Placeholder<1>))(std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> > >)>]’
+/home/ros2/ROS/src/service_robot_system/src/navigation_controller_node.cpp:92:98:   required from here
+/usr/include/c++/11/type_traits:2205:11: error: no type named ‘type’ in ‘struct std::enable_if<false, std::function<void(std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> >)>&>’
+ 2205 |     using __enable_if_t = typename enable_if<_Cond, _Tp>::type;
+      |           ^~~~~~~~~~~~~
+In file included from /usr/include/c++/11/functional:59,
+                 from /usr/include/c++/11/pstl/glue_algorithm_defs.h:13,
+                 from /usr/include/c++/11/algorithm:74,
+                 from /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/detail/list_parameters_result__struct.hpp:8,
+                 from /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/list_parameters_result.hpp:7,
+                 from /opt/ros/humble/include/rclcpp_lifecycle/rclcpp_lifecycle/lifecycle_node.hpp:50,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/navigation_controller_node.hpp:4,
+                 from /home/ros2/ROS/src/service_robot_system/src/navigation_controller_node.cpp:1:
+/usr/include/c++/11/bits/std_function.h:540:9: note: candidate: ‘template<class _Functor> std::function<_Res(_ArgTypes ...)>& std::function<_Res(_ArgTypes ...)>::operator=(std::reference_wrapper<_Functor>) [with _Functor = _Functor; _Res = void; _ArgTypes = {std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> >}]’
+  540 |         operator=(reference_wrapper<_Functor> __f) noexcept
+      |         ^~~~~~~~
+/usr/include/c++/11/bits/std_function.h:540:9: note:   template argument deduction/substitution failed:
+/home/ros2/ROS/src/service_robot_system/src/navigation_controller_node.cpp:92:98: note:   ‘std::_Bind<void (service_robot_system::NavigationControllerNode::*(service_robot_system::NavigationControllerNode*, std::_Placeholder<1>))(std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> > >)>’ is not derived from ‘std::reference_wrapper<_Tp>’
+   92 |     std::bind(&NavigationControllerNode::nav2_goal_response_callback, this, std::placeholders::_1);
+      |                                                                                                  ^
+In file included from /usr/include/c++/11/functional:59,
+                 from /usr/include/c++/11/pstl/glue_algorithm_defs.h:13,
+                 from /usr/include/c++/11/algorithm:74,
+                 from /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/detail/list_parameters_result__struct.hpp:8,
+                 from /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/list_parameters_result.hpp:7,
+                 from /opt/ros/humble/include/rclcpp_lifecycle/rclcpp_lifecycle/lifecycle_node.hpp:50,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/navigation_controller_node.hpp:4,
+                 from /home/ros2/ROS/src/service_robot_system/src/navigation_controller_node.cpp:1:
+/usr/include/c++/11/bits/std_function.h:469:7: note: candidate: ‘std::function<_Res(_ArgTypes ...)>& std::function<_Res(_ArgTypes ...)>::operator=(const std::function<_Res(_ArgTypes ...)>&) [with _Res = void; _ArgTypes = {std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> >}]’
+  469 |       operator=(const function& __x)
+      |       ^~~~~~~~
+/usr/include/c++/11/bits/std_function.h:469:33: note:   no known conversion for argument 1 from ‘std::_Bind_helper<false, void (service_robot_system::NavigationControllerNode::*)(std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> > >), service_robot_system::NavigationControllerNode*, const std::_Placeholder<1>&>::type’ to ‘const std::function<void(std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> >)>&’
+  469 |       operator=(const function& __x)
+      |                 ~~~~~~~~~~~~~~~~^~~
+/usr/include/c++/11/bits/std_function.h:487:7: note: candidate: ‘std::function<_Res(_ArgTypes ...)>& std::function<_Res(_ArgTypes ...)>::operator=(std::function<_Res(_ArgTypes ...)>&&) [with _Res = void; _ArgTypes = {std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> >}]’
+  487 |       operator=(function&& __x) noexcept
+      |       ^~~~~~~~
+/usr/include/c++/11/bits/std_function.h:487:28: note:   no known conversion for argument 1 from ‘std::_Bind_helper<false, void (service_robot_system::NavigationControllerNode::*)(std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> > >), service_robot_system::NavigationControllerNode*, const std::_Placeholder<1>&>::type’ to ‘std::function<void(std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> >)>&&’
+  487 |       operator=(function&& __x) noexcept
+      |                 ~~~~~~~~~~~^~~
+/usr/include/c++/11/bits/std_function.h:501:7: note: candidate: ‘std::function<_Res(_ArgTypes ...)>& std::function<_Res(_ArgTypes ...)>::operator=(std::nullptr_t) [with _Res = void; _ArgTypes = {std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> >}; std::nullptr_t = std::nullptr_t]’
+  501 |       operator=(nullptr_t) noexcept
+      |       ^~~~~~~~
+/usr/include/c++/11/bits/std_function.h:501:17: note:   no known conversion for argument 1 from ‘std::_Bind_helper<false, void (service_robot_system::NavigationControllerNode::*)(std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<nav2_msgs::action::NavigateToPose> > >), service_robot_system::NavigationControllerNode*, const std::_Placeholder<1>&>::type’ to ‘std::nullptr_t’
+  501 |       operator=(nullptr_t) noexcept
+      |                 ^~~~~~~~~
+/home/ros2/ROS/src/service_robot_system/src/navigation_controller_node.cpp: In function ‘int main(int, char**)’:
+/home/ros2/ROS/src/service_robot_system/src/navigation_controller_node.cpp:142:11: error: ‘spin’ is not a member of ‘rclcpp’
+  142 |   rclcpp::spin(node->get_node_base_interface());
+      |           ^~~~
+gmake[2]: *** [CMakeFiles/navigation_controller_node.dir/build.make:76：CMakeFiles/navigation_controller_node.dir/src/navigation_controller_node.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:618：CMakeFiles/navigation_controller_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

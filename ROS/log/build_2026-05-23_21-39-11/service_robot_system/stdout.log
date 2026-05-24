@@ -1,0 +1,28 @@
+[  1%] Built target service_robot_system__rs
+[ 10%] Built target service_robot_system__rosidl_generator_c
+[ 12%] Built target service_robot_system__cpp
+[ 21%] Built target service_robot_system__rosidl_typesupport_fastrtps_c
+[ 21%] Built target ament_cmake_python_copy_service_robot_system
+[ 30%] Built target service_robot_system__rosidl_typesupport_fastrtps_cpp
+[ 39%] Built target service_robot_system__rosidl_typesupport_introspection_c
+[ 48%] Built target service_robot_system__rosidl_typesupport_c
+[ 57%] Built target service_robot_system__rosidl_typesupport_introspection_cpp
+[ 66%] Built target service_robot_system__rosidl_typesupport_cpp
+[ 66%] Built target service_robot_system
+[ 69%] Built target navigation_controller_node
+Consolidate compiler generated dependencies of target object_detector_node
+[ 71%] Building CXX object CMakeFiles/object_detector_node.dir/src/object_detector_node.cpp.o
+running egg_info
+writing service_robot_system.egg-info/PKG-INFO
+writing dependency_links to service_robot_system.egg-info/dependency_links.txt
+writing top-level names to service_robot_system.egg-info/top_level.txt
+reading manifest file 'service_robot_system.egg-info/SOURCES.txt'
+writing manifest file 'service_robot_system.egg-info/SOURCES.txt'
+[ 71%] Built target ament_cmake_python_build_service_robot_system_egg
+Consolidate compiler generated dependencies of target task_executor_node
+[ 73%] Building CXX object CMakeFiles/task_executor_node.dir/src/task_executor_node.cpp.o
+[ 75%] Linking CXX executable object_detector_node
+[ 76%] Linking CXX executable task_executor_node
+[ 76%] Built target task_executor_node
+[ 76%] Built target object_detector_node
+[ 78%] Building CXX object CMakeFiles/task_scheduler_node.dir/src/task_scheduler_node.cpp.o

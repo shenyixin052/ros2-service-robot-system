@@ -1,0 +1,10 @@
+# 目标位姿
+geometry_msgs/PoseStamped target_pose
+---
+# 结果
+bool success
+string message
+---
+# 反馈
+float32 distance_remaining
+string status

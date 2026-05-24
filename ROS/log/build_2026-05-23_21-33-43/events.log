@@ -1,0 +1,236 @@
+[0.000000] (-) TimerEvent: {}
+[0.002312] (service_robot_system) JobQueued: {'identifier': 'service_robot_system', 'dependencies': OrderedDict()}
+[0.002445] (service_robot_system) JobStarted: {'identifier': 'service_robot_system'}
+[0.030047] (service_robot_system) JobProgress: {'identifier': 'service_robot_system', 'progress': 'cmake'}
+[0.031903] (service_robot_system) Command: {'cmd': ['/usr/bin/cmake', '/home/ros2/ROS/src/service_robot_system', '-DCMAKE_INSTALL_PREFIX=/home/ros2/ROS/install/service_robot_system'], 'cwd': '/home/ros2/ROS/build/service_robot_system', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'ros2'), ('npm_config_user_agent', 'npm/undefined node/v24.3.0 linux x64 workspaces/false'), ('SSH_CLIENT', 'fe80::62c5:f855:ef55:53a3%ens33 53290 22'), ('AGENT', '1'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('OPENCODE_PROCESS_ROLE', 'worker'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/ROS'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('OPENCODE_RUN_ID', '0d5a9594-004b-446f-9b69-00f4cb1fd02e'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '19'), ('ROS_LOCALHOST_ONLY', '0'), ('OPENCODE', '1'), ('PATH', '/home/ros2/.local/bin:/home/ros2/.local/bin:/home/ros2/.opencode/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ros2/.fishros/bin/'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('OPENCODE_PID', '284488'), ('LANG', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/ros2/ROS/build/service_robot_system'), ('TURTLEBOT3_MODEL', 'burger'), ('SSH_CONNECTION', 'fe80::62c5:f855:ef55:53a3%ens33 53290 fe80::20c:29ff:fe7a:372d%ens33 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.100719] (-) TimerEvent: {}
+[0.201492] (-) TimerEvent: {}
+[0.303348] (-) TimerEvent: {}
+[0.404744] (-) TimerEvent: {}
+[0.480579] (service_robot_system) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.506706] (-) TimerEvent: {}
+[0.607156] (-) TimerEvent: {}
+[0.708649] (-) TimerEvent: {}
+[0.800629] (service_robot_system) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.809305] (-) TimerEvent: {}
+[0.823645] (service_robot_system) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.911580] (-) TimerEvent: {}
+[1.012317] (-) TimerEvent: {}
+[1.105575] (service_robot_system) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.112732] (-) TimerEvent: {}
+[1.122820] (service_robot_system) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.126113] (service_robot_system) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.126347] (service_robot_system) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.139139] (service_robot_system) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.216325] (-) TimerEvent: {}
+[1.318253] (-) TimerEvent: {}
+[1.375983] (service_robot_system) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.394009] (service_robot_system) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.394711] (service_robot_system) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.395369] (service_robot_system) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.419050] (-) TimerEvent: {}
+[1.433697] (service_robot_system) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[1.519802] (-) TimerEvent: {}
+[1.622107] (-) TimerEvent: {}
+[1.723303] (-) TimerEvent: {}
+[1.823988] (-) TimerEvent: {}
+[1.851778] (service_robot_system) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.927013] (-) TimerEvent: {}
+[2.027550] (-) TimerEvent: {}
+[2.111336] (service_robot_system) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[2.128055] (-) TimerEvent: {}
+[2.228659] (-) TimerEvent: {}
+[2.259262] (service_robot_system) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[2.275987] (service_robot_system) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[2.297015] (service_robot_system) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[2.329582] (-) TimerEvent: {}
+[2.334990] (service_robot_system) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.372571] (service_robot_system) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.430892] (-) TimerEvent: {}
+[2.531473] (-) TimerEvent: {}
+[2.532557] (service_robot_system) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[2.541963] (service_robot_system) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[2.632053] (-) TimerEvent: {}
+[2.733512] (-) TimerEvent: {}
+[2.836838] (-) TimerEvent: {}
+[2.886996] (service_robot_system) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[2.937761] (-) TimerEvent: {}
+[2.968190] (service_robot_system) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[3.039542] (-) TimerEvent: {}
+[3.083170] (service_robot_system) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[3.113066] (service_robot_system) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[3.140342] (-) TimerEvent: {}
+[3.241330] (-) TimerEvent: {}
+[3.342363] (-) TimerEvent: {}
+[3.372981] (service_robot_system) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[3.373254] (service_robot_system) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[3.443272] (-) TimerEvent: {}
+[3.548252] (-) TimerEvent: {}
+[3.617680] (service_robot_system) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[3.619950] (service_robot_system) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[3.649409] (-) TimerEvent: {}
+[3.750274] (-) TimerEvent: {}
+[3.789710] (service_robot_system) StdoutLine: {'line': b'-- Found rclcpp_lifecycle: 16.0.19 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)\n'}
+[3.851325] (-) TimerEvent: {}
+[3.861393] (service_robot_system) StdoutLine: {'line': b'-- Found rclcpp_action: 16.0.19 (/opt/ros/humble/share/rclcpp_action/cmake)\n'}
+[3.951733] (-) TimerEvent: {}
+[3.963426] (service_robot_system) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[3.999690] (service_robot_system) StdoutLine: {'line': b'-- Found nav2_msgs: 1.1.20 (/opt/ros/humble/share/nav2_msgs/cmake)\n'}
+[4.052133] (-) TimerEvent: {}
+[4.106963] (service_robot_system) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[4.150549] (service_robot_system) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)\n'}
+[4.152908] (-) TimerEvent: {}
+[4.186338] (service_robot_system) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.25.20 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)\n'}
+[4.244579] (service_robot_system) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[4.250831] (service_robot_system) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[4.251113] (service_robot_system) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[4.253150] (-) TimerEvent: {}
+[4.353917] (-) TimerEvent: {}
+[4.454447] (-) TimerEvent: {}
+[4.474900] (service_robot_system) StdoutLine: {'line': b'-- Found OpenCV: /usr (found version "4.5.4") \n'}
+[4.490077] (service_robot_system) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[4.556965] (-) TimerEvent: {}
+[4.658011] (-) TimerEvent: {}
+[4.758718] (-) TimerEvent: {}
+[4.859671] (-) TimerEvent: {}
+[4.961113] (-) TimerEvent: {}
+[5.061886] (-) TimerEvent: {}
+[5.162943] (-) TimerEvent: {}
+[5.206766] (service_robot_system) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[5.264890] (-) TimerEvent: {}
+[5.365939] (-) TimerEvent: {}
+[5.467187] (-) TimerEvent: {}
+[5.569196] (-) TimerEvent: {}
+[5.670241] (-) TimerEvent: {}
+[5.773496] (-) TimerEvent: {}
+[5.874340] (-) TimerEvent: {}
+[5.975361] (-) TimerEvent: {}
+[6.076916] (-) TimerEvent: {}
+[6.178352] (-) TimerEvent: {}
+[6.243728] (service_robot_system) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[6.279010] (-) TimerEvent: {}
+[6.380950] (-) TimerEvent: {}
+[6.481420] (-) TimerEvent: {}
+[6.582635] (-) TimerEvent: {}
+[6.629094] (service_robot_system) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[6.682995] (-) TimerEvent: {}
+[6.687857] (service_robot_system) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[6.691738] (service_robot_system) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[6.754262] (service_robot_system) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[6.754682] (service_robot_system) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[6.754823] (service_robot_system) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[6.754900] (service_robot_system) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[6.783616] (-) TimerEvent: {}
+[6.808080] (service_robot_system) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[6.885964] (-) TimerEvent: {}
+[6.986606] (-) TimerEvent: {}
+[7.090220] (-) TimerEvent: {}
+[7.191328] (-) TimerEvent: {}
+[7.207909] (service_robot_system) StdoutLine: {'line': b'-- Configuring done\n'}
+[7.247339] (service_robot_system) StderrLine: {'line': b'CMake Error at CMakeLists.txt:61 (add_executable):\n'}
+[7.247891] (service_robot_system) StderrLine: {'line': b'  Target "navigation_controller_node" links to target "std_msgs::std_msgs"\n'}
+[7.248014] (service_robot_system) StderrLine: {'line': b'  but the target was not found.  Perhaps a find_package() call is missing for\n'}
+[7.248097] (service_robot_system) StderrLine: {'line': b'  an IMPORTED target, or an ALIAS target is missing?\n'}
+[7.248169] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.248240] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.248308] (service_robot_system) StderrLine: {'line': b'CMake Error at CMakeLists.txt:61 (add_executable):\n'}
+[7.248416] (service_robot_system) StderrLine: {'line': b'  Target "navigation_controller_node" links to target\n'}
+[7.248534] (service_robot_system) StderrLine: {'line': b'  "geometry_msgs::geometry_msgs" but the target was not found.  Perhaps a\n'}
+[7.248620] (service_robot_system) StderrLine: {'line': b'  find_package() call is missing for an IMPORTED target, or an ALIAS target\n'}
+[7.248697] (service_robot_system) StderrLine: {'line': b'  is missing?\n'}
+[7.248772] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.249073] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.249203] (service_robot_system) StderrLine: {'line': b'CMake Error at CMakeLists.txt:61 (add_executable):\n'}
+[7.249295] (service_robot_system) StderrLine: {'line': b'  Target "navigation_controller_node" links to target "nav2_msgs::nav2_msgs"\n'}
+[7.249569] (service_robot_system) StderrLine: {'line': b'  but the target was not found.  Perhaps a find_package() call is missing for\n'}
+[7.249699] (service_robot_system) StderrLine: {'line': b'  an IMPORTED target, or an ALIAS target is missing?\n'}
+[7.249778] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.249850] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.249917] (service_robot_system) StderrLine: {'line': b'CMake Error at CMakeLists.txt:61 (add_executable):\n'}
+[7.249980] (service_robot_system) StderrLine: {'line': b'  Target "navigation_controller_node" links to target\n'}
+[7.250041] (service_robot_system) StderrLine: {'line': b'  "sensor_msgs::sensor_msgs" but the target was not found.  Perhaps a\n'}
+[7.250104] (service_robot_system) StderrLine: {'line': b'  find_package() call is missing for an IMPORTED target, or an ALIAS target\n'}
+[7.250166] (service_robot_system) StderrLine: {'line': b'  is missing?\n'}
+[7.250226] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.250287] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.252624] (service_robot_system) StderrLine: {'line': b'CMake Error at CMakeLists.txt:78 (add_executable):\n'}
+[7.252836] (service_robot_system) StderrLine: {'line': b'  Target "object_detector_node" links to target "std_msgs::std_msgs" but the\n'}
+[7.252940] (service_robot_system) StderrLine: {'line': b'  target was not found.  Perhaps a find_package() call is missing for an\n'}
+[7.253024] (service_robot_system) StderrLine: {'line': b'  IMPORTED target, or an ALIAS target is missing?\n'}
+[7.253105] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.255541] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.255635] (service_robot_system) StderrLine: {'line': b'CMake Error at CMakeLists.txt:78 (add_executable):\n'}
+[7.255690] (service_robot_system) StderrLine: {'line': b'  Target "object_detector_node" links to target\n'}
+[7.255839] (service_robot_system) StderrLine: {'line': b'  "geometry_msgs::geometry_msgs" but the target was not found.  Perhaps a\n'}
+[7.256072] (service_robot_system) StderrLine: {'line': b'  find_package() call is missing for an IMPORTED target, or an ALIAS target\n'}
+[7.256130] (service_robot_system) StderrLine: {'line': b'  is missing?\n'}
+[7.256196] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.256237] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.256273] (service_robot_system) StderrLine: {'line': b'CMake Error at CMakeLists.txt:78 (add_executable):\n'}
+[7.256308] (service_robot_system) StderrLine: {'line': b'  Target "object_detector_node" links to target "nav2_msgs::nav2_msgs" but\n'}
+[7.256342] (service_robot_system) StderrLine: {'line': b'  the target was not found.  Perhaps a find_package() call is missing for an\n'}
+[7.256375] (service_robot_system) StderrLine: {'line': b'  IMPORTED target, or an ALIAS target is missing?\n'}
+[7.256411] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.256615] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.256680] (service_robot_system) StderrLine: {'line': b'CMake Error at CMakeLists.txt:78 (add_executable):\n'}
+[7.256724] (service_robot_system) StderrLine: {'line': b'  Target "object_detector_node" links to target "sensor_msgs::sensor_msgs"\n'}
+[7.256762] (service_robot_system) StderrLine: {'line': b'  but the target was not found.  Perhaps a find_package() call is missing for\n'}
+[7.256796] (service_robot_system) StderrLine: {'line': b'  an IMPORTED target, or an ALIAS target is missing?\n'}
+[7.256829] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.256862] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.256894] (service_robot_system) StderrLine: {'line': b'CMake Error at CMakeLists.txt:94 (add_executable):\n'}
+[7.256926] (service_robot_system) StderrLine: {'line': b'  Target "task_executor_node" links to target "std_msgs::std_msgs" but the\n'}
+[7.256959] (service_robot_system) StderrLine: {'line': b'  target was not found.  Perhaps a find_package() call is missing for an\n'}
+[7.256990] (service_robot_system) StderrLine: {'line': b'  IMPORTED target, or an ALIAS target is missing?\n'}
+[7.257065] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.257116] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.257154] (service_robot_system) StderrLine: {'line': b'CMake Error at CMakeLists.txt:94 (add_executable):\n'}
+[7.257190] (service_robot_system) StderrLine: {'line': b'  Target "task_executor_node" links to target "geometry_msgs::geometry_msgs"\n'}
+[7.257223] (service_robot_system) StderrLine: {'line': b'  but the target was not found.  Perhaps a find_package() call is missing for\n'}
+[7.257256] (service_robot_system) StderrLine: {'line': b'  an IMPORTED target, or an ALIAS target is missing?\n'}
+[7.257289] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.257322] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.257353] (service_robot_system) StderrLine: {'line': b'CMake Error at CMakeLists.txt:94 (add_executable):\n'}
+[7.257385] (service_robot_system) StderrLine: {'line': b'  Target "task_executor_node" links to target "nav2_msgs::nav2_msgs" but the\n'}
+[7.257417] (service_robot_system) StderrLine: {'line': b'  target was not found.  Perhaps a find_package() call is missing for an\n'}
+[7.257449] (service_robot_system) StderrLine: {'line': b'  IMPORTED target, or an ALIAS target is missing?\n'}
+[7.257482] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.257514] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.257545] (service_robot_system) StderrLine: {'line': b'CMake Error at CMakeLists.txt:94 (add_executable):\n'}
+[7.257582] (service_robot_system) StderrLine: {'line': b'  Target "task_executor_node" links to target "sensor_msgs::sensor_msgs" but\n'}
+[7.257629] (service_robot_system) StderrLine: {'line': b'  the target was not found.  Perhaps a find_package() call is missing for an\n'}
+[7.257676] (service_robot_system) StderrLine: {'line': b'  IMPORTED target, or an ALIAS target is missing?\n'}
+[7.257756] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.257803] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.257863] (service_robot_system) StderrLine: {'line': b'CMake Error at CMakeLists.txt:110 (add_executable):\n'}
+[7.257910] (service_robot_system) StderrLine: {'line': b'  Target "task_scheduler_node" links to target "std_msgs::std_msgs" but the\n'}
+[7.257959] (service_robot_system) StderrLine: {'line': b'  target was not found.  Perhaps a find_package() call is missing for an\n'}
+[7.258015] (service_robot_system) StderrLine: {'line': b'  IMPORTED target, or an ALIAS target is missing?\n'}
+[7.259648] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.259710] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.259790] (service_robot_system) StderrLine: {'line': b'CMake Error at CMakeLists.txt:110 (add_executable):\n'}
+[7.259845] (service_robot_system) StderrLine: {'line': b'  Target "task_scheduler_node" links to target "geometry_msgs::geometry_msgs"\n'}
+[7.259888] (service_robot_system) StderrLine: {'line': b'  but the target was not found.  Perhaps a find_package() call is missing for\n'}
+[7.259925] (service_robot_system) StderrLine: {'line': b'  an IMPORTED target, or an ALIAS target is missing?\n'}
+[7.259961] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.260002] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.260048] (service_robot_system) StderrLine: {'line': b'CMake Error at CMakeLists.txt:110 (add_executable):\n'}
+[7.260094] (service_robot_system) StderrLine: {'line': b'  Target "task_scheduler_node" links to target "nav2_msgs::nav2_msgs" but the\n'}
+[7.260140] (service_robot_system) StderrLine: {'line': b'  target was not found.  Perhaps a find_package() call is missing for an\n'}
+[7.260184] (service_robot_system) StderrLine: {'line': b'  IMPORTED target, or an ALIAS target is missing?\n'}
+[7.260229] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.260272] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.260317] (service_robot_system) StderrLine: {'line': b'CMake Error at CMakeLists.txt:110 (add_executable):\n'}
+[7.260363] (service_robot_system) StderrLine: {'line': b'  Target "task_scheduler_node" links to target "sensor_msgs::sensor_msgs" but\n'}
+[7.260408] (service_robot_system) StderrLine: {'line': b'  the target was not found.  Perhaps a find_package() call is missing for an\n'}
+[7.260452] (service_robot_system) StderrLine: {'line': b'  IMPORTED target, or an ALIAS target is missing?\n'}
+[7.260543] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.260588] (service_robot_system) StderrLine: {'line': b'\n'}
+[7.291972] (-) TimerEvent: {}
+[7.393582] (-) TimerEvent: {}
+[7.437312] (service_robot_system) StdoutLine: {'line': b'-- Generating done\n'}
+[7.450387] (service_robot_system) StderrLine: {'line': b'CMake Generate step failed.  Build files cannot be regenerated correctly.\n'}
+[7.494389] (-) TimerEvent: {}
+[7.499129] (service_robot_system) CommandEnded: {'returncode': 1}
+[7.570586] (service_robot_system) JobEnded: {'identifier': 'service_robot_system', 'rc': 1}
+[7.582590] (-) EventReactorShutdown: {}

@@ -1,0 +1,847 @@
+[0.000000] (-) TimerEvent: {}
+[0.002147] (service_robot_system) JobQueued: {'identifier': 'service_robot_system', 'dependencies': OrderedDict()}
+[0.002213] (service_robot_system) JobStarted: {'identifier': 'service_robot_system'}
+[0.026011] (service_robot_system) JobProgress: {'identifier': 'service_robot_system', 'progress': 'cmake'}
+[0.027551] (service_robot_system) JobProgress: {'identifier': 'service_robot_system', 'progress': 'build'}
+[0.028794] (service_robot_system) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ros2/ROS/build/service_robot_system', '--', '-j2', '-l2'], 'cwd': '/home/ros2/ROS/build/service_robot_system', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'ros2'), ('npm_config_user_agent', 'npm/undefined node/v24.3.0 linux x64 workspaces/false'), ('SSH_CLIENT', 'fe80::62c5:f855:ef55:53a3%ens33 53290 22'), ('AGENT', '1'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('OPENCODE_PROCESS_ROLE', 'worker'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/ROS'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('OPENCODE_RUN_ID', '0d5a9594-004b-446f-9b69-00f4cb1fd02e'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '19'), ('ROS_LOCALHOST_ONLY', '0'), ('OPENCODE', '1'), ('PATH', '/home/ros2/.local/bin:/home/ros2/.local/bin:/home/ros2/.opencode/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ros2/.fishros/bin/'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('OPENCODE_PID', '284488'), ('LANG', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/ros2/ROS/build/service_robot_system'), ('TURTLEBOT3_MODEL', 'burger'), ('SSH_CONNECTION', 'fe80::62c5:f855:ef55:53a3%ens33 53290 fe80::20c:29ff:fe7a:372d%ens33 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.100076] (-) TimerEvent: {}
+[0.202723] (-) TimerEvent: {}
+[0.239525] (service_robot_system) StdoutLine: {'line': b'[  1%] Built target service_robot_system__rs\n'}
+[0.293387] (service_robot_system) StdoutLine: {'line': b'[ 10%] Built target service_robot_system__rosidl_generator_c\n'}
+[0.303111] (-) TimerEvent: {}
+[0.356898] (service_robot_system) StdoutLine: {'line': b'[ 12%] Built target service_robot_system__cpp\n'}
+[0.404468] (-) TimerEvent: {}
+[0.429243] (service_robot_system) StdoutLine: {'line': b'[ 21%] Built target service_robot_system__rosidl_typesupport_fastrtps_c\n'}
+[0.461266] (service_robot_system) StdoutLine: {'line': b'[ 21%] Built target ament_cmake_python_copy_service_robot_system\n'}
+[0.508450] (-) TimerEvent: {}
+[0.511535] (service_robot_system) StdoutLine: {'line': b'[ 30%] Built target service_robot_system__rosidl_typesupport_fastrtps_cpp\n'}
+[0.556740] (service_robot_system) StdoutLine: {'line': b'[ 39%] Built target service_robot_system__rosidl_typesupport_introspection_c\n'}
+[0.595927] (service_robot_system) StdoutLine: {'line': b'[ 48%] Built target service_robot_system__rosidl_typesupport_c\n'}
+[0.609777] (-) TimerEvent: {}
+[0.645383] (service_robot_system) StdoutLine: {'line': b'[ 57%] Built target service_robot_system__rosidl_typesupport_introspection_cpp\n'}
+[0.707196] (service_robot_system) StdoutLine: {'line': b'[ 66%] Built target service_robot_system__rosidl_typesupport_cpp\n'}
+[0.710601] (-) TimerEvent: {}
+[0.812498] (-) TimerEvent: {}
+[0.852380] (service_robot_system) StdoutLine: {'line': b'[ 66%] Built target service_robot_system\n'}
+[0.913908] (-) TimerEvent: {}
+[0.938095] (service_robot_system) StdoutLine: {'line': b'[ 69%] Built target navigation_controller_node\n'}
+[0.990312] (service_robot_system) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target object_detector_node\n'}
+[1.014717] (-) TimerEvent: {}
+[1.043760] (service_robot_system) StdoutLine: {'line': b'[ 71%] Building CXX object CMakeFiles/object_detector_node.dir/src/object_detector_node.cpp.o\n'}
+[1.115590] (-) TimerEvent: {}
+[1.216918] (-) TimerEvent: {}
+[1.322126] (-) TimerEvent: {}
+[1.361588] (service_robot_system) StdoutLine: {'line': b'running egg_info\n'}
+[1.361934] (service_robot_system) StdoutLine: {'line': b'writing service_robot_system.egg-info/PKG-INFO\n'}
+[1.362878] (service_robot_system) StdoutLine: {'line': b'writing dependency_links to service_robot_system.egg-info/dependency_links.txt\n'}
+[1.363541] (service_robot_system) StdoutLine: {'line': b'writing top-level names to service_robot_system.egg-info/top_level.txt\n'}
+[1.368007] (service_robot_system) StdoutLine: {'line': b"reading manifest file 'service_robot_system.egg-info/SOURCES.txt'\n"}
+[1.372634] (service_robot_system) StdoutLine: {'line': b"writing manifest file 'service_robot_system.egg-info/SOURCES.txt'\n"}
+[1.422919] (-) TimerEvent: {}
+[1.487244] (service_robot_system) StdoutLine: {'line': b'[ 71%] Built target ament_cmake_python_build_service_robot_system_egg\n'}
+[1.523534] (-) TimerEvent: {}
+[1.561551] (service_robot_system) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target task_executor_node\n'}
+[1.623874] (-) TimerEvent: {}
+[1.644666] (service_robot_system) StdoutLine: {'line': b'[ 73%] Building CXX object CMakeFiles/task_executor_node.dir/src/task_executor_node.cpp.o\n'}
+[1.726032] (-) TimerEvent: {}
+[1.828073] (-) TimerEvent: {}
+[1.929529] (-) TimerEvent: {}
+[2.030506] (-) TimerEvent: {}
+[2.131034] (-) TimerEvent: {}
+[2.231910] (-) TimerEvent: {}
+[2.334765] (-) TimerEvent: {}
+[2.435648] (-) TimerEvent: {}
+[2.536135] (-) TimerEvent: {}
+[2.636990] (-) TimerEvent: {}
+[2.737464] (-) TimerEvent: {}
+[2.839364] (-) TimerEvent: {}
+[2.940042] (-) TimerEvent: {}
+[3.040806] (-) TimerEvent: {}
+[3.143787] (-) TimerEvent: {}
+[3.244732] (-) TimerEvent: {}
+[3.348112] (-) TimerEvent: {}
+[3.449224] (-) TimerEvent: {}
+[3.549551] (-) TimerEvent: {}
+[3.650274] (-) TimerEvent: {}
+[3.750920] (-) TimerEvent: {}
+[3.851913] (-) TimerEvent: {}
+[3.953595] (-) TimerEvent: {}
+[4.053878] (-) TimerEvent: {}
+[4.156300] (-) TimerEvent: {}
+[4.256926] (-) TimerEvent: {}
+[4.357830] (-) TimerEvent: {}
+[4.458413] (-) TimerEvent: {}
+[4.559524] (-) TimerEvent: {}
+[4.663778] (-) TimerEvent: {}
+[4.764319] (-) TimerEvent: {}
+[4.864872] (-) TimerEvent: {}
+[4.965905] (-) TimerEvent: {}
+[5.068487] (-) TimerEvent: {}
+[5.170109] (-) TimerEvent: {}
+[5.274355] (-) TimerEvent: {}
+[5.375130] (-) TimerEvent: {}
+[5.476744] (-) TimerEvent: {}
+[5.577523] (-) TimerEvent: {}
+[5.679040] (-) TimerEvent: {}
+[5.780579] (-) TimerEvent: {}
+[5.882690] (-) TimerEvent: {}
+[5.984799] (-) TimerEvent: {}
+[6.085175] (-) TimerEvent: {}
+[6.187857] (-) TimerEvent: {}
+[6.289360] (-) TimerEvent: {}
+[6.390114] (-) TimerEvent: {}
+[6.492071] (-) TimerEvent: {}
+[6.593080] (-) TimerEvent: {}
+[6.699124] (-) TimerEvent: {}
+[6.801509] (-) TimerEvent: {}
+[6.902491] (-) TimerEvent: {}
+[7.003543] (-) TimerEvent: {}
+[7.105769] (-) TimerEvent: {}
+[7.206749] (-) TimerEvent: {}
+[7.307814] (-) TimerEvent: {}
+[7.408917] (-) TimerEvent: {}
+[7.511047] (-) TimerEvent: {}
+[7.612936] (-) TimerEvent: {}
+[7.714655] (-) TimerEvent: {}
+[7.817388] (-) TimerEvent: {}
+[7.919474] (-) TimerEvent: {}
+[8.020544] (-) TimerEvent: {}
+[8.121723] (-) TimerEvent: {}
+[8.222643] (-) TimerEvent: {}
+[8.323366] (-) TimerEvent: {}
+[8.424593] (-) TimerEvent: {}
+[8.525460] (-) TimerEvent: {}
+[8.625966] (-) TimerEvent: {}
+[8.726975] (-) TimerEvent: {}
+[8.827375] (-) TimerEvent: {}
+[8.929293] (-) TimerEvent: {}
+[9.030555] (-) TimerEvent: {}
+[9.131659] (-) TimerEvent: {}
+[9.233262] (-) TimerEvent: {}
+[9.334373] (-) TimerEvent: {}
+[9.437647] (-) TimerEvent: {}
+[9.538501] (-) TimerEvent: {}
+[9.639572] (-) TimerEvent: {}
+[9.740901] (-) TimerEvent: {}
+[9.842763] (-) TimerEvent: {}
+[9.948763] (-) TimerEvent: {}
+[10.049447] (-) TimerEvent: {}
+[10.153368] (-) TimerEvent: {}
+[10.254286] (-) TimerEvent: {}
+[10.354833] (-) TimerEvent: {}
+[10.455554] (-) TimerEvent: {}
+[10.556360] (-) TimerEvent: {}
+[10.658624] (-) TimerEvent: {}
+[10.759531] (-) TimerEvent: {}
+[10.860163] (-) TimerEvent: {}
+[10.960788] (-) TimerEvent: {}
+[11.073131] (-) TimerEvent: {}
+[11.174988] (-) TimerEvent: {}
+[11.280730] (-) TimerEvent: {}
+[11.383317] (-) TimerEvent: {}
+[11.488159] (-) TimerEvent: {}
+[11.589923] (-) TimerEvent: {}
+[11.693755] (-) TimerEvent: {}
+[11.795335] (-) TimerEvent: {}
+[11.912048] (-) TimerEvent: {}
+[12.048748] (-) TimerEvent: {}
+[12.152131] (-) TimerEvent: {}
+[12.253190] (-) TimerEvent: {}
+[12.382670] (-) TimerEvent: {}
+[12.483622] (-) TimerEvent: {}
+[12.585296] (-) TimerEvent: {}
+[12.687245] (-) TimerEvent: {}
+[12.790190] (-) TimerEvent: {}
+[12.892763] (-) TimerEvent: {}
+[12.993333] (-) TimerEvent: {}
+[13.094136] (-) TimerEvent: {}
+[13.199615] (-) TimerEvent: {}
+[13.300230] (-) TimerEvent: {}
+[13.401489] (-) TimerEvent: {}
+[13.502189] (-) TimerEvent: {}
+[13.604182] (-) TimerEvent: {}
+[13.704579] (-) TimerEvent: {}
+[13.805502] (-) TimerEvent: {}
+[13.906763] (-) TimerEvent: {}
+[14.009522] (-) TimerEvent: {}
+[14.123089] (-) TimerEvent: {}
+[14.237040] (-) TimerEvent: {}
+[14.338326] (-) TimerEvent: {}
+[14.439010] (-) TimerEvent: {}
+[14.540196] (-) TimerEvent: {}
+[14.640628] (-) TimerEvent: {}
+[14.741811] (-) TimerEvent: {}
+[14.842502] (-) TimerEvent: {}
+[14.943703] (-) TimerEvent: {}
+[15.046146] (-) TimerEvent: {}
+[15.149819] (-) TimerEvent: {}
+[15.251088] (-) TimerEvent: {}
+[15.351881] (-) TimerEvent: {}
+[15.452823] (-) TimerEvent: {}
+[15.554516] (-) TimerEvent: {}
+[15.655474] (-) TimerEvent: {}
+[15.756082] (-) TimerEvent: {}
+[15.856820] (-) TimerEvent: {}
+[15.960616] (-) TimerEvent: {}
+[16.061117] (-) TimerEvent: {}
+[16.161805] (-) TimerEvent: {}
+[16.262402] (-) TimerEvent: {}
+[16.363577] (-) TimerEvent: {}
+[16.464027] (-) TimerEvent: {}
+[16.564618] (-) TimerEvent: {}
+[16.664958] (-) TimerEvent: {}
+[16.774499] (-) TimerEvent: {}
+[16.877190] (-) TimerEvent: {}
+[16.977790] (-) TimerEvent: {}
+[17.080984] (-) TimerEvent: {}
+[17.182239] (-) TimerEvent: {}
+[17.284164] (-) TimerEvent: {}
+[17.387940] (-) TimerEvent: {}
+[17.488826] (-) TimerEvent: {}
+[17.589434] (-) TimerEvent: {}
+[17.690408] (-) TimerEvent: {}
+[17.791134] (-) TimerEvent: {}
+[17.893875] (-) TimerEvent: {}
+[17.994599] (-) TimerEvent: {}
+[18.095013] (-) TimerEvent: {}
+[18.196306] (-) TimerEvent: {}
+[18.297136] (-) TimerEvent: {}
+[18.398696] (-) TimerEvent: {}
+[18.502317] (-) TimerEvent: {}
+[18.602927] (-) TimerEvent: {}
+[18.703533] (-) TimerEvent: {}
+[18.804246] (-) TimerEvent: {}
+[18.908404] (-) TimerEvent: {}
+[19.022699] (-) TimerEvent: {}
+[19.128944] (-) TimerEvent: {}
+[19.236564] (-) TimerEvent: {}
+[19.337546] (-) TimerEvent: {}
+[19.438099] (-) TimerEvent: {}
+[19.538734] (-) TimerEvent: {}
+[19.641424] (-) TimerEvent: {}
+[19.742069] (-) TimerEvent: {}
+[19.845653] (-) TimerEvent: {}
+[19.947219] (-) TimerEvent: {}
+[20.048625] (-) TimerEvent: {}
+[20.150819] (-) TimerEvent: {}
+[20.251450] (-) TimerEvent: {}
+[20.352693] (-) TimerEvent: {}
+[20.453579] (-) TimerEvent: {}
+[20.554428] (-) TimerEvent: {}
+[20.657596] (-) TimerEvent: {}
+[20.759844] (-) TimerEvent: {}
+[20.862776] (-) TimerEvent: {}
+[20.965674] (-) TimerEvent: {}
+[21.067664] (-) TimerEvent: {}
+[21.168788] (-) TimerEvent: {}
+[21.271183] (-) TimerEvent: {}
+[21.373408] (-) TimerEvent: {}
+[21.474744] (-) TimerEvent: {}
+[21.576164] (-) TimerEvent: {}
+[21.677640] (-) TimerEvent: {}
+[21.781809] (-) TimerEvent: {}
+[21.882474] (-) TimerEvent: {}
+[21.983720] (-) TimerEvent: {}
+[22.084370] (-) TimerEvent: {}
+[22.185476] (-) TimerEvent: {}
+[22.287016] (-) TimerEvent: {}
+[22.389302] (-) TimerEvent: {}
+[22.493631] (-) TimerEvent: {}
+[22.595671] (-) TimerEvent: {}
+[22.696502] (-) TimerEvent: {}
+[22.798123] (-) TimerEvent: {}
+[22.899318] (-) TimerEvent: {}
+[23.003859] (-) TimerEvent: {}
+[23.105094] (-) TimerEvent: {}
+[23.206286] (-) TimerEvent: {}
+[23.307502] (-) TimerEvent: {}
+[23.408923] (-) TimerEvent: {}
+[23.512129] (-) TimerEvent: {}
+[23.613111] (-) TimerEvent: {}
+[23.713898] (-) TimerEvent: {}
+[23.814438] (-) TimerEvent: {}
+[23.915776] (-) TimerEvent: {}
+[24.017271] (-) TimerEvent: {}
+[24.118099] (-) TimerEvent: {}
+[24.219262] (-) TimerEvent: {}
+[24.320747] (-) TimerEvent: {}
+[24.422111] (-) TimerEvent: {}
+[24.524512] (-) TimerEvent: {}
+[24.625194] (-) TimerEvent: {}
+[24.727480] (-) TimerEvent: {}
+[24.828611] (-) TimerEvent: {}
+[24.931205] (-) TimerEvent: {}
+[25.031825] (-) TimerEvent: {}
+[25.132867] (-) TimerEvent: {}
+[25.235243] (-) TimerEvent: {}
+[25.336630] (-) TimerEvent: {}
+[25.440046] (-) TimerEvent: {}
+[25.540423] (-) TimerEvent: {}
+[25.641088] (-) TimerEvent: {}
+[25.741667] (-) TimerEvent: {}
+[25.843346] (-) TimerEvent: {}
+[25.956060] (-) TimerEvent: {}
+[26.076603] (-) TimerEvent: {}
+[26.178703] (-) TimerEvent: {}
+[26.279424] (-) TimerEvent: {}
+[26.381409] (-) TimerEvent: {}
+[26.481880] (-) TimerEvent: {}
+[26.583889] (-) TimerEvent: {}
+[26.684434] (-) TimerEvent: {}
+[26.786215] (-) TimerEvent: {}
+[26.888561] (-) TimerEvent: {}
+[26.989746] (-) TimerEvent: {}
+[27.090892] (-) TimerEvent: {}
+[27.192006] (-) TimerEvent: {}
+[27.292841] (-) TimerEvent: {}
+[27.424136] (-) TimerEvent: {}
+[27.525546] (-) TimerEvent: {}
+[27.626045] (-) TimerEvent: {}
+[27.727257] (-) TimerEvent: {}
+[27.827924] (-) TimerEvent: {}
+[27.929042] (-) TimerEvent: {}
+[28.029537] (-) TimerEvent: {}
+[28.130457] (-) TimerEvent: {}
+[28.231535] (-) TimerEvent: {}
+[28.332234] (-) TimerEvent: {}
+[28.433122] (-) TimerEvent: {}
+[28.535308] (-) TimerEvent: {}
+[28.639446] (-) TimerEvent: {}
+[28.742768] (-) TimerEvent: {}
+[28.846330] (-) TimerEvent: {}
+[28.947493] (-) TimerEvent: {}
+[29.049750] (-) TimerEvent: {}
+[29.151793] (-) TimerEvent: {}
+[29.252286] (-) TimerEvent: {}
+[29.356633] (-) TimerEvent: {}
+[29.457106] (-) TimerEvent: {}
+[29.558084] (-) TimerEvent: {}
+[29.673852] (-) TimerEvent: {}
+[29.787550] (-) TimerEvent: {}
+[29.891502] (-) TimerEvent: {}
+[29.994457] (-) TimerEvent: {}
+[30.110152] (-) TimerEvent: {}
+[30.212339] (-) TimerEvent: {}
+[30.316667] (-) TimerEvent: {}
+[30.417289] (-) TimerEvent: {}
+[30.517956] (-) TimerEvent: {}
+[30.619344] (-) TimerEvent: {}
+[30.720645] (-) TimerEvent: {}
+[30.822054] (-) TimerEvent: {}
+[30.923105] (-) TimerEvent: {}
+[31.025801] (-) TimerEvent: {}
+[31.126340] (-) TimerEvent: {}
+[31.258478] (-) TimerEvent: {}
+[31.367932] (-) TimerEvent: {}
+[31.468991] (-) TimerEvent: {}
+[31.569659] (-) TimerEvent: {}
+[31.672308] (-) TimerEvent: {}
+[31.772915] (-) TimerEvent: {}
+[31.873208] (-) TimerEvent: {}
+[31.974663] (-) TimerEvent: {}
+[32.075006] (-) TimerEvent: {}
+[32.176072] (-) TimerEvent: {}
+[32.277106] (-) TimerEvent: {}
+[32.390325] (-) TimerEvent: {}
+[32.491073] (-) TimerEvent: {}
+[32.591682] (-) TimerEvent: {}
+[32.693049] (-) TimerEvent: {}
+[32.793402] (-) TimerEvent: {}
+[32.895915] (-) TimerEvent: {}
+[32.998454] (-) TimerEvent: {}
+[33.099090] (-) TimerEvent: {}
+[33.201555] (-) TimerEvent: {}
+[33.302122] (-) TimerEvent: {}
+[33.413580] (-) TimerEvent: {}
+[33.527339] (-) TimerEvent: {}
+[33.636284] (-) TimerEvent: {}
+[33.738504] (-) TimerEvent: {}
+[33.840658] (-) TimerEvent: {}
+[33.941334] (-) TimerEvent: {}
+[34.042150] (-) TimerEvent: {}
+[34.143096] (-) TimerEvent: {}
+[34.243893] (-) TimerEvent: {}
+[34.346415] (-) TimerEvent: {}
+[34.450924] (-) TimerEvent: {}
+[34.551383] (-) TimerEvent: {}
+[34.663723] (-) TimerEvent: {}
+[34.765173] (-) TimerEvent: {}
+[34.866062] (-) TimerEvent: {}
+[34.966983] (-) TimerEvent: {}
+[35.068261] (-) TimerEvent: {}
+[35.168633] (-) TimerEvent: {}
+[35.269309] (-) TimerEvent: {}
+[35.369971] (-) TimerEvent: {}
+[35.470232] (-) TimerEvent: {}
+[35.571169] (-) TimerEvent: {}
+[35.672290] (-) TimerEvent: {}
+[35.775620] (-) TimerEvent: {}
+[35.876729] (-) TimerEvent: {}
+[35.991693] (-) TimerEvent: {}
+[36.092764] (-) TimerEvent: {}
+[36.193657] (-) TimerEvent: {}
+[36.294003] (-) TimerEvent: {}
+[36.394558] (-) TimerEvent: {}
+[36.496232] (-) TimerEvent: {}
+[36.597020] (-) TimerEvent: {}
+[36.697653] (-) TimerEvent: {}
+[36.798093] (-) TimerEvent: {}
+[36.898842] (-) TimerEvent: {}
+[36.999594] (-) TimerEvent: {}
+[37.100083] (-) TimerEvent: {}
+[37.201115] (-) TimerEvent: {}
+[37.302248] (-) TimerEvent: {}
+[37.403511] (-) TimerEvent: {}
+[37.504509] (-) TimerEvent: {}
+[37.607381] (-) TimerEvent: {}
+[37.709732] (-) TimerEvent: {}
+[37.810952] (-) TimerEvent: {}
+[37.913182] (-) TimerEvent: {}
+[38.016213] (-) TimerEvent: {}
+[38.117854] (-) TimerEvent: {}
+[38.218889] (-) TimerEvent: {}
+[38.319720] (-) TimerEvent: {}
+[38.420723] (-) TimerEvent: {}
+[38.521966] (-) TimerEvent: {}
+[38.622931] (-) TimerEvent: {}
+[38.724002] (-) TimerEvent: {}
+[38.824888] (-) TimerEvent: {}
+[38.926150] (-) TimerEvent: {}
+[39.027044] (-) TimerEvent: {}
+[39.130300] (-) TimerEvent: {}
+[39.230662] (-) TimerEvent: {}
+[39.331938] (-) TimerEvent: {}
+[39.433704] (-) TimerEvent: {}
+[39.534445] (-) TimerEvent: {}
+[39.635745] (-) TimerEvent: {}
+[39.738697] (-) TimerEvent: {}
+[39.839327] (-) TimerEvent: {}
+[39.957152] (-) TimerEvent: {}
+[40.058570] (-) TimerEvent: {}
+[40.159417] (-) TimerEvent: {}
+[40.260179] (-) TimerEvent: {}
+[40.363269] (-) TimerEvent: {}
+[40.465870] (-) TimerEvent: {}
+[40.566630] (-) TimerEvent: {}
+[40.667498] (-) TimerEvent: {}
+[40.767941] (-) TimerEvent: {}
+[40.868675] (-) TimerEvent: {}
+[40.969220] (-) TimerEvent: {}
+[41.040274] (service_robot_system) StdoutLine: {'line': b'[ 75%] Linking CXX executable object_detector_node\n'}
+[41.071501] (-) TimerEvent: {}
+[41.172096] (-) TimerEvent: {}
+[41.272529] (-) TimerEvent: {}
+[41.374485] (-) TimerEvent: {}
+[41.475695] (-) TimerEvent: {}
+[41.577300] (-) TimerEvent: {}
+[41.679133] (-) TimerEvent: {}
+[41.782950] (-) TimerEvent: {}
+[41.883355] (-) TimerEvent: {}
+[41.984610] (-) TimerEvent: {}
+[42.085487] (-) TimerEvent: {}
+[42.186868] (-) TimerEvent: {}
+[42.288274] (-) TimerEvent: {}
+[42.330908] (service_robot_system) StdoutLine: {'line': b'[ 76%] Linking CXX executable task_executor_node\n'}
+[42.389460] (-) TimerEvent: {}
+[42.490055] (-) TimerEvent: {}
+[42.592220] (-) TimerEvent: {}
+[42.695731] (-) TimerEvent: {}
+[42.799037] (-) TimerEvent: {}
+[42.899649] (-) TimerEvent: {}
+[43.000034] (-) TimerEvent: {}
+[43.100944] (-) TimerEvent: {}
+[43.201425] (-) TimerEvent: {}
+[43.302575] (-) TimerEvent: {}
+[43.403235] (-) TimerEvent: {}
+[43.504265] (-) TimerEvent: {}
+[43.609357] (-) TimerEvent: {}
+[43.709999] (-) TimerEvent: {}
+[43.810409] (-) TimerEvent: {}
+[43.913948] (-) TimerEvent: {}
+[44.016563] (-) TimerEvent: {}
+[44.117894] (-) TimerEvent: {}
+[44.123725] (service_robot_system) StdoutLine: {'line': b'[ 76%] Built target task_executor_node\n'}
+[44.219458] (-) TimerEvent: {}
+[44.319786] (-) TimerEvent: {}
+[44.420716] (-) TimerEvent: {}
+[44.523202] (-) TimerEvent: {}
+[44.623793] (-) TimerEvent: {}
+[44.625101] (service_robot_system) StdoutLine: {'line': b'[ 76%] Built target object_detector_node\n'}
+[44.705827] (service_robot_system) StdoutLine: {'line': b'[ 78%] Building CXX object CMakeFiles/task_scheduler_node.dir/src/task_scheduler_node.cpp.o\n'}
+[44.724366] (-) TimerEvent: {}
+[44.825015] (-) TimerEvent: {}
+[44.926125] (-) TimerEvent: {}
+[45.026935] (-) TimerEvent: {}
+[45.128133] (-) TimerEvent: {}
+[45.228718] (-) TimerEvent: {}
+[45.330706] (-) TimerEvent: {}
+[45.432076] (-) TimerEvent: {}
+[45.533014] (-) TimerEvent: {}
+[45.634223] (-) TimerEvent: {}
+[45.735503] (-) TimerEvent: {}
+[45.836203] (-) TimerEvent: {}
+[45.937215] (-) TimerEvent: {}
+[46.039566] (-) TimerEvent: {}
+[46.141700] (-) TimerEvent: {}
+[46.243024] (-) TimerEvent: {}
+[46.344009] (-) TimerEvent: {}
+[46.445979] (-) TimerEvent: {}
+[46.547664] (-) TimerEvent: {}
+[46.650722] (-) TimerEvent: {}
+[46.751733] (-) TimerEvent: {}
+[46.854337] (-) TimerEvent: {}
+[46.956748] (-) TimerEvent: {}
+[47.057339] (-) TimerEvent: {}
+[47.159693] (-) TimerEvent: {}
+[47.260388] (-) TimerEvent: {}
+[47.361248] (-) TimerEvent: {}
+[47.461672] (-) TimerEvent: {}
+[47.562871] (-) TimerEvent: {}
+[47.663318] (-) TimerEvent: {}
+[47.766256] (-) TimerEvent: {}
+[47.867203] (-) TimerEvent: {}
+[47.968087] (-) TimerEvent: {}
+[48.069499] (-) TimerEvent: {}
+[48.170127] (-) TimerEvent: {}
+[48.271996] (-) TimerEvent: {}
+[48.372565] (-) TimerEvent: {}
+[48.474445] (-) TimerEvent: {}
+[48.575487] (-) TimerEvent: {}
+[48.676037] (-) TimerEvent: {}
+[48.777119] (-) TimerEvent: {}
+[48.878756] (-) TimerEvent: {}
+[48.929744] (service_robot_system) StderrLine: {'line': b'In file included from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:\n'}
+[48.930101] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:36:98: error: \xe2\x80\x98ExecuteTask\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98service_robot_system::action::ExecuteTask\xe2\x80\x99?\n'}
+[48.930536] (service_robot_system) StderrLine: {'line': b'   36 |   void goal_response_callback(std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<ExecuteTask>>> future);\n'}
+[48.930715] (service_robot_system) StderrLine: {'line': b'      |                                                                                                  ^~~~~~~~~~~\n'}
+[48.930842] (service_robot_system) StderrLine: {'line': b'      |                                                                                                  service_robot_system::action::ExecuteTask\n'}
+[48.930996] (service_robot_system) StderrLine: {'line': b'In file included from /home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/execute_task.hpp:7,\n'}
+[48.931288] (service_robot_system) StderrLine: {'line': b'                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:11,\n'}
+[48.931554] (service_robot_system) StderrLine: {'line': b'                 from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:\n'}
+[48.931829] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/detail/execute_task__struct.hpp:1086:28: note: \xe2\x80\x98service_robot_system::action::ExecuteTask\xe2\x80\x99 declared here\n'}
+[48.932542] (service_robot_system) StderrLine: {'line': b' 1086 | typedef struct ExecuteTask ExecuteTask;\n'}
+[48.932665] (service_robot_system) StderrLine: {'line': b'      |                            ^~~~~~~~~~~\n'}
+[48.932753] (service_robot_system) StderrLine: {'line': b'In file included from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:\n'}
+[48.932838] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:36:98: error: template argument 1 is invalid\n'}
+[48.932939] (service_robot_system) StderrLine: {'line': b'   36 |   void goal_response_callback(std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<ExecuteTask>>> future);\n'}
+[48.933015] (service_robot_system) StderrLine: {'line': b'      |                                                                                                  ^~~~~~~~~~~\n'}
+[48.933106] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:36:109: error: template argument 1 is invalid\n'}
+[48.936863] (service_robot_system) StderrLine: {'line': b'   36 |   void goal_response_callback(std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<ExecuteTask>>> future);\n'}
+[48.937060] (service_robot_system) StderrLine: {'line': b'      |                                                                                                             ^~\n'}
+[48.937364] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:36:111: error: template argument 1 is invalid\n'}
+[48.937590] (service_robot_system) StderrLine: {'line': b'   36 |   void goal_response_callback(std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<ExecuteTask>>> future);\n'}
+[48.937739] (service_robot_system) StderrLine: {'line': b'      |                                                                                                               ^\n'}
+[48.940379] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:37:58: error: \xe2\x80\x98ExecuteTask\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98service_robot_system::action::ExecuteTask\xe2\x80\x99?\n'}
+[48.940475] (service_robot_system) StderrLine: {'line': b'   37 |   void feedback_callback(rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr, const std::shared_ptr<const ExecuteTask::Feedback> feedback);\n'}
+[48.940529] (service_robot_system) StderrLine: {'line': b'      |                                                          ^~~~~~~~~~~\n'}
+[48.940626] (service_robot_system) StderrLine: {'line': b'      |                                                          service_robot_system::action::ExecuteTask\n'}
+[48.940710] (service_robot_system) StderrLine: {'line': b'In file included from /home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/execute_task.hpp:7,\n'}
+[48.940960] (service_robot_system) StderrLine: {'line': b'                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:11,\n'}
+[48.941351] (service_robot_system) StderrLine: {'line': b'                 from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:\n'}
+[48.942072] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/detail/execute_task__struct.hpp:1086:28: note: \xe2\x80\x98service_robot_system::action::ExecuteTask\xe2\x80\x99 declared here\n'}
+[48.942187] (service_robot_system) StderrLine: {'line': b' 1086 | typedef struct ExecuteTask ExecuteTask;\n'}
+[48.942519] (service_robot_system) StderrLine: {'line': b'      |                            ^~~~~~~~~~~\n'}
+[48.942598] (service_robot_system) StderrLine: {'line': b'In file included from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:\n'}
+[48.942671] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:37:69: error: template argument 1 is invalid\n'}
+[48.942738] (service_robot_system) StderrLine: {'line': b'   37 |   void feedback_callback(rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr, const std::shared_ptr<const ExecuteTask::Feedback> feedback);\n'}
+[48.942990] (service_robot_system) StderrLine: {'line': b'      |                                                                     ^\n'}
+[48.943056] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:37:122: error: ISO C++ forbids declaration of \xe2\x80\x98type name\xe2\x80\x99 with no type [-fpermissive]\n'}
+[48.943105] (service_robot_system) StderrLine: {'line': b'   37 |   void feedback_callback(rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr, const std::shared_ptr<const ExecuteTask::Feedback> feedback);\n'}
+[48.943148] (service_robot_system) StderrLine: {'line': b'      |                                                                                                                          ^~\n'}
+[48.943190] (service_robot_system) StderrLine: {'line': b'In file included from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:\n'}
+[48.943232] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:37:132: error: template argument 1 is invalid\n'}
+[48.943273] (service_robot_system) StderrLine: {'line': b'   37 |   void feedback_callback(rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr, const std::shared_ptr<const ExecuteTask::Feedback> feedback);\n'}
+[48.943316] (service_robot_system) StderrLine: {'line': b'      |                                                                                                                                    ^\n'}
+[48.943358] (service_robot_system) StderrLine: {'line': b'In file included from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:\n'}
+[48.943400] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:37:122: error: ISO C++ forbids declaration of \xe2\x80\x98type name\xe2\x80\x99 with no type [-fpermissive]\n'}
+[48.943517] (service_robot_system) StderrLine: {'line': b'   37 |   void feedback_callback(rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr, const std::shared_ptr<const ExecuteTask::Feedback> feedback);\n'}
+[48.943602] (service_robot_system) StderrLine: {'line': b'      |                                                                                                                          ^~\n'}
+[48.943679] (service_robot_system) StderrLine: {'line': b'In file included from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:\n'}
+[48.943743] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:37:132: error: template argument 1 is invalid\n'}
+[48.943799] (service_robot_system) StderrLine: {'line': b'   37 |   void feedback_callback(rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr, const std::shared_ptr<const ExecuteTask::Feedback> feedback);\n'}
+[48.943846] (service_robot_system) StderrLine: {'line': b'      |                                                                                                                                    ^\n'}
+[48.943896] (service_robot_system) StderrLine: {'line': b'In file included from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:\n'}
+[48.943943] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:37:122: error: ISO C++ forbids declaration of \xe2\x80\x98type name\xe2\x80\x99 with no type [-fpermissive]\n'}
+[48.943994] (service_robot_system) StderrLine: {'line': b'   37 |   void feedback_callback(rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr, const std::shared_ptr<const ExecuteTask::Feedback> feedback);\n'}
+[48.944040] (service_robot_system) StderrLine: {'line': b'      |                                                                                                                          ^~\n'}
+[48.944087] (service_robot_system) StderrLine: {'line': b'In file included from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:\n'}
+[48.944138] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:37:132: error: template argument 1 is invalid\n'}
+[48.944180] (service_robot_system) StderrLine: {'line': b'   37 |   void feedback_callback(rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr, const std::shared_ptr<const ExecuteTask::Feedback> feedback);\n'}
+[48.944223] (service_robot_system) StderrLine: {'line': b'      |                                                                                                                                    ^\n'}
+[48.944267] (service_robot_system) StderrLine: {'line': b'In file included from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:\n'}
+[48.944309] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:37:89: error: invalid template-id\n'}
+[48.944358] (service_robot_system) StderrLine: {'line': b'   37 |   void feedback_callback(rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr, const std::shared_ptr<const ExecuteTask::Feedback> feedback);\n'}
+[48.944408] (service_robot_system) StderrLine: {'line': b'      |                                                                                         ^~~\n'}
+[48.948259] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:37:122: error: ISO C++ forbids declaration of \xe2\x80\x98type name\xe2\x80\x99 with no type [-fpermissive]\n'}
+[48.948352] (service_robot_system) StderrLine: {'line': b'   37 |   void feedback_callback(rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr, const std::shared_ptr<const ExecuteTask::Feedback> feedback);\n'}
+[48.948428] (service_robot_system) StderrLine: {'line': b'      |                                                                                                                          ^~\n'}
+[48.948483] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:37:105: error: expected primary-expression before \xe2\x80\x98const\xe2\x80\x99\n'}
+[48.948538] (service_robot_system) StderrLine: {'line': b'   37 |   void feedback_callback(rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr, const std::shared_ptr<const ExecuteTask::Feedback> feedback);\n'}
+[48.948589] (service_robot_system) StderrLine: {'line': b'      |                                                                                                         ^~~~~\n'}
+[48.948768] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:37:105: error: expected \xe2\x80\x98>\xe2\x80\x99 before \xe2\x80\x98const\xe2\x80\x99\n'}
+[48.948852] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:37:83: error: class template placeholder \xe2\x80\x98std::shared_ptr\xe2\x80\x99 not permitted in this context\n'}
+[48.948919] (service_robot_system) StderrLine: {'line': b'   37 |   void feedback_callback(rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr, const std::shared_ptr<const ExecuteTask::Feedback> feedback);\n'}
+[48.949018] (service_robot_system) StderrLine: {'line': b'      |                                                                                   ^~~~~\n'}
+[48.949105] (service_robot_system) StderrLine: {'line': b'In file included from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:\n'}
+[48.949204] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:38:62: error: \xe2\x80\x98ExecuteTask\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98service_robot_system::action::ExecuteTask\xe2\x80\x99?\n'}
+[48.949548] (service_robot_system) StderrLine: {'line': b'   38 |   void result_callback(const rclcpp_action::ClientGoalHandle<ExecuteTask>::WrappedResult & result);\n'}
+[48.949692] (service_robot_system) StderrLine: {'line': b'      |                                                              ^~~~~~~~~~~\n'}
+[48.949783] (service_robot_system) StderrLine: {'line': b'      |                                                              service_robot_system::action::ExecuteTask\n'}
+[48.949887] (service_robot_system) StderrLine: {'line': b'In file included from /home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/execute_task.hpp:7,\n'}
+[48.952546] (service_robot_system) StderrLine: {'line': b'                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:11,\n'}
+[48.952693] (service_robot_system) StderrLine: {'line': b'                 from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:\n'}
+[48.952772] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/detail/execute_task__struct.hpp:1086:28: note: \xe2\x80\x98service_robot_system::action::ExecuteTask\xe2\x80\x99 declared here\n'}
+[48.952830] (service_robot_system) StderrLine: {'line': b' 1086 | typedef struct ExecuteTask ExecuteTask;\n'}
+[48.952899] (service_robot_system) StderrLine: {'line': b'      |                            ^~~~~~~~~~~\n'}
+[48.952946] (service_robot_system) StderrLine: {'line': b'In file included from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:\n'}
+[48.952990] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:38:73: error: template argument 1 is invalid\n'}
+[48.953035] (service_robot_system) StderrLine: {'line': b'   38 |   void result_callback(const rclcpp_action::ClientGoalHandle<ExecuteTask>::WrappedResult & result);\n'}
+[48.953079] (service_robot_system) StderrLine: {'line': b'      |                                                                         ^\n'}
+[48.953123] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:38:90: error: expected \xe2\x80\x98,\xe2\x80\x99 or \xe2\x80\x98...\xe2\x80\x99 before \xe2\x80\x98&\xe2\x80\x99 token\n'}
+[48.953168] (service_robot_system) StderrLine: {'line': b'   38 |   void result_callback(const rclcpp_action::ClientGoalHandle<ExecuteTask>::WrappedResult & result);\n'}
+[48.953345] (service_robot_system) StderrLine: {'line': b'      |                                                                                          ^\n'}
+[48.953605] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:44:25: error: \xe2\x80\x98ExecuteTask\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98service_robot_system::action::ExecuteTask\xe2\x80\x99?\n'}
+[48.956403] (service_robot_system) StderrLine: {'line': b'   44 |   rclcpp_action::Client<ExecuteTask>::SharedPtr execute_task_client_;\n'}
+[48.957422] (service_robot_system) StderrLine: {'line': b'      |                         ^~~~~~~~~~~\n'}
+[48.957561] (service_robot_system) StderrLine: {'line': b'      |                         service_robot_system::action::ExecuteTask\n'}
+[48.957631] (service_robot_system) StderrLine: {'line': b'In file included from /home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/execute_task.hpp:7,\n'}
+[48.957689] (service_robot_system) StderrLine: {'line': b'                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:11,\n'}
+[48.957745] (service_robot_system) StderrLine: {'line': b'                 from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:\n'}
+[48.957791] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/detail/execute_task__struct.hpp:1086:28: note: \xe2\x80\x98service_robot_system::action::ExecuteTask\xe2\x80\x99 declared here\n'}
+[48.957874] (service_robot_system) StderrLine: {'line': b' 1086 | typedef struct ExecuteTask ExecuteTask;\n'}
+[48.957930] (service_robot_system) StderrLine: {'line': b'      |                            ^~~~~~~~~~~\n'}
+[48.957980] (service_robot_system) StderrLine: {'line': b'In file included from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:\n'}
+[48.958024] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:44:36: error: template argument 1 is invalid\n'}
+[48.958069] (service_robot_system) StderrLine: {'line': b'   44 |   rclcpp_action::Client<ExecuteTask>::SharedPtr execute_task_client_;\n'}
+[48.958116] (service_robot_system) StderrLine: {'line': b'      |                                    ^\n'}
+[48.958163] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:44:39: error: expected \xe2\x80\x98;\xe2\x80\x99 at end of member declaration\n'}
+[48.958212] (service_robot_system) StderrLine: {'line': b'   44 |   rclcpp_action::Client<ExecuteTask>::SharedPtr execute_task_client_;\n'}
+[48.958259] (service_robot_system) StderrLine: {'line': b'      |                                       ^~~~~~~~~\n'}
+[48.958310] (service_robot_system) StderrLine: {'line': b'      |                                                ;\n'}
+[48.958368] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:44:49: error: \xe2\x80\x98execute_task_client_\xe2\x80\x99 does not name a type\n'}
+[48.958562] (service_robot_system) StderrLine: {'line': b'   44 |   rclcpp_action::Client<ExecuteTask>::SharedPtr execute_task_client_;\n'}
+[48.958675] (service_robot_system) StderrLine: {'line': b'      |                                                 ^~~~~~~~~~~~~~~~~~~~\n'}
+[48.979451] (-) TimerEvent: {}
+[49.081019] (-) TimerEvent: {}
+[49.181935] (-) TimerEvent: {}
+[49.283585] (-) TimerEvent: {}
+[49.385134] (-) TimerEvent: {}
+[49.486018] (-) TimerEvent: {}
+[49.587021] (-) TimerEvent: {}
+[49.687488] (-) TimerEvent: {}
+[49.788316] (-) TimerEvent: {}
+[49.858500] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp: In member function \xe2\x80\x98virtual rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface::CallbackReturn service_robot_system::TaskSchedulerNode::on_configure(const rclcpp_lifecycle::State&)\xe2\x80\x99:\n'}
+[49.858893] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:34:45: error: \xe2\x80\x98class rclcpp::Parameter\xe2\x80\x99 has no member named \xe2\x80\x98as\xe2\x80\x99\n'}
+[49.858973] (service_robot_system) StderrLine: {'line': b'   34 |     task_list_ = get_parameter("task_list").as<std::vector<std::string>>();\n'}
+[49.859027] (service_robot_system) StderrLine: {'line': b'      |                                             ^~\n'}
+[49.859078] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:34:71: error: expected primary-expression before \xe2\x80\x98>\xe2\x80\x99 token\n'}
+[49.859358] (service_robot_system) StderrLine: {'line': b'   34 |     task_list_ = get_parameter("task_list").as<std::vector<std::string>>();\n'}
+[49.859538] (service_robot_system) StderrLine: {'line': b'      |                                                                       ^~\n'}
+[49.859614] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:34:74: error: expected primary-expression before \xe2\x80\x98)\xe2\x80\x99 token\n'}
+[49.859680] (service_robot_system) StderrLine: {'line': b'   34 |     task_list_ = get_parameter("task_list").as<std::vector<std::string>>();\n'}
+[49.859742] (service_robot_system) StderrLine: {'line': b'      |                                                                          ^\n'}
+[49.885261] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:46:3: error: \xe2\x80\x98execute_task_client_\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98execute_task_sequence\xe2\x80\x99?\n'}
+[49.885561] (service_robot_system) StderrLine: {'line': b'   46 |   execute_task_client_ = rclcpp_action::create_client<ExecuteTask>(this, "execute_task");\n'}
+[49.885661] (service_robot_system) StderrLine: {'line': b'      |   ^~~~~~~~~~~~~~~~~~~~\n'}
+[49.885737] (service_robot_system) StderrLine: {'line': b'      |   execute_task_sequence\n'}
+[49.886365] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:46:55: error: \xe2\x80\x98ExecuteTask\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98service_robot_system::action::ExecuteTask\xe2\x80\x99?\n'}
+[49.886590] (service_robot_system) StderrLine: {'line': b'   46 |   execute_task_client_ = rclcpp_action::create_client<ExecuteTask>(this, "execute_task");\n'}
+[49.886677] (service_robot_system) StderrLine: {'line': b'      |                                                       ^~~~~~~~~~~\n'}
+[49.886751] (service_robot_system) StderrLine: {'line': b'      |                                                       service_robot_system::action::ExecuteTask\n'}
+[49.886829] (service_robot_system) StderrLine: {'line': b'In file included from /home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/execute_task.hpp:7,\n'}
+[49.886901] (service_robot_system) StderrLine: {'line': b'                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:11,\n'}
+[49.886968] (service_robot_system) StderrLine: {'line': b'                 from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:\n'}
+[49.887315] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/detail/execute_task__struct.hpp:1086:28: note: \xe2\x80\x98service_robot_system::action::ExecuteTask\xe2\x80\x99 declared here\n'}
+[49.887423] (service_robot_system) StderrLine: {'line': b' 1086 | typedef struct ExecuteTask ExecuteTask;\n'}
+[49.887510] (service_robot_system) StderrLine: {'line': b'      |                            ^~~~~~~~~~~\n'}
+[49.887584] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:46:67: error: no matching function for call to \xe2\x80\x98create_client<<expression error> >(service_robot_system::TaskSchedulerNode*, const char [13])\xe2\x80\x99\n'}
+[49.887682] (service_robot_system) StderrLine: {'line': b'   46 |   execute_task_client_ = rclcpp_action::create_client<ExecuteTask>(this, "execute_task");\n'}
+[49.887750] (service_robot_system) StderrLine: {'line': b'      |                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~\n'}
+[49.888065] (service_robot_system) StderrLine: {'line': b'In file included from /opt/ros/humble/include/rclcpp_action/rclcpp_action/rclcpp_action.hpp:38,\n'}
+[49.888147] (service_robot_system) StderrLine: {'line': b'                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:6,\n'}
+[49.888206] (service_robot_system) StderrLine: {'line': b'                 from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:\n'}
+[49.888259] (-) TimerEvent: {}
+[49.888276] (service_robot_system) StderrLine: {'line': b'/opt/ros/humble/include/rclcpp_action/rclcpp_action/create_client.hpp:44:1: note: candidate: \xe2\x80\x98template<class ActionT> typename rclcpp_action::Client<ActionT>::SharedPtr rclcpp_action::create_client(rclcpp::node_interfaces::NodeBaseInterface::SharedPtr, rclcpp::node_interfaces::NodeGraphInterface::SharedPtr, rclcpp::node_interfaces::NodeLoggingInterface::SharedPtr, rclcpp::node_interfaces::NodeWaitablesInterface::SharedPtr, const string&, rclcpp::CallbackGroup::SharedPtr, const rcl_action_client_options_t&)\xe2\x80\x99\n'}
+[49.888367] (service_robot_system) StderrLine: {'line': b'   44 | create_client(\n'}
+[49.888442] (service_robot_system) StderrLine: {'line': b'      | ^~~~~~~~~~~~~\n'}
+[49.888517] (service_robot_system) StderrLine: {'line': b'/opt/ros/humble/include/rclcpp_action/rclcpp_action/create_client.hpp:44:1: note:   template argument deduction/substitution failed:\n'}
+[49.888591] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:46:67: error: template argument 1 is invalid\n'}
+[49.888891] (service_robot_system) StderrLine: {'line': b'   46 |   execute_task_client_ = rclcpp_action::create_client<ExecuteTask>(this, "execute_task");\n'}
+[49.889001] (service_robot_system) StderrLine: {'line': b'      |                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~\n'}
+[49.889081] (service_robot_system) StderrLine: {'line': b'In file included from /opt/ros/humble/include/rclcpp_action/rclcpp_action/rclcpp_action.hpp:38,\n'}
+[49.889156] (service_robot_system) StderrLine: {'line': b'                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:6,\n'}
+[49.889234] (service_robot_system) StderrLine: {'line': b'                 from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:\n'}
+[49.889307] (service_robot_system) StderrLine: {'line': b'/opt/ros/humble/include/rclcpp_action/rclcpp_action/create_client.hpp:105:1: note: candidate: \xe2\x80\x98template<class ActionT, class NodeT> typename rclcpp_action::Client<ActionT>::SharedPtr rclcpp_action::create_client(NodeT, const string&, rclcpp::CallbackGroup::SharedPtr, const rcl_action_client_options_t&)\xe2\x80\x99\n'}
+[49.889392] (service_robot_system) StderrLine: {'line': b'  105 | create_client(\n'}
+[49.889466] (service_robot_system) StderrLine: {'line': b'      | ^~~~~~~~~~~~~\n'}
+[49.889538] (service_robot_system) StderrLine: {'line': b'/opt/ros/humble/include/rclcpp_action/rclcpp_action/create_client.hpp:105:1: note:   template argument deduction/substitution failed:\n'}
+[49.889614] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:46:67: error: template argument 1 is invalid\n'}
+[49.889689] (service_robot_system) StderrLine: {'line': b'   46 |   execute_task_client_ = rclcpp_action::create_client<ExecuteTask>(this, "execute_task");\n'}
+[49.889767] (service_robot_system) StderrLine: {'line': b'      |                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~\n'}
+[49.909442] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp: In member function \xe2\x80\x98virtual rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface::CallbackReturn service_robot_system::TaskSchedulerNode::on_cleanup(const rclcpp_lifecycle::State&)\xe2\x80\x99:\n'}
+[49.909661] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:73:3: error: \xe2\x80\x98execute_task_client_\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98execute_task_sequence\xe2\x80\x99?\n'}
+[49.909727] (service_robot_system) StderrLine: {'line': b'   73 |   execute_task_client_.reset();\n'}
+[49.909780] (service_robot_system) StderrLine: {'line': b'      |   ^~~~~~~~~~~~~~~~~~~~\n'}
+[49.909831] (service_robot_system) StderrLine: {'line': b'      |   execute_task_sequence\n'}
+[49.933878] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp: In member function \xe2\x80\x98void service_robot_system::TaskSchedulerNode::execute_task_sequence()\xe2\x80\x99:\n'}
+[49.934211] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:84:8: error: \xe2\x80\x98execute_task_client_\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98execute_task_sequence\xe2\x80\x99?\n'}
+[49.934504] (service_robot_system) StderrLine: {'line': b'   84 |   if (!execute_task_client_->wait_for_action_server(std::chrono::seconds(5))) {\n'}
+[49.934618] (service_robot_system) StderrLine: {'line': b'      |        ^~~~~~~~~~~~~~~~~~~~\n'}
+[49.934698] (service_robot_system) StderrLine: {'line': b'      |        execute_task_sequence\n'}
+[49.936459] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:92:15: error: \xe2\x80\x98ExecuteTask\xe2\x80\x99 has not been declared\n'}
+[49.936599] (service_robot_system) StderrLine: {'line': b'   92 |   auto goal = ExecuteTask::Goal();\n'}
+[49.936785] (service_robot_system) StderrLine: {'line': b'      |               ^~~~~~~~~~~\n'}
+[49.938694] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:97:50: error: \xe2\x80\x98ExecuteTask\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98service_robot_system::action::ExecuteTask\xe2\x80\x99?\n'}
+[49.938807] (service_robot_system) StderrLine: {'line': b'   97 |   auto send_goal_options = rclcpp_action::Client<ExecuteTask>::SendGoalOptions();\n'}
+[49.938869] (service_robot_system) StderrLine: {'line': b'      |                                                  ^~~~~~~~~~~\n'}
+[49.938923] (service_robot_system) StderrLine: {'line': b'      |                                                  service_robot_system::action::ExecuteTask\n'}
+[49.938987] (service_robot_system) StderrLine: {'line': b'In file included from /home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/execute_task.hpp:7,\n'}
+[49.939046] (service_robot_system) StderrLine: {'line': b'                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:11,\n'}
+[49.939209] (service_robot_system) StderrLine: {'line': b'                 from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:\n'}
+[49.939282] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/detail/execute_task__struct.hpp:1086:28: note: \xe2\x80\x98service_robot_system::action::ExecuteTask\xe2\x80\x99 declared here\n'}
+[49.939346] (service_robot_system) StderrLine: {'line': b' 1086 | typedef struct ExecuteTask ExecuteTask;\n'}
+[49.939395] (service_robot_system) StderrLine: {'line': b'      |                            ^~~~~~~~~~~\n'}
+[49.939443] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:97:61: error: template argument 1 is invalid\n'}
+[49.939490] (service_robot_system) StderrLine: {'line': b'   97 |   auto send_goal_options = rclcpp_action::Client<ExecuteTask>::SendGoalOptions();\n'}
+[49.939922] (service_robot_system) StderrLine: {'line': b'      |                                                             ^\n'}
+[49.990571] (-) TimerEvent: {}
+[49.994030] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:105:3: error: \xe2\x80\x98execute_task_client_\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98execute_task_sequence\xe2\x80\x99?\n'}
+[49.994282] (service_robot_system) StderrLine: {'line': b'  105 |   execute_task_client_->async_send_goal(goal, send_goal_options);\n'}
+[49.994368] (service_robot_system) StderrLine: {'line': b'      |   ^~~~~~~~~~~~~~~~~~~~\n'}
+[49.994439] (service_robot_system) StderrLine: {'line': b'      |   execute_task_sequence\n'}
+[49.996001] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp: At global scope:\n'}
+[49.996205] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:109:70: error: \xe2\x80\x98ExecuteTask\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98service_robot_system::action::ExecuteTask\xe2\x80\x99?\n'}
+[49.996601] (service_robot_system) StderrLine: {'line': b'  109 |   std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<ExecuteTask>>> future)\n'}
+[49.996701] (service_robot_system) StderrLine: {'line': b'      |                                                                      ^~~~~~~~~~~\n'}
+[49.996781] (service_robot_system) StderrLine: {'line': b'      |                                                                      service_robot_system::action::ExecuteTask\n'}
+[49.996838] (service_robot_system) StderrLine: {'line': b'In file included from /home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/execute_task.hpp:7,\n'}
+[49.996919] (service_robot_system) StderrLine: {'line': b'                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:11,\n'}
+[49.997001] (service_robot_system) StderrLine: {'line': b'                 from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:\n'}
+[49.997084] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/detail/execute_task__struct.hpp:1086:28: note: \xe2\x80\x98service_robot_system::action::ExecuteTask\xe2\x80\x99 declared here\n'}
+[49.997185] (service_robot_system) StderrLine: {'line': b' 1086 | typedef struct ExecuteTask ExecuteTask;\n'}
+[49.997266] (service_robot_system) StderrLine: {'line': b'      |                            ^~~~~~~~~~~\n'}
+[49.997420] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:109:70: error: template argument 1 is invalid\n'}
+[49.998205] (service_robot_system) StderrLine: {'line': b'  109 |   std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<ExecuteTask>>> future)\n'}
+[49.998836] (service_robot_system) StderrLine: {'line': b'      |                                                                      ^~~~~~~~~~~\n'}
+[49.999062] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:109:81: error: template argument 1 is invalid\n'}
+[49.999177] (service_robot_system) StderrLine: {'line': b'  109 |   std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<ExecuteTask>>> future)\n'}
+[49.999273] (service_robot_system) StderrLine: {'line': b'      |                                                                                 ^~\n'}
+[49.999369] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:109:83: error: template argument 1 is invalid\n'}
+[49.999431] (service_robot_system) StderrLine: {'line': b'  109 |   std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<ExecuteTask>>> future)\n'}
+[49.999486] (service_robot_system) StderrLine: {'line': b'      |                                                                                   ^\n'}
+[49.999553] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp: In member function \xe2\x80\x98void service_robot_system::TaskSchedulerNode::goal_response_callback(int)\xe2\x80\x99:\n'}
+[49.999618] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:111:29: error: request for member \xe2\x80\x98get\xe2\x80\x99 in \xe2\x80\x98future\xe2\x80\x99, which is of non-class type \xe2\x80\x98int\xe2\x80\x99\n'}
+[49.999675] (service_robot_system) StderrLine: {'line': b'  111 |   auto goal_handle = future.get();\n'}
+[49.999726] (service_robot_system) StderrLine: {'line': b'      |                             ^~~\n'}
+[50.003403] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp: At global scope:\n'}
+[50.003549] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:121:35: error: \xe2\x80\x98ExecuteTask\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98service_robot_system::action::ExecuteTask\xe2\x80\x99?\n'}
+[50.003637] (service_robot_system) StderrLine: {'line': b'  121 |   rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr,\n'}
+[50.003690] (service_robot_system) StderrLine: {'line': b'      |                                   ^~~~~~~~~~~\n'}
+[50.003738] (service_robot_system) StderrLine: {'line': b'      |                                   service_robot_system::action::ExecuteTask\n'}
+[50.003785] (service_robot_system) StderrLine: {'line': b'In file included from /home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/execute_task.hpp:7,\n'}
+[50.003834] (service_robot_system) StderrLine: {'line': b'                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:11,\n'}
+[50.004251] (service_robot_system) StderrLine: {'line': b'                 from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:\n'}
+[50.004346] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/detail/execute_task__struct.hpp:1086:28: note: \xe2\x80\x98service_robot_system::action::ExecuteTask\xe2\x80\x99 declared here\n'}
+[50.004417] (service_robot_system) StderrLine: {'line': b' 1086 | typedef struct ExecuteTask ExecuteTask;\n'}
+[50.004477] (service_robot_system) StderrLine: {'line': b'      |                            ^~~~~~~~~~~\n'}
+[50.004534] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:121:46: error: template argument 1 is invalid\n'}
+[50.004593] (service_robot_system) StderrLine: {'line': b'  121 |   rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr,\n'}
+[50.004651] (service_robot_system) StderrLine: {'line': b'      |                                              ^\n'}
+[50.004707] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:122:42: error: ISO C++ forbids declaration of \xe2\x80\x98type name\xe2\x80\x99 with no type [-fpermissive]\n'}
+[50.004767] (service_robot_system) StderrLine: {'line': b'  122 |   const std::shared_ptr<const ExecuteTask::Feedback> feedback)\n'}
+[50.004829] (service_robot_system) StderrLine: {'line': b'      |                                          ^~\n'}
+[50.004882] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:122:52: error: template argument 1 is invalid\n'}
+[50.004936] (service_robot_system) StderrLine: {'line': b'  122 |   const std::shared_ptr<const ExecuteTask::Feedback> feedback)\n'}
+[50.004990] (service_robot_system) StderrLine: {'line': b'      |                                                    ^\n'}
+[50.005044] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:122:42: error: ISO C++ forbids declaration of \xe2\x80\x98type name\xe2\x80\x99 with no type [-fpermissive]\n'}
+[50.005101] (service_robot_system) StderrLine: {'line': b'  122 |   const std::shared_ptr<const ExecuteTask::Feedback> feedback)\n'}
+[50.005155] (service_robot_system) StderrLine: {'line': b'      |                                          ^~\n'}
+[50.005209] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:122:52: error: template argument 1 is invalid\n'}
+[50.005265] (service_robot_system) StderrLine: {'line': b'  122 |   const std::shared_ptr<const ExecuteTask::Feedback> feedback)\n'}
+[50.005318] (service_robot_system) StderrLine: {'line': b'      |                                                    ^\n'}
+[50.005371] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:122:42: error: ISO C++ forbids declaration of \xe2\x80\x98type name\xe2\x80\x99 with no type [-fpermissive]\n'}
+[50.005438] (service_robot_system) StderrLine: {'line': b'  122 |   const std::shared_ptr<const ExecuteTask::Feedback> feedback)\n'}
+[50.005499] (service_robot_system) StderrLine: {'line': b'      |                                          ^~\n'}
+[50.005552] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:122:52: error: template argument 1 is invalid\n'}
+[50.005606] (service_robot_system) StderrLine: {'line': b'  122 |   const std::shared_ptr<const ExecuteTask::Feedback> feedback)\n'}
+[50.007897] (service_robot_system) StderrLine: {'line': b'      |                                                    ^\n'}
+[50.008020] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:122:9: error: invalid template-id\n'}
+[50.008097] (service_robot_system) StderrLine: {'line': b'  122 |   const std::shared_ptr<const ExecuteTask::Feedback> feedback)\n'}
+[50.008167] (service_robot_system) StderrLine: {'line': b'      |         ^~~\n'}
+[50.008239] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:122:42: error: ISO C++ forbids declaration of \xe2\x80\x98type name\xe2\x80\x99 with no type [-fpermissive]\n'}
+[50.008314] (service_robot_system) StderrLine: {'line': b'  122 |   const std::shared_ptr<const ExecuteTask::Feedback> feedback)\n'}
+[50.008383] (service_robot_system) StderrLine: {'line': b'      |                                          ^~\n'}
+[50.008451] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:122:25: error: expected primary-expression before \xe2\x80\x98const\xe2\x80\x99\n'}
+[50.009006] (service_robot_system) StderrLine: {'line': b'  122 |   const std::shared_ptr<const ExecuteTask::Feedback> feedback)\n'}
+[50.009455] (service_robot_system) StderrLine: {'line': b'      |                         ^~~~~\n'}
+[50.009788] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:122:25: error: expected \xe2\x80\x98>\xe2\x80\x99 before \xe2\x80\x98const\xe2\x80\x99\n'}
+[50.009869] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:122:3: error: class template placeholder \xe2\x80\x98std::shared_ptr\xe2\x80\x99 not permitted in this context\n'}
+[50.009915] (service_robot_system) StderrLine: {'line': b'  122 |   const std::shared_ptr<const ExecuteTask::Feedback> feedback)\n'}
+[50.009957] (service_robot_system) StderrLine: {'line': b'      |   ^~~~~\n'}
+[50.021749] (service_robot_system) StderrLine: {'line': b'In file included from /opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24,\n'}
+[50.021986] (service_robot_system) StderrLine: {'line': b'                 from /opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40,\n'}
+[50.022165] (service_robot_system) StderrLine: {'line': b'                 from /opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24,\n'}
+[50.022407] (service_robot_system) StderrLine: {'line': b'                 from /opt/ros/humble/include/rclcpp_lifecycle/rclcpp_lifecycle/lifecycle_node.hpp:55,\n'}
+[50.022502] (service_robot_system) StderrLine: {'line': b'                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:4,\n'}
+[50.022558] (service_robot_system) StderrLine: {'line': b'                 from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:\n'}
+[50.022611] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp: In member function \xe2\x80\x98void service_robot_system::TaskSchedulerNode::feedback_callback(...)\xe2\x80\x99:\n'}
+[50.023133] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:125:5: error: \xe2\x80\x98feedback\xe2\x80\x99 was not declared in this scope\n'}
+[50.023294] (service_robot_system) StderrLine: {'line': b'  125 |     feedback->progress_percent, feedback->current_step.c_str());\n'}
+[50.023369] (service_robot_system) StderrLine: {'line': b'      |     ^~~~~~~~\n'}
+[50.023412] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp: At global scope:\n'}
+[50.023449] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:129:41: error: \xe2\x80\x98ExecuteTask\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98service_robot_system::action::ExecuteTask\xe2\x80\x99?\n'}
+[50.023487] (service_robot_system) StderrLine: {'line': b'  129 |   const rclcpp_action::ClientGoalHandle<ExecuteTask>::WrappedResult & result)\n'}
+[50.023520] (service_robot_system) StderrLine: {'line': b'      |                                         ^~~~~~~~~~~\n'}
+[50.023553] (service_robot_system) StderrLine: {'line': b'      |                                         service_robot_system::action::ExecuteTask\n'}
+[50.023724] (service_robot_system) StderrLine: {'line': b'In file included from /home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/execute_task.hpp:7,\n'}
+[50.023827] (service_robot_system) StderrLine: {'line': b'                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:11,\n'}
+[50.023912] (service_robot_system) StderrLine: {'line': b'                 from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:\n'}
+[50.023989] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/detail/execute_task__struct.hpp:1086:28: note: \xe2\x80\x98service_robot_system::action::ExecuteTask\xe2\x80\x99 declared here\n'}
+[50.024063] (service_robot_system) StderrLine: {'line': b' 1086 | typedef struct ExecuteTask ExecuteTask;\n'}
+[50.024132] (service_robot_system) StderrLine: {'line': b'      |                            ^~~~~~~~~~~\n'}
+[50.024206] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:129:52: error: template argument 1 is invalid\n'}
+[50.024269] (service_robot_system) StderrLine: {'line': b'  129 |   const rclcpp_action::ClientGoalHandle<ExecuteTask>::WrappedResult & result)\n'}
+[50.024335] (service_robot_system) StderrLine: {'line': b'      |                                                    ^\n'}
+[50.024702] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:129:69: error: expected \xe2\x80\x98,\xe2\x80\x99 or \xe2\x80\x98...\xe2\x80\x99 before \xe2\x80\x98&\xe2\x80\x99 token\n'}
+[50.024807] (service_robot_system) StderrLine: {'line': b'  129 |   const rclcpp_action::ClientGoalHandle<ExecuteTask>::WrappedResult & result)\n'}
+[50.024879] (service_robot_system) StderrLine: {'line': b'      |                                                                     ^\n'}
+[50.035996] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp: In member function \xe2\x80\x98void service_robot_system::TaskSchedulerNode::result_callback(int)\xe2\x80\x99:\n'}
+[50.039233] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:131:7: error: \xe2\x80\x98result\xe2\x80\x99 was not declared in this scope\n'}
+[50.039535] (service_robot_system) StderrLine: {'line': b'  131 |   if (result.code == rclcpp_action::ResultCode::SUCCEEDED) {\n'}
+[50.039614] (service_robot_system) StderrLine: {'line': b'      |       ^~~~~~\n'}
+[50.040089] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:137:19: error: \xe2\x80\x98ExecuteTask\xe2\x80\x99 has not been declared\n'}
+[50.040214] (service_robot_system) StderrLine: {'line': b'  137 |       auto goal = ExecuteTask::Goal();\n'}
+[50.040419] (service_robot_system) StderrLine: {'line': b'      |                   ^~~~~~~~~~~\n'}
+[50.040501] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:140:54: error: \xe2\x80\x98ExecuteTask\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98service_robot_system::action::ExecuteTask\xe2\x80\x99?\n'}
+[50.040868] (service_robot_system) StderrLine: {'line': b'  140 |       auto send_goal_options = rclcpp_action::Client<ExecuteTask>::SendGoalOptions();\n'}
+[50.040994] (service_robot_system) StderrLine: {'line': b'      |                                                      ^~~~~~~~~~~\n'}
+[50.041051] (service_robot_system) StderrLine: {'line': b'      |                                                      service_robot_system::action::ExecuteTask\n'}
+[50.041098] (service_robot_system) StderrLine: {'line': b'In file included from /home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/execute_task.hpp:7,\n'}
+[50.041142] (service_robot_system) StderrLine: {'line': b'                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:11,\n'}
+[50.041204] (service_robot_system) StderrLine: {'line': b'                 from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:\n'}
+[50.041259] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/detail/execute_task__struct.hpp:1086:28: note: \xe2\x80\x98service_robot_system::action::ExecuteTask\xe2\x80\x99 declared here\n'}
+[50.041308] (service_robot_system) StderrLine: {'line': b' 1086 | typedef struct ExecuteTask ExecuteTask;\n'}
+[50.041352] (service_robot_system) StderrLine: {'line': b'      |                            ^~~~~~~~~~~\n'}
+[50.041396] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:140:65: error: template argument 1 is invalid\n'}
+[50.041457] (service_robot_system) StderrLine: {'line': b'  140 |       auto send_goal_options = rclcpp_action::Client<ExecuteTask>::SendGoalOptions();\n'}
+[50.041502] (service_robot_system) StderrLine: {'line': b'      |                                                                 ^\n'}
+[50.060731] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:148:7: error: \xe2\x80\x98execute_task_client_\xe2\x80\x99 was not declared in this scope; did you mean \xe2\x80\x98execute_task_sequence\xe2\x80\x99?\n'}
+[50.060965] (service_robot_system) StderrLine: {'line': b'  148 |       execute_task_client_->async_send_goal(goal, send_goal_options);\n'}
+[50.061366] (service_robot_system) StderrLine: {'line': b'      |       ^~~~~~~~~~~~~~~~~~~~\n'}
+[50.061441] (service_robot_system) StderrLine: {'line': b'      |       execute_task_sequence\n'}
+[50.091759] (-) TimerEvent: {}
+[50.192590] (-) TimerEvent: {}
+[50.293585] (-) TimerEvent: {}
+[50.394142] (-) TimerEvent: {}
+[50.497406] (-) TimerEvent: {}
+[50.598391] (-) TimerEvent: {}
+[50.698889] (-) TimerEvent: {}
+[50.799665] (-) TimerEvent: {}
+[50.900753] (-) TimerEvent: {}
+[51.001535] (-) TimerEvent: {}
+[51.009788] (service_robot_system) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/task_scheduler_node.dir/build.make:76\xef\xbc\x9aCMakeFiles/task_scheduler_node.dir/src/task_scheduler_node.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[51.010144] (service_robot_system) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:699\xef\xbc\x9aCMakeFiles/task_scheduler_node.dir/all] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[51.013112] (service_robot_system) StderrLine: {'line': b'gmake: *** [Makefile:146\xef\xbc\x9aall] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[51.021100] (service_robot_system) CommandEnded: {'returncode': 2}
+[51.045379] (service_robot_system) JobEnded: {'identifier': 'service_robot_system', 'rc': 2}
+[51.049925] (-) EventReactorShutdown: {}

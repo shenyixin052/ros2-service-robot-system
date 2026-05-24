@@ -1,0 +1,21 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/service_robot_system__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/service_robot_system/action/detail/execute_task__type_support.c.o"
+  "CMakeFiles/service_robot_system__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/service_robot_system/action/detail/execute_task__type_support.c.o.d"
+  "CMakeFiles/service_robot_system__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/service_robot_system/action/detail/navigate_to_pose__type_support.c.o"
+  "CMakeFiles/service_robot_system__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/service_robot_system/action/detail/navigate_to_pose__type_support.c.o.d"
+  "CMakeFiles/service_robot_system__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/service_robot_system/msg/detail/object_position__type_support.c.o"
+  "CMakeFiles/service_robot_system__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/service_robot_system/msg/detail/object_position__type_support.c.o.d"
+  "libservice_robot_system__rosidl_typesupport_introspection_c.pdb"
+  "libservice_robot_system__rosidl_typesupport_introspection_c.so"
+  "rosidl_typesupport_introspection_c/service_robot_system/action/detail/execute_task__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/service_robot_system/action/detail/execute_task__type_support.c"
+  "rosidl_typesupport_introspection_c/service_robot_system/action/detail/navigate_to_pose__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/service_robot_system/action/detail/navigate_to_pose__type_support.c"
+  "rosidl_typesupport_introspection_c/service_robot_system/msg/detail/object_position__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/service_robot_system/msg/detail/object_position__type_support.c"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C)
+  include(CMakeFiles/service_robot_system__rosidl_typesupport_introspection_c.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

@@ -1,0 +1,6 @@
+# 任务序列配置
+task_list:
+  - "go_to_kitchen"
+  - "detect_red_box"
+  - "go_to_living_room"
+  - "detect_blue_box"

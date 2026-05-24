@@ -1,0 +1,378 @@
+[0.000000] (-) TimerEvent: {}
+[0.000130] (service_robot_system) JobQueued: {'identifier': 'service_robot_system', 'dependencies': OrderedDict()}
+[0.000583] (service_robot_system) JobStarted: {'identifier': 'service_robot_system'}
+[0.036808] (service_robot_system) JobProgress: {'identifier': 'service_robot_system', 'progress': 'cmake'}
+[0.041032] (service_robot_system) JobProgress: {'identifier': 'service_robot_system', 'progress': 'build'}
+[0.041097] (service_robot_system) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ros2/ROS/build/service_robot_system', '--', '-j2', '-l2'], 'cwd': '/home/ros2/ROS/build/service_robot_system', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'ros2'), ('npm_config_user_agent', 'npm/undefined node/v24.3.0 linux x64 workspaces/false'), ('SSH_CLIENT', 'fe80::62c5:f855:ef55:53a3%ens33 53290 22'), ('AGENT', '1'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('OPENCODE_PROCESS_ROLE', 'worker'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/ROS'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('OPENCODE_RUN_ID', '0d5a9594-004b-446f-9b69-00f4cb1fd02e'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '19'), ('ROS_LOCALHOST_ONLY', '0'), ('OPENCODE', '1'), ('PATH', '/home/ros2/.local/bin:/home/ros2/.local/bin:/home/ros2/.opencode/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ros2/.fishros/bin/'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('OPENCODE_PID', '284488'), ('LANG', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/ros2/ROS/build/service_robot_system'), ('TURTLEBOT3_MODEL', 'burger'), ('SSH_CONNECTION', 'fe80::62c5:f855:ef55:53a3%ens33 53290 fe80::20c:29ff:fe7a:372d%ens33 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.096858] (-) TimerEvent: {}
+[0.197766] (-) TimerEvent: {}
+[0.300137] (-) TimerEvent: {}
+[0.320523] (service_robot_system) StdoutLine: {'line': b'[  8%] Built target service_robot_system__rosidl_generator_c\n'}
+[0.339090] (service_robot_system) StdoutLine: {'line': b'[ 10%] Built target service_robot_system__rs\n'}
+[0.401815] (-) TimerEvent: {}
+[0.407628] (service_robot_system) StdoutLine: {'line': b'[ 12%] Built target service_robot_system__cpp\n'}
+[0.464813] (service_robot_system) StdoutLine: {'line': b'[ 21%] Built target service_robot_system__rosidl_typesupport_introspection_c\n'}
+[0.494237] (service_robot_system) StdoutLine: {'line': b'[ 30%] Built target service_robot_system__rosidl_typesupport_c\n'}
+[0.506308] (-) TimerEvent: {}
+[0.587771] (service_robot_system) StdoutLine: {'line': b'[ 39%] Built target service_robot_system__rosidl_typesupport_introspection_cpp\n'}
+[0.606712] (-) TimerEvent: {}
+[0.611689] (service_robot_system) StdoutLine: {'line': b'[ 48%] Built target service_robot_system__rosidl_typesupport_cpp\n'}
+[0.707208] (-) TimerEvent: {}
+[0.742646] (service_robot_system) StdoutLine: {'line': b'[ 57%] Built target service_robot_system__rosidl_typesupport_fastrtps_c\n'}
+[0.767879] (service_robot_system) StdoutLine: {'line': b'[ 57%] Built target ament_cmake_python_copy_service_robot_system\n'}
+[0.810953] (-) TimerEvent: {}
+[0.882740] (service_robot_system) StdoutLine: {'line': b'[ 66%] Built target service_robot_system__rosidl_typesupport_fastrtps_cpp\n'}
+[0.911739] (-) TimerEvent: {}
+[0.913010] (service_robot_system) StdoutLine: {'line': b'[ 69%] Built target navigation_controller_node\n'}
+[1.012038] (-) TimerEvent: {}
+[1.017049] (service_robot_system) StdoutLine: {'line': b'[ 73%] Built target object_detector_node\n'}
+[1.067289] (service_robot_system) StdoutLine: {'line': b'[ 76%] Built target task_executor_node\n'}
+[1.073042] (service_robot_system) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target task_scheduler_node\n'}
+[1.112656] (-) TimerEvent: {}
+[1.142973] (service_robot_system) StdoutLine: {'line': b'[ 78%] Building CXX object CMakeFiles/task_scheduler_node.dir/src/task_scheduler_node.cpp.o\n'}
+[1.156657] (service_robot_system) StdoutLine: {'line': b'[ 78%] Built target service_robot_system\n'}
+[1.213572] (-) TimerEvent: {}
+[1.315949] (-) TimerEvent: {}
+[1.416468] (-) TimerEvent: {}
+[1.517042] (-) TimerEvent: {}
+[1.619365] (-) TimerEvent: {}
+[1.720325] (-) TimerEvent: {}
+[1.821165] (-) TimerEvent: {}
+[1.925124] (-) TimerEvent: {}
+[2.025944] (-) TimerEvent: {}
+[2.105700] (service_robot_system) StdoutLine: {'line': b'running egg_info\n'}
+[2.106830] (service_robot_system) StdoutLine: {'line': b'writing service_robot_system.egg-info/PKG-INFO\n'}
+[2.108957] (service_robot_system) StdoutLine: {'line': b'writing dependency_links to service_robot_system.egg-info/dependency_links.txt\n'}
+[2.109314] (service_robot_system) StdoutLine: {'line': b'writing top-level names to service_robot_system.egg-info/top_level.txt\n'}
+[2.124096] (service_robot_system) StdoutLine: {'line': b"reading manifest file 'service_robot_system.egg-info/SOURCES.txt'\n"}
+[2.127665] (service_robot_system) StdoutLine: {'line': b"writing manifest file 'service_robot_system.egg-info/SOURCES.txt'\n"}
+[2.128031] (-) TimerEvent: {}
+[2.230769] (-) TimerEvent: {}
+[2.277949] (service_robot_system) StdoutLine: {'line': b'[ 78%] Built target ament_cmake_python_build_service_robot_system_egg\n'}
+[2.331944] (-) TimerEvent: {}
+[2.433249] (-) TimerEvent: {}
+[2.448938] (service_robot_system) StdoutLine: {'line': b'[ 80%] Built target service_robot_system__py\n'}
+[2.531427] (service_robot_system) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target service_robot_system__rosidl_generator_py\n'}
+[2.535179] (-) TimerEvent: {}
+[2.617397] (service_robot_system) StdoutLine: {'line': b'[ 87%] Built target service_robot_system__rosidl_generator_py\n'}
+[2.642316] (-) TimerEvent: {}
+[2.733382] (service_robot_system) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target service_robot_system__rosidl_typesupport_fastrtps_c__pyext\n'}
+[2.742634] (-) TimerEvent: {}
+[2.825714] (service_robot_system) StdoutLine: {'line': b'[ 91%] Built target service_robot_system__rosidl_typesupport_fastrtps_c__pyext\n'}
+[2.844518] (-) TimerEvent: {}
+[2.910066] (service_robot_system) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target service_robot_system__rosidl_typesupport_introspection_c__pyext\n'}
+[2.948461] (-) TimerEvent: {}
+[2.958736] (service_robot_system) StdoutLine: {'line': b'[ 94%] Built target service_robot_system__rosidl_typesupport_introspection_c__pyext\n'}
+[3.050397] (-) TimerEvent: {}
+[3.078411] (service_robot_system) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target service_robot_system__rosidl_typesupport_c__pyext\n'}
+[3.151182] (-) TimerEvent: {}
+[3.185375] (service_robot_system) StdoutLine: {'line': b'[ 98%] Built target service_robot_system__rosidl_typesupport_c__pyext\n'}
+[3.251870] (-) TimerEvent: {}
+[3.355110] (-) TimerEvent: {}
+[3.456167] (-) TimerEvent: {}
+[3.558048] (-) TimerEvent: {}
+[3.659520] (-) TimerEvent: {}
+[3.767491] (-) TimerEvent: {}
+[3.867846] (-) TimerEvent: {}
+[3.968262] (-) TimerEvent: {}
+[4.071183] (-) TimerEvent: {}
+[4.172211] (-) TimerEvent: {}
+[4.275766] (-) TimerEvent: {}
+[4.378410] (-) TimerEvent: {}
+[4.486307] (-) TimerEvent: {}
+[4.588888] (-) TimerEvent: {}
+[4.689422] (-) TimerEvent: {}
+[4.792913] (-) TimerEvent: {}
+[4.896304] (-) TimerEvent: {}
+[4.996975] (-) TimerEvent: {}
+[5.098082] (-) TimerEvent: {}
+[5.198338] (-) TimerEvent: {}
+[5.299446] (-) TimerEvent: {}
+[5.400790] (-) TimerEvent: {}
+[5.501738] (-) TimerEvent: {}
+[5.602036] (-) TimerEvent: {}
+[5.702884] (-) TimerEvent: {}
+[5.803637] (-) TimerEvent: {}
+[5.906159] (-) TimerEvent: {}
+[6.006878] (-) TimerEvent: {}
+[6.107699] (-) TimerEvent: {}
+[6.208403] (-) TimerEvent: {}
+[6.310347] (-) TimerEvent: {}
+[6.411753] (-) TimerEvent: {}
+[6.512837] (-) TimerEvent: {}
+[6.615225] (-) TimerEvent: {}
+[6.715863] (-) TimerEvent: {}
+[6.817020] (-) TimerEvent: {}
+[6.919063] (-) TimerEvent: {}
+[7.019949] (-) TimerEvent: {}
+[7.120738] (-) TimerEvent: {}
+[7.222022] (-) TimerEvent: {}
+[7.323027] (-) TimerEvent: {}
+[7.425200] (-) TimerEvent: {}
+[7.527300] (-) TimerEvent: {}
+[7.629269] (-) TimerEvent: {}
+[7.729937] (-) TimerEvent: {}
+[7.830849] (-) TimerEvent: {}
+[7.931604] (-) TimerEvent: {}
+[8.032206] (-) TimerEvent: {}
+[8.134050] (-) TimerEvent: {}
+[8.234862] (-) TimerEvent: {}
+[8.336418] (-) TimerEvent: {}
+[8.438169] (-) TimerEvent: {}
+[8.539406] (-) TimerEvent: {}
+[8.640423] (-) TimerEvent: {}
+[8.741148] (-) TimerEvent: {}
+[8.842841] (-) TimerEvent: {}
+[8.943826] (-) TimerEvent: {}
+[9.044337] (-) TimerEvent: {}
+[9.145848] (-) TimerEvent: {}
+[9.246288] (-) TimerEvent: {}
+[9.347655] (-) TimerEvent: {}
+[9.448636] (-) TimerEvent: {}
+[9.550072] (-) TimerEvent: {}
+[9.650948] (-) TimerEvent: {}
+[9.751896] (-) TimerEvent: {}
+[9.853883] (-) TimerEvent: {}
+[9.955153] (-) TimerEvent: {}
+[10.055842] (-) TimerEvent: {}
+[10.156600] (-) TimerEvent: {}
+[10.259266] (-) TimerEvent: {}
+[10.360411] (-) TimerEvent: {}
+[10.461218] (-) TimerEvent: {}
+[10.562807] (-) TimerEvent: {}
+[10.664499] (-) TimerEvent: {}
+[10.766169] (-) TimerEvent: {}
+[10.867737] (-) TimerEvent: {}
+[10.970996] (-) TimerEvent: {}
+[11.072018] (-) TimerEvent: {}
+[11.175919] (-) TimerEvent: {}
+[11.279578] (-) TimerEvent: {}
+[11.380240] (-) TimerEvent: {}
+[11.480886] (-) TimerEvent: {}
+[11.582039] (-) TimerEvent: {}
+[11.682797] (-) TimerEvent: {}
+[11.783841] (-) TimerEvent: {}
+[11.884164] (-) TimerEvent: {}
+[11.985158] (-) TimerEvent: {}
+[12.085919] (-) TimerEvent: {}
+[12.174980] (service_robot_system) StdoutLine: {'line': b'[100%] Linking CXX executable task_scheduler_node\n'}
+[12.186431] (-) TimerEvent: {}
+[12.288497] (-) TimerEvent: {}
+[12.389214] (-) TimerEvent: {}
+[12.489925] (-) TimerEvent: {}
+[12.592868] (-) TimerEvent: {}
+[12.694729] (-) TimerEvent: {}
+[12.797029] (service_robot_system) StdoutLine: {'line': b'[100%] Built target task_scheduler_node\n'}
+[12.797595] (-) TimerEvent: {}
+[12.836067] (service_robot_system) CommandEnded: {'returncode': 0}
+[12.840267] (service_robot_system) JobProgress: {'identifier': 'service_robot_system', 'progress': 'install'}
+[12.875639] (service_robot_system) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/ros2/ROS/build/service_robot_system'], 'cwd': '/home/ros2/ROS/build/service_robot_system', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'ros2'), ('npm_config_user_agent', 'npm/undefined node/v24.3.0 linux x64 workspaces/false'), ('SSH_CLIENT', 'fe80::62c5:f855:ef55:53a3%ens33 53290 22'), ('AGENT', '1'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('OPENCODE_PROCESS_ROLE', 'worker'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/ROS'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('OPENCODE_RUN_ID', '0d5a9594-004b-446f-9b69-00f4cb1fd02e'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '19'), ('ROS_LOCALHOST_ONLY', '0'), ('OPENCODE', '1'), ('PATH', '/home/ros2/.local/bin:/home/ros2/.local/bin:/home/ros2/.opencode/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ros2/.fishros/bin/'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('OPENCODE_PID', '284488'), ('LANG', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/ros2/ROS/build/service_robot_system'), ('TURTLEBOT3_MODEL', 'burger'), ('SSH_CONNECTION', 'fe80::62c5:f855:ef55:53a3%ens33 53290 fe80::20c:29ff:fe7a:372d%ens33 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[12.899075] (-) TimerEvent: {}
+[12.904042] (service_robot_system) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[12.904367] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/ament_index/resource_index/rosidl_interfaces/service_robot_system\n'}
+[12.904717] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system\n'}
+[12.905516] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg\n'}
+[12.905793] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/object_position.h\n'}
+[12.905876] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail\n'}
+[12.905947] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__type_support.h\n'}
+[12.906012] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__struct.h\n'}
+[12.906088] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__functions.h\n'}
+[12.906142] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__functions.c\n'}
+[12.906195] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/rosidl_generator_c__visibility_control.h\n'}
+[12.906247] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action\n'}
+[12.906300] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/navigate_to_pose.h\n'}
+[12.906352] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/execute_task.h\n'}
+[12.906406] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail\n'}
+[12.906479] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__functions.c\n'}
+[12.906528] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__struct.h\n'}
+[12.906576] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__functions.h\n'}
+[12.906622] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__type_support.h\n'}
+[12.906849] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__functions.c\n'}
+[12.907661] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__struct.h\n'}
+[12.907833] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__type_support.h\n'}
+[12.908937] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__functions.h\n'}
+[12.909009] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/environment/library_path.sh\n'}
+[12.909052] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/environment/library_path.dsv\n'}
+[12.909204] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/lib/libservice_robot_system__rosidl_generator_c.so\n'}
+[12.909363] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system\n'}
+[12.909416] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg\n'}
+[12.909455] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[12.909492] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail\n'}
+[12.909526] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__rosidl_typesupport_fastrtps_c.h\n'}
+[12.909560] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action\n'}
+[12.909592] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail\n'}
+[12.912151] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__rosidl_typesupport_fastrtps_c.h\n'}
+[12.912790] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__rosidl_typesupport_fastrtps_c.h\n'}
+[12.912890] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/lib/libservice_robot_system__rosidl_typesupport_fastrtps_c.so\n'}
+[12.914900] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system\n'}
+[12.914957] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg\n'}
+[12.914999] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail\n'}
+[12.915036] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__struct.hpp\n'}
+[12.915073] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__type_support.hpp\n'}
+[12.915107] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__builder.hpp\n'}
+[12.915141] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__traits.hpp\n'}
+[12.915190] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[12.915247] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/object_position.hpp\n'}
+[12.915312] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action\n'}
+[12.915363] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/navigate_to_pose.hpp\n'}
+[12.915409] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail\n'}
+[12.915459] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__builder.hpp\n'}
+[12.915508] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__traits.hpp\n'}
+[12.915579] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__struct.hpp\n'}
+[12.915652] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__type_support.hpp\n'}
+[12.915721] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__struct.hpp\n'}
+[12.915983] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__traits.hpp\n'}
+[12.916260] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__type_support.hpp\n'}
+[12.916320] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__builder.hpp\n'}
+[12.918833] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/execute_task.hpp\n'}
+[12.918928] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system\n'}
+[12.918994] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg\n'}
+[12.919362] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail\n'}
+[12.919416] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/dds_fastrtps\n'}
+[12.919456] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[12.919495] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[12.919539] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action\n'}
+[12.919577] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail\n'}
+[12.919612] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/dds_fastrtps\n'}
+[12.919768] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[12.919986] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[12.920047] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/lib/libservice_robot_system__rosidl_typesupport_fastrtps_cpp.so\n'}
+[12.920097] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system\n'}
+[12.921244] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg\n'}
+[12.921490] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[12.921576] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail\n'}
+[12.921646] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__type_support.c\n'}
+[12.921739] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__rosidl_typesupport_introspection_c.h\n'}
+[12.921803] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action\n'}
+[12.921864] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail\n'}
+[12.921923] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__rosidl_typesupport_introspection_c.h\n'}
+[12.921984] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__type_support.c\n'}
+[12.922040] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__rosidl_typesupport_introspection_c.h\n'}
+[12.922098] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__type_support.c\n'}
+[12.922156] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/lib/libservice_robot_system__rosidl_typesupport_introspection_c.so\n'}
+[12.922215] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/lib/libservice_robot_system__rosidl_typesupport_c.so\n'}
+[12.923452] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system\n'}
+[12.924061] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg\n'}
+[12.924119] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail\n'}
+[12.924167] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__type_support.cpp\n'}
+[12.924211] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__rosidl_typesupport_introspection_cpp.hpp\n'}
+[12.924254] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action\n'}
+[12.924294] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail\n'}
+[12.924335] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__rosidl_typesupport_introspection_cpp.hpp\n'}
+[12.924385] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__type_support.cpp\n'}
+[12.924426] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__rosidl_typesupport_introspection_cpp.hpp\n'}
+[12.924467] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__type_support.cpp\n'}
+[12.924506] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/lib/libservice_robot_system__rosidl_typesupport_introspection_cpp.so\n'}
+[12.924545] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/lib/libservice_robot_system__rosidl_typesupport_cpp.so\n'}
+[12.924585] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/environment/pythonpath.sh\n'}
+[12.924630] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/environment/pythonpath.dsv\n'}
+[12.924663] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system-0.1.0-py3.10.egg-info\n'}
+[12.924696] (service_robot_system) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system-0.1.0-py3.10.egg-info/top_level.txt\n'}
+[12.924728] (service_robot_system) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system-0.1.0-py3.10.egg-info/SOURCES.txt\n'}
+[12.924760] (service_robot_system) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system-0.1.0-py3.10.egg-info/PKG-INFO\n'}
+[12.924793] (service_robot_system) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system-0.1.0-py3.10.egg-info/dependency_links.txt\n'}
+[12.924838] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system\n'}
+[12.924886] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/__init__.py\n'}
+[12.924937] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/_service_robot_system_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[12.924980] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/service_robot_system_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.925035] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/msg\n'}
+[12.925105] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/msg/_object_position_s.c\n'}
+[12.925173] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/msg/__init__.py\n'}
+[12.928544] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/msg/_object_position.py\n'}
+[12.928675] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/service_robot_system_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.928758] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/action\n'}
+[12.928993] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/action/_navigate_to_pose.py\n'}
+[12.929139] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/action/__init__.py\n'}
+[12.929231] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/action/_execute_task.py\n'}
+[12.929307] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/action/_navigate_to_pose_s.c\n'}
+[12.929393] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/action/_execute_task_s.c\n'}
+[12.929528] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/service_robot_system_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[12.929587] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/_service_robot_system_s.ep.rosidl_typesupport_c.c\n'}
+[12.929633] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/_service_robot_system_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[12.929691] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/libservice_robot_system__rosidl_generator_py.so\n'}
+[13.002019] (service_robot_system) StdoutLine: {'line': b"Listing '/home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system'...\n"}
+[13.002405] (-) TimerEvent: {}
+[13.002428] (service_robot_system) StdoutLine: {'line': b"Listing '/home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/action'...\n"}
+[13.002515] (service_robot_system) StdoutLine: {'line': b"Listing '/home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/msg'...\n"}
+[13.013162] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/service_robot_system_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[13.014448] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/service_robot_system_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[13.014595] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/service_robot_system_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[13.014664] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/lib/libservice_robot_system__rosidl_generator_py.so\n'}
+[13.015317] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/ament_index/resource_index/rust_packages/service_robot_system\n'}
+[13.015428] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/rust\n'}
+[13.015483] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/rust/src\n'}
+[13.015533] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/rust/src/lib.rs\n'}
+[13.015580] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/rust/src/msg\n'}
+[13.015623] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/rust/src/msg/rmw.rs\n'}
+[13.015669] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/rust/src/msg.rs\n'}
+[13.015715] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/rust/src/action\n'}
+[13.015763] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/rust/src/action/rmw.rs\n'}
+[13.015809] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/rust/src/action.rs\n'}
+[13.015852] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/rust/build.rs\n'}
+[13.015897] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/rust/Cargo.toml\n'}
+[13.015940] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/action/NavigateToPose.idl\n'}
+[13.017882] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/action/ExecuteTask.idl\n'}
+[13.018357] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/msg/ObjectPosition.idl\n'}
+[13.018451] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/action/NavigateToPose.action\n'}
+[13.018527] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/action/ExecuteTask.action\n'}
+[13.018611] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/msg/ObjectPosition.msg\n'}
+[13.018682] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/lib/service_robot_system/navigation_controller_node\n'}
+[13.018744] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/lib/service_robot_system/object_detector_node\n'}
+[13.021094] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/lib/service_robot_system/task_executor_node\n'}
+[13.021286] (service_robot_system) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS/install/service_robot_system/lib/service_robot_system/task_scheduler_node\n'}
+[13.025529] (service_robot_system) StdoutLine: {'line': b'-- Set runtime path of "/home/ros2/ROS/install/service_robot_system/lib/service_robot_system/task_scheduler_node" to ""\n'}
+[13.025825] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/config\n'}
+[13.025910] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/config/nav2\n'}
+[13.026152] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/config/nav2/burger.yaml\n'}
+[13.026243] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/config/task_config.yaml\n'}
+[13.026316] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/config/nav_points.yaml\n'}
+[13.026390] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/launch\n'}
+[13.026460] (service_robot_system) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/launch/task_execution.launch.py\n'}
+[13.029156] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/worlds\n'}
+[13.031564] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/worlds/custom_map.world\n'}
+[13.032194] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/worlds/maps\n'}
+[13.032721] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/worlds/maps/map.pgm\n'}
+[13.032893] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/worlds/maps/map.yaml\n'}
+[13.033135] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/ament_index/resource_index/package_run_dependencies/service_robot_system\n'}
+[13.033212] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/ament_index/resource_index/parent_prefix_path/service_robot_system\n'}
+[13.033263] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/environment/ament_prefix_path.sh\n'}
+[13.033347] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/environment/ament_prefix_path.dsv\n'}
+[13.033420] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/environment/path.sh\n'}
+[13.033479] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/environment/path.dsv\n'}
+[13.033533] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/local_setup.bash\n'}
+[13.033579] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/local_setup.sh\n'}
+[13.033700] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/local_setup.zsh\n'}
+[13.035412] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/local_setup.dsv\n'}
+[13.035505] (service_robot_system) StdoutLine: {'line': b'-- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/package.dsv\n'}
+[13.035597] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/ament_index/resource_index/packages/service_robot_system\n'}
+[13.035683] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/export_service_robot_system__rosidl_generator_cExport.cmake\n'}
+[13.035768] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/export_service_robot_system__rosidl_generator_cExport-noconfig.cmake\n'}
+[13.036063] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/export_service_robot_system__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[13.036173] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/export_service_robot_system__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[13.036264] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/export_service_robot_system__rosidl_generator_cppExport.cmake\n'}
+[13.036321] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/export_service_robot_system__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[13.036378] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/export_service_robot_system__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[13.036650] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/service_robot_system__rosidl_typesupport_introspection_cExport.cmake\n'}
+[13.036740] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/service_robot_system__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[13.036822] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/service_robot_system__rosidl_typesupport_cExport.cmake\n'}
+[13.036896] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/service_robot_system__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[13.039548] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/service_robot_system__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[13.040644] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/service_robot_system__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[13.040878] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/service_robot_system__rosidl_typesupport_cppExport.cmake\n'}
+[13.041431] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/service_robot_system__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[13.041494] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/export_service_robot_system__rosidl_generator_pyExport.cmake\n'}
+[13.041555] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/export_service_robot_system__rosidl_generator_pyExport-noconfig.cmake\n'}
+[13.041619] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/rosidl_cmake-extras.cmake\n'}
+[13.041966] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[13.042062] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[13.042142] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[13.042236] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[13.042306] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[13.042373] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[13.042441] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/service_robot_systemConfig.cmake\n'}
+[13.042508] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/service_robot_systemConfig-version.cmake\n'}
+[13.042576] (service_robot_system) StdoutLine: {'line': b'-- Up-to-date: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/package.xml\n'}
+[13.046481] (service_robot_system) CommandEnded: {'returncode': 0}
+[13.106485] (service_robot_system) JobEnded: {'identifier': 'service_robot_system', 'rc': 0}
+[13.107309] (-) TimerEvent: {}
+[13.107351] (-) EventReactorShutdown: {}

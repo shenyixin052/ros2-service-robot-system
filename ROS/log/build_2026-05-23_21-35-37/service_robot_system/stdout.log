@@ -1,0 +1,30 @@
+[  1%] Built target service_robot_system__rs
+Consolidate compiler generated dependencies of target service_robot_system__rosidl_generator_c
+[ 10%] Built target service_robot_system__rosidl_generator_c
+[ 12%] Built target service_robot_system__cpp
+[ 12%] Built target ament_cmake_python_copy_service_robot_system
+Consolidate compiler generated dependencies of target service_robot_system__rosidl_typesupport_fastrtps_c
+[ 21%] Built target service_robot_system__rosidl_typesupport_fastrtps_c
+Consolidate compiler generated dependencies of target service_robot_system__rosidl_typesupport_fastrtps_cpp
+[ 30%] Built target service_robot_system__rosidl_typesupport_fastrtps_cpp
+Consolidate compiler generated dependencies of target service_robot_system__rosidl_typesupport_introspection_c
+[ 39%] Built target service_robot_system__rosidl_typesupport_introspection_c
+Consolidate compiler generated dependencies of target service_robot_system__rosidl_typesupport_c
+[ 48%] Built target service_robot_system__rosidl_typesupport_c
+Consolidate compiler generated dependencies of target service_robot_system__rosidl_typesupport_introspection_cpp
+[ 57%] Built target service_robot_system__rosidl_typesupport_introspection_cpp
+Consolidate compiler generated dependencies of target service_robot_system__rosidl_typesupport_cpp
+[ 66%] Built target service_robot_system__rosidl_typesupport_cpp
+running egg_info
+writing service_robot_system.egg-info/PKG-INFO
+writing dependency_links to service_robot_system.egg-info/dependency_links.txt
+writing top-level names to service_robot_system.egg-info/top_level.txt
+reading manifest file 'service_robot_system.egg-info/SOURCES.txt'
+writing manifest file 'service_robot_system.egg-info/SOURCES.txt'
+[ 66%] Built target ament_cmake_python_build_service_robot_system_egg
+[ 66%] Built target service_robot_system
+Consolidate compiler generated dependencies of target navigation_controller_node
+[ 67%] Building CXX object CMakeFiles/navigation_controller_node.dir/src/navigation_controller_node.cpp.o
+[ 69%] Linking CXX executable navigation_controller_node
+[ 69%] Built target navigation_controller_node
+[ 71%] Building CXX object CMakeFiles/object_detector_node.dir/src/object_detector_node.cpp.o

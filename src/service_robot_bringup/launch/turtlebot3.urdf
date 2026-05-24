@@ -1,0 +1,20 @@
+<?xml version="1.0" ?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <!-- TurtleBot3 Burger URDF Model -->
+  <xacro:include filename="$(find turtlebot3_description)/urdf/turtlebot3_burger.urdf" />
+
+  <gazebo reference="camera">
+    <plugin name="gazebo_ros_camera" filename="libgazebo_ros_camera.so">
+      <ros>
+        <namespace>/</namespace>
+        <remapping>image_raw:=camera/rgb/image_raw</remapping>
+        <remapping>camera_info:=camera/rgb/camera_info</remapping>
+      </ros>
+      <hardwareName>usb_cam</hardwareName>
+      <image_topic_name>/camera/rgb/image_raw</image_topic_name>
+      <camera_info_topic_name>/camera/rgb/camera_info</camera_info_topic_name>
+      <frame_name>camera_link</frame_name>
+      <hack_baseline>0.07</hack_baseline>
+    </plugin>
+  </gazebo>
+</robot>

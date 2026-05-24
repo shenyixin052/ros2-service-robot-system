@@ -1,0 +1,11 @@
+setup.py
+service_robot_system/__init__.py
+service_robot_system.egg-info/PKG-INFO
+service_robot_system.egg-info/SOURCES.txt
+service_robot_system.egg-info/dependency_links.txt
+service_robot_system.egg-info/top_level.txt
+service_robot_system/action/__init__.py
+service_robot_system/action/_execute_task.py
+service_robot_system/action/_navigate_to_pose.py
+service_robot_system/msg/__init__.py
+service_robot_system/msg/_object_position.py

@@ -1,0 +1,9 @@
+In file included from /home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:1:
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/object_detector_node.hpp:7:10: fatal error: visualization_msgs/msg/marker_array.hpp: 没有那个文件或目录
+    7 | #include <visualization_msgs/msg/marker_array.hpp>
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+gmake[2]: *** [CMakeFiles/object_detector_node.dir/build.make:76：CMakeFiles/object_detector_node.dir/src/object_detector_node.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:645：CMakeFiles/object_detector_node.dir/all] 错误 2
+gmake[1]: *** 正在等待未完成的任务....
+gmake: *** [Makefile:146：all] 错误 2

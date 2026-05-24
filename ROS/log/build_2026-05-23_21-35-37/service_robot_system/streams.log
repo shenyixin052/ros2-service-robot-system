@@ -1,0 +1,39 @@
+[0.069s] Invoking command in '/home/ros2/ROS/build/service_robot_system': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS/build/service_robot_system -- -j2 -l2
+[0.307s] [  1%] Built target service_robot_system__rs
+[0.368s] Consolidate compiler generated dependencies of target service_robot_system__rosidl_generator_c
+[0.414s] [ 10%] Built target service_robot_system__rosidl_generator_c
+[0.475s] [ 12%] Built target service_robot_system__cpp
+[0.572s] [ 12%] Built target ament_cmake_python_copy_service_robot_system
+[0.609s] Consolidate compiler generated dependencies of target service_robot_system__rosidl_typesupport_fastrtps_c
+[0.643s] [ 21%] Built target service_robot_system__rosidl_typesupport_fastrtps_c
+[0.688s] Consolidate compiler generated dependencies of target service_robot_system__rosidl_typesupport_fastrtps_cpp
+[0.748s] [ 30%] Built target service_robot_system__rosidl_typesupport_fastrtps_cpp
+[0.792s] Consolidate compiler generated dependencies of target service_robot_system__rosidl_typesupport_introspection_c
+[0.830s] [ 39%] Built target service_robot_system__rosidl_typesupport_introspection_c
+[0.875s] Consolidate compiler generated dependencies of target service_robot_system__rosidl_typesupport_c
+[0.910s] [ 48%] Built target service_robot_system__rosidl_typesupport_c
+[0.959s] Consolidate compiler generated dependencies of target service_robot_system__rosidl_typesupport_introspection_cpp
+[1.012s] [ 57%] Built target service_robot_system__rosidl_typesupport_introspection_cpp
+[1.055s] Consolidate compiler generated dependencies of target service_robot_system__rosidl_typesupport_cpp
+[1.101s] [ 66%] Built target service_robot_system__rosidl_typesupport_cpp
+[1.642s] running egg_info
+[1.643s] writing service_robot_system.egg-info/PKG-INFO
+[1.646s] writing dependency_links to service_robot_system.egg-info/dependency_links.txt
+[1.647s] writing top-level names to service_robot_system.egg-info/top_level.txt
+[1.657s] reading manifest file 'service_robot_system.egg-info/SOURCES.txt'
+[1.657s] writing manifest file 'service_robot_system.egg-info/SOURCES.txt'
+[1.731s] [ 66%] Built target ament_cmake_python_build_service_robot_system_egg
+[1.800s] [ 66%] Built target service_robot_system
+[1.844s] Consolidate compiler generated dependencies of target navigation_controller_node
+[1.885s] [ 67%] Building CXX object CMakeFiles/navigation_controller_node.dir/src/navigation_controller_node.cpp.o
+[13.488s] [ 69%] Linking CXX executable navigation_controller_node
+[14.897s] [ 69%] Built target navigation_controller_node
+[14.979s] [ 71%] Building CXX object CMakeFiles/object_detector_node.dir/src/object_detector_node.cpp.o
+[15.735s] /home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:3:10: fatal error: cv_bridge/cv_bridge.hpp: 没有那个文件或目录
+[15.735s]     3 | #include <cv_bridge/cv_bridge.hpp>
+[15.735s]       |          ^~~~~~~~~~~~~~~~~~~~~~~~~
+[15.735s] compilation terminated.
+[15.752s] gmake[2]: *** [CMakeFiles/object_detector_node.dir/build.make:76：CMakeFiles/object_detector_node.dir/src/object_detector_node.cpp.o] 错误 1
+[15.754s] gmake[1]: *** [CMakeFiles/Makefile2:645：CMakeFiles/object_detector_node.dir/all] 错误 2
+[15.755s] gmake: *** [Makefile:146：all] 错误 2
+[15.761s] Invoked command in '/home/ros2/ROS/build/service_robot_system' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS/build/service_robot_system -- -j2 -l2

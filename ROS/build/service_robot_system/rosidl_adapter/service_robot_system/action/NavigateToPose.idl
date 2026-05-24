@@ -1,0 +1,29 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from service_robot_system/action/NavigateToPose.action
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/PoseStamped.idl"
+
+module service_robot_system {
+  module action {
+    @verbatim (language="comment", text=
+      "目标位姿")
+    struct NavigateToPose_Goal {
+      geometry_msgs::msg::PoseStamped target_pose;
+    };
+    @verbatim (language="comment", text=
+      "结果")
+    struct NavigateToPose_Result {
+      boolean success;
+
+      string message;
+    };
+    @verbatim (language="comment", text=
+      "反馈")
+    struct NavigateToPose_Feedback {
+      float distance_remaining;
+
+      string status;
+    };
+  };
+};

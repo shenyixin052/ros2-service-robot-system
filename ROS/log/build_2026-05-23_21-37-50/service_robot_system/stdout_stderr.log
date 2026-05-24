@@ -1,0 +1,260 @@
+[  8%] Built target service_robot_system__rosidl_generator_c
+[ 10%] Built target service_robot_system__rs
+[ 12%] Built target service_robot_system__cpp
+[ 21%] Built target service_robot_system__rosidl_typesupport_introspection_c
+[ 30%] Built target service_robot_system__rosidl_typesupport_c
+[ 39%] Built target service_robot_system__rosidl_typesupport_introspection_cpp
+[ 48%] Built target service_robot_system__rosidl_typesupport_cpp
+[ 50%] Built target ament_cmake_python_copy_service_robot_system
+[ 57%] Built target service_robot_system__rosidl_typesupport_fastrtps_c
+[ 66%] Built target service_robot_system__rosidl_typesupport_fastrtps_cpp
+Consolidate compiler generated dependencies of target navigation_controller_node
+[ 69%] Built target navigation_controller_node
+[ 71%] Building CXX object CMakeFiles/object_detector_node.dir/src/object_detector_node.cpp.o
+running egg_info
+writing service_robot_system.egg-info/PKG-INFO
+writing dependency_links to service_robot_system.egg-info/dependency_links.txt
+writing top-level names to service_robot_system.egg-info/top_level.txt
+reading manifest file 'service_robot_system.egg-info/SOURCES.txt'
+writing manifest file 'service_robot_system.egg-info/SOURCES.txt'
+[ 71%] Built target ament_cmake_python_build_service_robot_system_egg
+[ 73%] Building CXX object CMakeFiles/task_executor_node.dir/src/task_executor_node.cpp.o
+In file included from /home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:1:
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/object_detector_node.hpp:37:56: error: ‘ObjectPosition’ was not declared in this scope; did you mean ‘service_robot_system::msg::ObjectPosition’?
+   37 |   std::shared_ptr<rclcpp_lifecycle::LifecyclePublisher<ObjectPosition>> detection_pub_;
+      |                                                        ^~~~~~~~~~~~~~
+      |                                                        service_robot_system::msg::ObjectPosition
+In file included from /home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/msg/object_position.hpp:7,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/object_detector_node.hpp:10,
+                 from /home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:1:
+/home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/msg/detail/object_position__struct.hpp:179:7: note: ‘service_robot_system::msg::ObjectPosition’ declared here
+  179 | using ObjectPosition =
+      |       ^~~~~~~~~~~~~~
+In file included from /home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:1:
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/object_detector_node.hpp:37:56: error: template argument 1 is invalid
+   37 |   std::shared_ptr<rclcpp_lifecycle::LifecyclePublisher<ObjectPosition>> detection_pub_;
+      |                                                        ^~~~~~~~~~~~~~
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/object_detector_node.hpp:37:70: error: template argument 1 is invalid
+   37 |   std::shared_ptr<rclcpp_lifecycle::LifecyclePublisher<ObjectPosition>> detection_pub_;
+      |                                                                      ^~
+In file included from /home/ros2/ROS/src/service_robot_system/src/task_executor_node.cpp:1:
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_executor_node.hpp:58:24: error: ‘ObjectPosition’ was not declared in this scope; did you mean ‘service_robot_system::msg::ObjectPosition’?
+   58 |   rclcpp::Subscription<ObjectPosition>::SharedPtr detected_object_sub_;
+      |                        ^~~~~~~~~~~~~~
+      |                        service_robot_system::msg::ObjectPosition
+In file included from /home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/msg/object_position.hpp:7,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_executor_node.hpp:11,
+                 from /home/ros2/ROS/src/service_robot_system/src/task_executor_node.cpp:1:
+/home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/msg/detail/object_position__struct.hpp:179:7: note: ‘service_robot_system::msg::ObjectPosition’ declared here
+  179 | using ObjectPosition =
+      |       ^~~~~~~~~~~~~~
+In file included from /home/ros2/ROS/src/service_robot_system/src/task_executor_node.cpp:1:
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_executor_node.hpp:58:38: error: template argument 1 is invalid
+   58 |   rclcpp::Subscription<ObjectPosition>::SharedPtr detected_object_sub_;
+      |                                      ^
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_executor_node.hpp:58:38: error: template argument 3 is invalid
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_executor_node.hpp:58:38: error: template argument 4 is invalid
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_executor_node.hpp:58:38: error: template argument 5 is invalid
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_executor_node.hpp:58:41: error: expected ‘;’ at end of member declaration
+   58 |   rclcpp::Subscription<ObjectPosition>::SharedPtr detected_object_sub_;
+      |                                         ^~~~~~~~~
+      |                                                  ;
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_executor_node.hpp:58:51: error: ‘detected_object_sub_’ does not name a type
+   58 |   rclcpp::Subscription<ObjectPosition>::SharedPtr detected_object_sub_;
+      |                                                   ^~~~~~~~~~~~~~~~~~~~
+/home/ros2/ROS/src/service_robot_system/src/task_executor_node.cpp: In member function ‘virtual rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface::CallbackReturn service_robot_system::TaskExecutorNode::on_configure(const rclcpp_lifecycle::State&)’:
+/home/ros2/ROS/src/service_robot_system/src/task_executor_node.cpp:31:3: error: ‘detected_object_sub_’ was not declared in this scope
+   31 |   detected_object_sub_ = create_subscription<ObjectPosition>(
+      |   ^~~~~~~~~~~~~~~~~~~~
+/home/ros2/ROS/src/service_robot_system/src/task_executor_node.cpp:31:46: error: ‘ObjectPosition’ was not declared in this scope; did you mean ‘service_robot_system::msg::ObjectPosition’?
+   31 |   detected_object_sub_ = create_subscription<ObjectPosition>(
+      |                                              ^~~~~~~~~~~~~~
+      |                                              service_robot_system::msg::ObjectPosition
+In file included from /home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/msg/object_position.hpp:7,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_executor_node.hpp:11,
+                 from /home/ros2/ROS/src/service_robot_system/src/task_executor_node.cpp:1:
+/home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/msg/detail/object_position__struct.hpp:179:7: note: ‘service_robot_system::msg::ObjectPosition’ declared here
+  179 | using ObjectPosition =
+      |       ^~~~~~~~~~~~~~
+/home/ros2/ROS/src/service_robot_system/src/task_executor_node.cpp:33:18: error: ‘ObjectPosition’ does not name a type
+   33 |     [this](const ObjectPosition::SharedPtr msg) {
+      |                  ^~~~~~~~~~~~~~
+/home/ros2/ROS/src/service_robot_system/src/task_executor_node.cpp: In lambda function:
+/home/ros2/ROS/src/service_robot_system/src/task_executor_node.cpp:35:7: error: expected ‘{’ before ‘;’ token
+   35 |     });
+      |       ^
+/home/ros2/ROS/src/service_robot_system/src/task_executor_node.cpp: In member function ‘virtual rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface::CallbackReturn service_robot_system::TaskExecutorNode::on_configure(const rclcpp_lifecycle::State&)’:
+/home/ros2/ROS/src/service_robot_system/src/task_executor_node.cpp:35:7: error: expected ‘)’ before ‘;’ token
+   35 |     });
+      |       ^
+      |       )
+/home/ros2/ROS/src/service_robot_system/src/task_executor_node.cpp:31:61: note: to match this ‘(’
+   31 |   detected_object_sub_ = create_subscription<ObjectPosition>(
+      |                                                             ^
+/home/ros2/ROS/src/service_robot_system/src/task_executor_node.cpp: In member function ‘virtual rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface::CallbackReturn service_robot_system::TaskExecutorNode::on_cleanup(const rclcpp_lifecycle::State&)’:
+/home/ros2/ROS/src/service_robot_system/src/task_executor_node.cpp:60:3: error: ‘detected_object_sub_’ was not declared in this scope
+   60 |   detected_object_sub_.reset();
+      |   ^~~~~~~~~~~~~~~~~~~~
+/home/ros2/ROS/src/service_robot_system/src/task_executor_node.cpp: In member function ‘void service_robot_system::TaskExecutorNode::execute_go_to_task(std::shared_ptr<rclcpp_action::ServerGoalHandle<service_robot_system::action::ExecuteTask> >, const string&)’:
+/home/ros2/ROS/src/service_robot_system/src/task_executor_node.cpp:149:94: error: no match for ‘operator=’ (operand types are ‘rclcpp_action::Client<service_robot_system::action::NavigateToPose>::GoalResponseCallback’ {aka ‘std::function<void(std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> >)>’} and ‘std::_Bind_helper<false, void (service_robot_system::TaskExecutorNode::*)(std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> > >), service_robot_system::TaskExecutorNode*, const std::_Placeholder<1>&>::type’)
+  149 |     std::bind(&TaskExecutorNode::navigate_goal_response_callback, this, std::placeholders::_1);
+      |                                                                                              ^
+In file included from /usr/include/c++/11/functional:59,
+                 from /usr/include/c++/11/pstl/glue_algorithm_defs.h:13,
+                 from /usr/include/c++/11/algorithm:74,
+                 from /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/detail/list_parameters_result__struct.hpp:8,
+                 from /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/list_parameters_result.hpp:7,
+                 from /opt/ros/humble/include/rclcpp_lifecycle/rclcpp_lifecycle/lifecycle_node.hpp:50,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_executor_node.hpp:4,
+                 from /home/ros2/ROS/src/service_robot_system/src/task_executor_node.cpp:1:
+/usr/include/c++/11/bits/std_function.h:530:9: note: candidate: ‘template<class _Functor> std::function<_Res(_ArgTypes ...)>::_Requires<std::function<_Res(_ArgTypes ...)>::_Callable<_Functor>, std::function<_Res(_ArgTypes ...)>&> std::function<_Res(_ArgTypes ...)>::operator=(_Functor&&) [with _Functor = _Functor; _Res = void; _ArgTypes = {std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> >}]’
+  530 |         operator=(_Functor&& __f)
+      |         ^~~~~~~~
+/usr/include/c++/11/bits/std_function.h:530:9: note:   template argument deduction/substitution failed:
+In file included from /usr/include/c++/11/bits/move.h:57,
+                 from /usr/include/c++/11/bits/stl_pair.h:59,
+                 from /usr/include/c++/11/bits/stl_algobase.h:64,
+                 from /usr/include/c++/11/bits/stl_tree.h:63,
+                 from /usr/include/c++/11/map:60,
+                 from /opt/ros/humble/include/rclcpp_lifecycle/rclcpp_lifecycle/lifecycle_node.hpp:39,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_executor_node.hpp:4,
+                 from /home/ros2/ROS/src/service_robot_system/src/task_executor_node.cpp:1:
+/usr/include/c++/11/type_traits: In substitution of ‘template<bool _Cond, class _Tp> using __enable_if_t = typename std::enable_if::type [with bool _Cond = false; _Tp = std::function<void(std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> >)>&]’:
+/usr/include/c++/11/bits/std_function.h:353:8:   required by substitution of ‘template<class _Res, class ... _ArgTypes> template<class _Cond, class _Tp> using _Requires = std::__enable_if_t<_Cond::value, _Tp> [with _Cond = std::function<void(std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> >)>::_Callable<std::_Bind<void (service_robot_system::TaskExecutorNode::*(service_robot_system::TaskExecutorNode*, std::_Placeholder<1>))(std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> > >)>, std::_Bind<void (service_robot_system::TaskExecutorNode::*(service_robot_system::TaskExecutorNode*, std::_Placeholder<1>))(std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> > >)>, std::__invoke_result<std::_Bind<void (service_robot_system::TaskExecutorNode::*(service_robot_system::TaskExecutorNode*, std::_Placeholder<1>))(std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> > >)>&, std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> > > >; _Tp = std::function<void(std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> >)>&; _Res = void; _ArgTypes = {std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> >}]’
+/usr/include/c++/11/bits/std_function.h:530:2:   required by substitution of ‘template<class _Functor> std::function<void(std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> >)>::_Requires<std::function<void(std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> >)>::_Callable<_Functor, typename std::enable_if<(! std::is_same<typename std::remove_cv<typename std::remove_reference<_Tp>::type>::type, std::function<void(std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> >)> >::value), std::decay<_Tp> >::type::type, std::__invoke_result<typename std::enable_if<(! std::is_same<typename std::remove_cv<typename std::remove_reference<_Tp>::type>::type, std::function<void(std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> >)> >::value), std::decay<_Tp> >::type::type&, std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> > > >, std::function<void(std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> >)>&> std::function<void(std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> >)>::operator=<_Functor>(_Functor&&) [with _Functor = std::_Bind<void (service_robot_system::TaskExecutorNode::*(service_robot_system::TaskExecutorNode*, std::_Placeholder<1>))(std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> > >)>]’
+/home/ros2/ROS/src/service_robot_system/src/task_executor_node.cpp:149:94:   required from here
+/usr/include/c++/11/type_traits:2205:11: error: no type named ‘type’ in ‘struct std::enable_if<false, std::function<void(std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> >)>&>’
+ 2205 |     using __enable_if_t = typename enable_if<_Cond, _Tp>::type;
+      |           ^~~~~~~~~~~~~
+In file included from /usr/include/c++/11/functional:59,
+                 from /usr/include/c++/11/pstl/glue_algorithm_defs.h:13,
+                 from /usr/include/c++/11/algorithm:74,
+                 from /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/detail/list_parameters_result__struct.hpp:8,
+                 from /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/list_parameters_result.hpp:7,
+                 from /opt/ros/humble/include/rclcpp_lifecycle/rclcpp_lifecycle/lifecycle_node.hpp:50,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_executor_node.hpp:4,
+                 from /home/ros2/ROS/src/service_robot_system/src/task_executor_node.cpp:1:
+/usr/include/c++/11/bits/std_function.h:540:9: note: candidate: ‘template<class _Functor> std::function<_Res(_ArgTypes ...)>& std::function<_Res(_ArgTypes ...)>::operator=(std::reference_wrapper<_Functor>) [with _Functor = _Functor; _Res = void; _ArgTypes = {std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> >}]’
+  540 |         operator=(reference_wrapper<_Functor> __f) noexcept
+      |         ^~~~~~~~
+/usr/include/c++/11/bits/std_function.h:540:9: note:   template argument deduction/substitution failed:
+/home/ros2/ROS/src/service_robot_system/src/task_executor_node.cpp:149:94: note:   ‘std::_Bind<void (service_robot_system::TaskExecutorNode::*(service_robot_system::TaskExecutorNode*, std::_Placeholder<1>))(std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> > >)>’ is not derived from ‘std::reference_wrapper<_Tp>’
+  149 |     std::bind(&TaskExecutorNode::navigate_goal_response_callback, this, std::placeholders::_1);
+      |                                                                                              ^
+In file included from /usr/include/c++/11/functional:59,
+                 from /usr/include/c++/11/pstl/glue_algorithm_defs.h:13,
+                 from /usr/include/c++/11/algorithm:74,
+                 from /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/detail/list_parameters_result__struct.hpp:8,
+                 from /opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/list_parameters_result.hpp:7,
+                 from /opt/ros/humble/include/rclcpp_lifecycle/rclcpp_lifecycle/lifecycle_node.hpp:50,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_executor_node.hpp:4,
+                 from /home/ros2/ROS/src/service_robot_system/src/task_executor_node.cpp:1:
+/usr/include/c++/11/bits/std_function.h:469:7: note: candidate: ‘std::function<_Res(_ArgTypes ...)>& std::function<_Res(_ArgTypes ...)>::operator=(const std::function<_Res(_ArgTypes ...)>&) [with _Res = void; _ArgTypes = {std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> >}]’
+  469 |       operator=(const function& __x)
+      |       ^~~~~~~~
+/usr/include/c++/11/bits/std_function.h:469:33: note:   no known conversion for argument 1 from ‘std::_Bind_helper<false, void (service_robot_system::TaskExecutorNode::*)(std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> > >), service_robot_system::TaskExecutorNode*, const std::_Placeholder<1>&>::type’ to ‘const std::function<void(std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> >)>&’
+  469 |       operator=(const function& __x)
+      |                 ~~~~~~~~~~~~~~~~^~~
+/usr/include/c++/11/bits/std_function.h:487:7: note: candidate: ‘std::function<_Res(_ArgTypes ...)>& std::function<_Res(_ArgTypes ...)>::operator=(std::function<_Res(_ArgTypes ...)>&&) [with _Res = void; _ArgTypes = {std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> >}]’
+  487 |       operator=(function&& __x) noexcept
+      |       ^~~~~~~~
+/usr/include/c++/11/bits/std_function.h:487:28: note:   no known conversion for argument 1 from ‘std::_Bind_helper<false, void (service_robot_system::TaskExecutorNode::*)(std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> > >), service_robot_system::TaskExecutorNode*, const std::_Placeholder<1>&>::type’ to ‘std::function<void(std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> >)>&&’
+  487 |       operator=(function&& __x) noexcept
+      |                 ~~~~~~~~~~~^~~
+/usr/include/c++/11/bits/std_function.h:501:7: note: candidate: ‘std::function<_Res(_ArgTypes ...)>& std::function<_Res(_ArgTypes ...)>::operator=(std::nullptr_t) [with _Res = void; _ArgTypes = {std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> >}; std::nullptr_t = std::nullptr_t]’
+  501 |       operator=(nullptr_t) noexcept
+      |       ^~~~~~~~
+/usr/include/c++/11/bits/std_function.h:501:17: note:   no known conversion for argument 1 from ‘std::_Bind_helper<false, void (service_robot_system::TaskExecutorNode::*)(std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<service_robot_system::action::NavigateToPose> > >), service_robot_system::TaskExecutorNode*, const std::_Placeholder<1>&>::type’ to ‘std::nullptr_t’
+  501 |       operator=(nullptr_t) noexcept
+      |                 ^~~~~~~~~
+/home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp: In member function ‘virtual rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface::CallbackReturn service_robot_system::ObjectDetectorNode::on_configure(const rclcpp_lifecycle::State&)’:
+/home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:29:74: error: ‘ObjectPosition’ was not declared in this scope; did you mean ‘service_robot_system::msg::ObjectPosition’?
+   29 |   detection_pub_ = std::make_shared<rclcpp_lifecycle::LifecyclePublisher<ObjectPosition>>(
+      |                                                                          ^~~~~~~~~~~~~~
+      |                                                                          service_robot_system::msg::ObjectPosition
+In file included from /home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/msg/object_position.hpp:7,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/object_detector_node.hpp:10,
+                 from /home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:1:
+/home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/msg/detail/object_position__struct.hpp:179:7: note: ‘service_robot_system::msg::ObjectPosition’ declared here
+  179 | using ObjectPosition =
+      |       ^~~~~~~~~~~~~~
+/home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:29:74: error: template argument 1 is invalid
+   29 |   detection_pub_ = std::make_shared<rclcpp_lifecycle::LifecyclePublisher<ObjectPosition>>(
+      |                                                                          ^~~~~~~~~~~~~~
+/home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:30:43: error: no matching function for call to ‘service_robot_system::ObjectDetectorNode::create_publisher<ObjectPosition>(std::string&, int)’
+   30 |     this->create_publisher<ObjectPosition>(detection_topic, 10));
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~
+In file included from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/object_detector_node.hpp:4,
+                 from /home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:1:
+/opt/ros/humble/include/rclcpp_lifecycle/rclcpp_lifecycle/lifecycle_node.hpp:210:3: note: candidate: ‘template<class MessageT, class AllocatorT> std::shared_ptr<rclcpp_lifecycle::LifecyclePublisher<MessageT, Alloc> > rclcpp_lifecycle::LifecycleNode::create_publisher(const string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)’
+  210 |   create_publisher(
+      |   ^~~~~~~~~~~~~~~~
+/opt/ros/humble/include/rclcpp_lifecycle/rclcpp_lifecycle/lifecycle_node.hpp:210:3: note:   template argument deduction/substitution failed:
+/home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp: In member function ‘virtual rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface::CallbackReturn service_robot_system::ObjectDetectorNode::on_activate(const rclcpp_lifecycle::State&)’:
+/home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:39:17: error: base operand of ‘->’ is not a pointer
+   39 |   detection_pub_->on_activate();
+      |                 ^~
+/home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp: In member function ‘virtual rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface::CallbackReturn service_robot_system::ObjectDetectorNode::on_deactivate(const rclcpp_lifecycle::State&)’:
+/home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:47:17: error: base operand of ‘->’ is not a pointer
+   47 |   detection_pub_->on_deactivate();
+      |                 ^~
+/home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp: In member function ‘virtual rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface::CallbackReturn service_robot_system::ObjectDetectorNode::on_cleanup(const rclcpp_lifecycle::State&)’:
+/home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:56:18: error: request for member ‘reset’ in ‘((service_robot_system::ObjectDetectorNode*)this)->service_robot_system::ObjectDetectorNode::detection_pub_’, which is of non-class type ‘int’
+   56 |   detection_pub_.reset();
+      |                  ^~~~~
+/home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp: In member function ‘void service_robot_system::ObjectDetectorNode::image_callback(sensor_msgs::msg::Image_<std::allocator<void> >::SharedPtr)’:
+/home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:113:35: error: ‘ObjectPosition’ was not declared in this scope; did you mean ‘service_robot_system::msg::ObjectPosition’?
+  113 |       auto msg = std::make_unique<ObjectPosition>();
+      |                                   ^~~~~~~~~~~~~~
+      |                                   service_robot_system::msg::ObjectPosition
+In file included from /home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/msg/object_position.hpp:7,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/object_detector_node.hpp:10,
+                 from /home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:1:
+/home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/msg/detail/object_position__struct.hpp:179:7: note: ‘service_robot_system::msg::ObjectPosition’ declared here
+  179 | using ObjectPosition =
+      |       ^~~~~~~~~~~~~~
+/home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:113:50: error: no matching function for call to ‘make_unique<<expression error> >()’
+  113 |       auto msg = std::make_unique<ObjectPosition>();
+      |                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+In file included from /usr/include/c++/11/memory:76,
+                 from /opt/ros/humble/include/rclcpp_lifecycle/rclcpp_lifecycle/lifecycle_node.hpp:40,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/object_detector_node.hpp:4,
+                 from /home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:1:
+/usr/include/c++/11/bits/unique_ptr.h:961:5: note: candidate: ‘template<class _Tp, class ... _Args> typename std::_MakeUniq<_Tp>::__single_object std::make_unique(_Args&& ...)’
+  961 |     make_unique(_Args&&... __args)
+      |     ^~~~~~~~~~~
+/usr/include/c++/11/bits/unique_ptr.h:961:5: note:   template argument deduction/substitution failed:
+/home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:113:50: error: template argument 1 is invalid
+  113 |       auto msg = std::make_unique<ObjectPosition>();
+      |                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+In file included from /usr/include/c++/11/memory:76,
+                 from /opt/ros/humble/include/rclcpp_lifecycle/rclcpp_lifecycle/lifecycle_node.hpp:40,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/object_detector_node.hpp:4,
+                 from /home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:1:
+/usr/include/c++/11/bits/unique_ptr.h:967:5: note: candidate: ‘template<class _Tp> typename std::_MakeUniq<_Tp>::__array std::make_unique(std::size_t)’
+  967 |     make_unique(size_t __num)
+      |     ^~~~~~~~~~~
+/usr/include/c++/11/bits/unique_ptr.h:967:5: note:   template argument deduction/substitution failed:
+/home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:113:50: error: template argument 1 is invalid
+  113 |       auto msg = std::make_unique<ObjectPosition>();
+      |                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+In file included from /usr/include/c++/11/memory:76,
+                 from /opt/ros/humble/include/rclcpp_lifecycle/rclcpp_lifecycle/lifecycle_node.hpp:40,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/object_detector_node.hpp:4,
+                 from /home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:1:
+/usr/include/c++/11/bits/unique_ptr.h:973:5: note: candidate: ‘template<class _Tp, class ... _Args> typename std::_MakeUniq<_Tp>::__invalid_type std::make_unique(_Args&& ...)’ (deleted)
+  973 |     make_unique(_Args&&...) = delete;
+      |     ^~~~~~~~~~~
+/usr/include/c++/11/bits/unique_ptr.h:973:5: note:   template argument deduction/substitution failed:
+/home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:113:50: error: template argument 1 is invalid
+  113 |       auto msg = std::make_unique<ObjectPosition>();
+      |                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+/home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:120:21: error: base operand of ‘->’ is not a pointer
+  120 |       detection_pub_->publish(std::move(msg));
+      |                     ^~
+gmake[2]: *** [CMakeFiles/task_executor_node.dir/build.make:76：CMakeFiles/task_executor_node.dir/src/task_executor_node.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:672：CMakeFiles/task_executor_node.dir/all] 错误 2
+gmake[1]: *** 正在等待未完成的任务....
+gmake[2]: *** [CMakeFiles/object_detector_node.dir/build.make:76：CMakeFiles/object_detector_node.dir/src/object_detector_node.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:645：CMakeFiles/object_detector_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

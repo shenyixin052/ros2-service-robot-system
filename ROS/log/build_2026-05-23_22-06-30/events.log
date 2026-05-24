@@ -1,0 +1,68 @@
+[0.000000] (-) TimerEvent: {}
+[0.000121] (service_robot_system) JobQueued: {'identifier': 'service_robot_system', 'dependencies': OrderedDict()}
+[0.000225] (service_robot_system) JobStarted: {'identifier': 'service_robot_system'}
+[0.016677] (service_robot_system) JobProgress: {'identifier': 'service_robot_system', 'progress': 'cmake'}
+[0.019885] (service_robot_system) JobProgress: {'identifier': 'service_robot_system', 'progress': 'build'}
+[0.020000] (service_robot_system) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ros2/ROS/build/service_robot_system', '--', '-j2', '-l2'], 'cwd': '/home/ros2/ROS/build/service_robot_system', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'ros2'), ('npm_config_user_agent', 'npm/undefined node/v24.3.0 linux x64 workspaces/false'), ('SSH_CLIENT', 'fe80::62c5:f855:ef55:53a3%ens33 53290 22'), ('AGENT', '1'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('OPENCODE_PROCESS_ROLE', 'worker'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('OPENCODE_RUN_ID', '0d5a9594-004b-446f-9b69-00f4cb1fd02e'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '19'), ('ROS_LOCALHOST_ONLY', '0'), ('OPENCODE', '1'), ('PATH', '/home/ros2/.local/bin:/home/ros2/.local/bin:/home/ros2/.opencode/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ros2/.fishros/bin/'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('OPENCODE_PID', '284488'), ('LANG', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/ros2/ROS/build/service_robot_system'), ('TURTLEBOT3_MODEL', 'burger'), ('SSH_CONNECTION', 'fe80::62c5:f855:ef55:53a3%ens33 53290 fe80::20c:29ff:fe7a:372d%ens33 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.100365] (-) TimerEvent: {}
+[0.200936] (-) TimerEvent: {}
+[0.223941] (service_robot_system) StdoutLine: {'line': b'[  1%] Built target service_robot_system__rs\n'}
+[0.256787] (service_robot_system) StdoutLine: {'line': b'[ 10%] Built target service_robot_system__rosidl_generator_c\n'}
+[0.303449] (-) TimerEvent: {}
+[0.309943] (service_robot_system) StdoutLine: {'line': b'[ 12%] Built target service_robot_system__cpp\n'}
+[0.386700] (service_robot_system) StdoutLine: {'line': b'[ 12%] Built target ament_cmake_python_copy_service_robot_system\n'}
+[0.407477] (-) TimerEvent: {}
+[0.433634] (service_robot_system) StdoutLine: {'line': b'[ 21%] Built target service_robot_system__rosidl_typesupport_fastrtps_c\n'}
+[0.511206] (-) TimerEvent: {}
+[0.518090] (service_robot_system) StdoutLine: {'line': b'[ 30%] Built target service_robot_system__rosidl_typesupport_fastrtps_cpp\n'}
+[0.550706] (service_robot_system) StdoutLine: {'line': b'[ 39%] Built target service_robot_system__rosidl_typesupport_introspection_c\n'}
+[0.600433] (service_robot_system) StdoutLine: {'line': b'[ 48%] Built target service_robot_system__rosidl_typesupport_c\n'}
+[0.611148] (-) TimerEvent: {}
+[0.682228] (service_robot_system) StdoutLine: {'line': b'[ 66%] Built target service_robot_system__rosidl_typesupport_cpp\n'}
+[0.682497] (service_robot_system) StdoutLine: {'line': b'[ 66%] Built target service_robot_system__rosidl_typesupport_introspection_cpp\n'}
+[0.711487] (-) TimerEvent: {}
+[0.764935] (service_robot_system) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target navigation_controller_node\n'}
+[0.813883] (-) TimerEvent: {}
+[0.852573] (service_robot_system) StdoutLine: {'line': b'[ 69%] Built target navigation_controller_node\n'}
+[0.914339] (-) TimerEvent: {}
+[0.935410] (service_robot_system) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target object_detector_node\n'}
+[1.014673] (-) TimerEvent: {}
+[1.026755] (service_robot_system) StdoutLine: {'line': b'[ 71%] Building CXX object CMakeFiles/object_detector_node.dir/src/object_detector_node.cpp.o\n'}
+[1.116415] (-) TimerEvent: {}
+[1.218425] (-) TimerEvent: {}
+[1.319879] (-) TimerEvent: {}
+[1.400908] (service_robot_system) StdoutLine: {'line': b'running egg_info\n'}
+[1.402767] (service_robot_system) StdoutLine: {'line': b'writing service_robot_system.egg-info/PKG-INFO\n'}
+[1.404886] (service_robot_system) StdoutLine: {'line': b'writing dependency_links to service_robot_system.egg-info/dependency_links.txt\n'}
+[1.411426] (service_robot_system) StdoutLine: {'line': b'writing top-level names to service_robot_system.egg-info/top_level.txt\n'}
+[1.415817] (service_robot_system) StdoutLine: {'line': b"reading manifest file 'service_robot_system.egg-info/SOURCES.txt'\n"}
+[1.419093] (service_robot_system) StdoutLine: {'line': b"writing manifest file 'service_robot_system.egg-info/SOURCES.txt'\n"}
+[1.424387] (-) TimerEvent: {}
+[1.519135] (service_robot_system) StdoutLine: {'line': b'[ 71%] Built target ament_cmake_python_build_service_robot_system_egg\n'}
+[1.524917] (-) TimerEvent: {}
+[1.585478] (service_robot_system) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target task_executor_node\n'}
+[1.626646] (-) TimerEvent: {}
+[1.636402] (service_robot_system) StdoutLine: {'line': b'[ 75%] Built target task_executor_node\n'}
+[1.727267] (-) TimerEvent: {}
+[1.742234] (service_robot_system) StdoutLine: {'line': b'[ 78%] Built target task_scheduler_node\n'}
+[1.817462] (service_robot_system) StdoutLine: {'line': b'[ 78%] Built target service_robot_system\n'}
+[1.828713] (-) TimerEvent: {}
+[1.901243] (service_robot_system) StdoutLine: {'line': b'[ 80%] Built target service_robot_system__py\n'}
+[1.929752] (-) TimerEvent: {}
+[1.988228] (service_robot_system) StdoutLine: {'line': b'[ 87%] Built target service_robot_system__rosidl_generator_py\n'}
+[2.030199] (-) TimerEvent: {}
+[2.068697] (service_robot_system) StdoutLine: {'line': b'[ 91%] Built target service_robot_system__rosidl_typesupport_fastrtps_c__pyext\n'}
+[2.105078] (service_robot_system) StderrLine: {'line': b'In file included from /home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:1:\n'}
+[2.106305] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/include/service_robot_system/object_detector_node.hpp:7:10: fatal error: visualization_msgs/msg/marker_array.hpp: \xe6\xb2\xa1\xe6\x9c\x89\xe9\x82\xa3\xe4\xb8\xaa\xe6\x96\x87\xe4\xbb\xb6\xe6\x88\x96\xe7\x9b\xae\xe5\xbd\x95\n'}
+[2.106790] (service_robot_system) StderrLine: {'line': b'    7 | #include <visualization_msgs/msg/marker_array.hpp>\n'}
+[2.106866] (service_robot_system) StderrLine: {'line': b'      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n'}
+[2.106923] (service_robot_system) StderrLine: {'line': b'compilation terminated.\n'}
+[2.124326] (service_robot_system) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/object_detector_node.dir/build.make:76\xef\xbc\x9aCMakeFiles/object_detector_node.dir/src/object_detector_node.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[2.124913] (service_robot_system) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:645\xef\xbc\x9aCMakeFiles/object_detector_node.dir/all] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[2.124998] (service_robot_system) StderrLine: {'line': b'gmake[1]: *** \xe6\xad\xa3\xe5\x9c\xa8\xe7\xad\x89\xe5\xbe\x85\xe6\x9c\xaa\xe5\xae\x8c\xe6\x88\x90\xe7\x9a\x84\xe4\xbb\xbb\xe5\x8a\xa1....\n'}
+[2.131824] (-) TimerEvent: {}
+[2.163314] (service_robot_system) StdoutLine: {'line': b'[ 94%] Built target service_robot_system__rosidl_typesupport_introspection_c__pyext\n'}
+[2.169562] (service_robot_system) StderrLine: {'line': b'gmake: *** [Makefile:146\xef\xbc\x9aall] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[2.178780] (service_robot_system) CommandEnded: {'returncode': 2}
+[2.208507] (service_robot_system) JobEnded: {'identifier': 'service_robot_system', 'rc': 2}
+[2.215491] (-) EventReactorShutdown: {}

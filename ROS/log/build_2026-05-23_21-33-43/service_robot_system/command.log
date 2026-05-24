@@ -1,0 +1,2 @@
+Invoking command in '/home/ros2/ROS/build/service_robot_system': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/ROS/src/service_robot_system -DCMAKE_INSTALL_PREFIX=/home/ros2/ROS/install/service_robot_system
+Invoked command in '/home/ros2/ROS/build/service_robot_system' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ros2/ROS/src/service_robot_system -DCMAKE_INSTALL_PREFIX=/home/ros2/ROS/install/service_robot_system

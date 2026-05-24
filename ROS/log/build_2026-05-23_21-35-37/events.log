@@ -1,0 +1,201 @@
+[0.000000] (-) TimerEvent: {}
+[0.000250] (service_robot_system) JobQueued: {'identifier': 'service_robot_system', 'dependencies': OrderedDict()}
+[0.001613] (service_robot_system) JobStarted: {'identifier': 'service_robot_system'}
+[0.062989] (service_robot_system) JobProgress: {'identifier': 'service_robot_system', 'progress': 'cmake'}
+[0.069509] (service_robot_system) JobProgress: {'identifier': 'service_robot_system', 'progress': 'build'}
+[0.069613] (service_robot_system) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/ros2/ROS/build/service_robot_system', '--', '-j2', '-l2'], 'cwd': '/home/ros2/ROS/build/service_robot_system', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'ros2'), ('npm_config_user_agent', 'npm/undefined node/v24.3.0 linux x64 workspaces/false'), ('SSH_CLIENT', 'fe80::62c5:f855:ef55:53a3%ens33 53290 22'), ('AGENT', '1'), ('XDG_SESSION_TYPE', 'tty'), ('SHLVL', '2'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('OPENCODE_PROCESS_ROLE', 'worker'), ('MOTD_SHOWN', 'pam'), ('HOME', '/home/ros2'), ('OLDPWD', '/home/ros2/ROS'), ('SSH_TTY', '/dev/pts/0'), ('ROS_PYTHON_VERSION', '3'), ('OPENCODE_RUN_ID', '0d5a9594-004b-446f-9b69-00f4cb1fd02e'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'ros2'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', '19'), ('ROS_LOCALHOST_ONLY', '0'), ('OPENCODE', '1'), ('PATH', '/home/ros2/.local/bin:/home/ros2/.local/bin:/home/ros2/.opencode/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/ros2/.fishros/bin/'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('OPENCODE_PID', '284488'), ('LANG', 'zh_CN.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('ROS_DOMAIN_ID', '0'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/ros2/ROS/build/service_robot_system'), ('TURTLEBOT3_MODEL', 'burger'), ('SSH_CONNECTION', 'fe80::62c5:f855:ef55:53a3%ens33 53290 fe80::20c:29ff:fe7a:372d%ens33 22'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.099184] (-) TimerEvent: {}
+[0.200642] (-) TimerEvent: {}
+[0.302648] (-) TimerEvent: {}
+[0.308498] (service_robot_system) StdoutLine: {'line': b'[  1%] Built target service_robot_system__rs\n'}
+[0.369674] (service_robot_system) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target service_robot_system__rosidl_generator_c\n'}
+[0.403000] (-) TimerEvent: {}
+[0.415180] (service_robot_system) StdoutLine: {'line': b'[ 10%] Built target service_robot_system__rosidl_generator_c\n'}
+[0.476017] (service_robot_system) StdoutLine: {'line': b'[ 12%] Built target service_robot_system__cpp\n'}
+[0.503310] (-) TimerEvent: {}
+[0.573132] (service_robot_system) StdoutLine: {'line': b'[ 12%] Built target ament_cmake_python_copy_service_robot_system\n'}
+[0.603659] (-) TimerEvent: {}
+[0.610244] (service_robot_system) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target service_robot_system__rosidl_typesupport_fastrtps_c\n'}
+[0.644833] (service_robot_system) StdoutLine: {'line': b'[ 21%] Built target service_robot_system__rosidl_typesupport_fastrtps_c\n'}
+[0.689187] (service_robot_system) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target service_robot_system__rosidl_typesupport_fastrtps_cpp\n'}
+[0.704544] (-) TimerEvent: {}
+[0.749423] (service_robot_system) StdoutLine: {'line': b'[ 30%] Built target service_robot_system__rosidl_typesupport_fastrtps_cpp\n'}
+[0.793016] (service_robot_system) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target service_robot_system__rosidl_typesupport_introspection_c\n'}
+[0.805065] (-) TimerEvent: {}
+[0.831830] (service_robot_system) StdoutLine: {'line': b'[ 39%] Built target service_robot_system__rosidl_typesupport_introspection_c\n'}
+[0.876369] (service_robot_system) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target service_robot_system__rosidl_typesupport_c\n'}
+[0.906293] (-) TimerEvent: {}
+[0.911670] (service_robot_system) StdoutLine: {'line': b'[ 48%] Built target service_robot_system__rosidl_typesupport_c\n'}
+[0.959889] (service_robot_system) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target service_robot_system__rosidl_typesupport_introspection_cpp\n'}
+[1.008965] (-) TimerEvent: {}
+[1.013444] (service_robot_system) StdoutLine: {'line': b'[ 57%] Built target service_robot_system__rosidl_typesupport_introspection_cpp\n'}
+[1.056324] (service_robot_system) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target service_robot_system__rosidl_typesupport_cpp\n'}
+[1.102186] (service_robot_system) StdoutLine: {'line': b'[ 66%] Built target service_robot_system__rosidl_typesupport_cpp\n'}
+[1.109449] (-) TimerEvent: {}
+[1.210092] (-) TimerEvent: {}
+[1.311688] (-) TimerEvent: {}
+[1.412568] (-) TimerEvent: {}
+[1.513384] (-) TimerEvent: {}
+[1.615246] (-) TimerEvent: {}
+[1.643104] (service_robot_system) StdoutLine: {'line': b'running egg_info\n'}
+[1.644835] (service_robot_system) StdoutLine: {'line': b'writing service_robot_system.egg-info/PKG-INFO\n'}
+[1.647993] (service_robot_system) StdoutLine: {'line': b'writing dependency_links to service_robot_system.egg-info/dependency_links.txt\n'}
+[1.648152] (service_robot_system) StdoutLine: {'line': b'writing top-level names to service_robot_system.egg-info/top_level.txt\n'}
+[1.658663] (service_robot_system) StdoutLine: {'line': b"reading manifest file 'service_robot_system.egg-info/SOURCES.txt'\n"}
+[1.658858] (service_robot_system) StdoutLine: {'line': b"writing manifest file 'service_robot_system.egg-info/SOURCES.txt'\n"}
+[1.715614] (-) TimerEvent: {}
+[1.732635] (service_robot_system) StdoutLine: {'line': b'[ 66%] Built target ament_cmake_python_build_service_robot_system_egg\n'}
+[1.801126] (service_robot_system) StdoutLine: {'line': b'[ 66%] Built target service_robot_system\n'}
+[1.816202] (-) TimerEvent: {}
+[1.845444] (service_robot_system) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target navigation_controller_node\n'}
+[1.886300] (service_robot_system) StdoutLine: {'line': b'[ 67%] Building CXX object CMakeFiles/navigation_controller_node.dir/src/navigation_controller_node.cpp.o\n'}
+[1.917713] (-) TimerEvent: {}
+[2.019740] (-) TimerEvent: {}
+[2.120508] (-) TimerEvent: {}
+[2.222234] (-) TimerEvent: {}
+[2.323410] (-) TimerEvent: {}
+[2.424420] (-) TimerEvent: {}
+[2.525832] (-) TimerEvent: {}
+[2.627448] (-) TimerEvent: {}
+[2.728269] (-) TimerEvent: {}
+[2.829011] (-) TimerEvent: {}
+[2.931680] (-) TimerEvent: {}
+[3.032052] (-) TimerEvent: {}
+[3.132852] (-) TimerEvent: {}
+[3.234879] (-) TimerEvent: {}
+[3.335933] (-) TimerEvent: {}
+[3.438600] (-) TimerEvent: {}
+[3.539075] (-) TimerEvent: {}
+[3.640455] (-) TimerEvent: {}
+[3.743768] (-) TimerEvent: {}
+[3.845012] (-) TimerEvent: {}
+[3.946263] (-) TimerEvent: {}
+[4.048545] (-) TimerEvent: {}
+[4.149707] (-) TimerEvent: {}
+[4.251888] (-) TimerEvent: {}
+[4.352780] (-) TimerEvent: {}
+[4.453284] (-) TimerEvent: {}
+[4.554054] (-) TimerEvent: {}
+[4.654874] (-) TimerEvent: {}
+[4.755778] (-) TimerEvent: {}
+[4.858539] (-) TimerEvent: {}
+[4.959215] (-) TimerEvent: {}
+[5.061211] (-) TimerEvent: {}
+[5.162132] (-) TimerEvent: {}
+[5.263094] (-) TimerEvent: {}
+[5.364311] (-) TimerEvent: {}
+[5.466386] (-) TimerEvent: {}
+[5.567407] (-) TimerEvent: {}
+[5.668750] (-) TimerEvent: {}
+[5.769719] (-) TimerEvent: {}
+[5.870283] (-) TimerEvent: {}
+[5.971334] (-) TimerEvent: {}
+[6.077977] (-) TimerEvent: {}
+[6.178958] (-) TimerEvent: {}
+[6.279346] (-) TimerEvent: {}
+[6.383826] (-) TimerEvent: {}
+[6.485960] (-) TimerEvent: {}
+[6.586744] (-) TimerEvent: {}
+[6.689887] (-) TimerEvent: {}
+[6.790712] (-) TimerEvent: {}
+[6.895910] (-) TimerEvent: {}
+[6.997628] (-) TimerEvent: {}
+[7.098309] (-) TimerEvent: {}
+[7.198910] (-) TimerEvent: {}
+[7.300400] (-) TimerEvent: {}
+[7.402002] (-) TimerEvent: {}
+[7.502834] (-) TimerEvent: {}
+[7.604522] (-) TimerEvent: {}
+[7.706671] (-) TimerEvent: {}
+[7.808167] (-) TimerEvent: {}
+[7.909492] (-) TimerEvent: {}
+[8.010440] (-) TimerEvent: {}
+[8.111871] (-) TimerEvent: {}
+[8.212664] (-) TimerEvent: {}
+[8.315641] (-) TimerEvent: {}
+[8.416709] (-) TimerEvent: {}
+[8.518948] (-) TimerEvent: {}
+[8.620047] (-) TimerEvent: {}
+[8.722824] (-) TimerEvent: {}
+[8.823510] (-) TimerEvent: {}
+[8.925413] (-) TimerEvent: {}
+[9.027913] (-) TimerEvent: {}
+[9.129068] (-) TimerEvent: {}
+[9.229503] (-) TimerEvent: {}
+[9.329978] (-) TimerEvent: {}
+[9.430678] (-) TimerEvent: {}
+[9.532009] (-) TimerEvent: {}
+[9.633085] (-) TimerEvent: {}
+[9.735430] (-) TimerEvent: {}
+[9.836143] (-) TimerEvent: {}
+[9.937148] (-) TimerEvent: {}
+[10.049095] (-) TimerEvent: {}
+[10.150012] (-) TimerEvent: {}
+[10.252420] (-) TimerEvent: {}
+[10.353278] (-) TimerEvent: {}
+[10.454611] (-) TimerEvent: {}
+[10.555215] (-) TimerEvent: {}
+[10.656364] (-) TimerEvent: {}
+[10.757695] (-) TimerEvent: {}
+[10.860004] (-) TimerEvent: {}
+[10.960550] (-) TimerEvent: {}
+[11.064278] (-) TimerEvent: {}
+[11.165225] (-) TimerEvent: {}
+[11.266289] (-) TimerEvent: {}
+[11.368916] (-) TimerEvent: {}
+[11.469888] (-) TimerEvent: {}
+[11.570637] (-) TimerEvent: {}
+[11.673272] (-) TimerEvent: {}
+[11.774509] (-) TimerEvent: {}
+[11.875492] (-) TimerEvent: {}
+[11.980879] (-) TimerEvent: {}
+[12.088185] (-) TimerEvent: {}
+[12.189298] (-) TimerEvent: {}
+[12.289893] (-) TimerEvent: {}
+[12.391787] (-) TimerEvent: {}
+[12.492786] (-) TimerEvent: {}
+[12.594117] (-) TimerEvent: {}
+[12.694805] (-) TimerEvent: {}
+[12.796639] (-) TimerEvent: {}
+[12.897405] (-) TimerEvent: {}
+[12.997738] (-) TimerEvent: {}
+[13.098663] (-) TimerEvent: {}
+[13.201462] (-) TimerEvent: {}
+[13.302727] (-) TimerEvent: {}
+[13.403393] (-) TimerEvent: {}
+[13.489295] (service_robot_system) StdoutLine: {'line': b'[ 69%] Linking CXX executable navigation_controller_node\n'}
+[13.507225] (-) TimerEvent: {}
+[13.608151] (-) TimerEvent: {}
+[13.709865] (-) TimerEvent: {}
+[13.810695] (-) TimerEvent: {}
+[13.911574] (-) TimerEvent: {}
+[14.012430] (-) TimerEvent: {}
+[14.113694] (-) TimerEvent: {}
+[14.214392] (-) TimerEvent: {}
+[14.316195] (-) TimerEvent: {}
+[14.416730] (-) TimerEvent: {}
+[14.518121] (-) TimerEvent: {}
+[14.620009] (-) TimerEvent: {}
+[14.720679] (-) TimerEvent: {}
+[14.821576] (-) TimerEvent: {}
+[14.897942] (service_robot_system) StdoutLine: {'line': b'[ 69%] Built target navigation_controller_node\n'}
+[14.922237] (-) TimerEvent: {}
+[14.980745] (service_robot_system) StdoutLine: {'line': b'[ 71%] Building CXX object CMakeFiles/object_detector_node.dir/src/object_detector_node.cpp.o\n'}
+[15.024250] (-) TimerEvent: {}
+[15.124652] (-) TimerEvent: {}
+[15.225395] (-) TimerEvent: {}
+[15.326377] (-) TimerEvent: {}
+[15.427212] (-) TimerEvent: {}
+[15.527796] (-) TimerEvent: {}
+[15.628270] (-) TimerEvent: {}
+[15.728842] (-) TimerEvent: {}
+[15.736171] (service_robot_system) StderrLine: {'line': b'/home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:3:10: fatal error: cv_bridge/cv_bridge.hpp: \xe6\xb2\xa1\xe6\x9c\x89\xe9\x82\xa3\xe4\xb8\xaa\xe6\x96\x87\xe4\xbb\xb6\xe6\x88\x96\xe7\x9b\xae\xe5\xbd\x95\n'}
+[15.736690] (service_robot_system) StderrLine: {'line': b'    3 | #include <cv_bridge/cv_bridge.hpp>\n'}
+[15.736790] (service_robot_system) StderrLine: {'line': b'      |          ^~~~~~~~~~~~~~~~~~~~~~~~~\n'}
+[15.736876] (service_robot_system) StderrLine: {'line': b'compilation terminated.\n'}
+[15.753148] (service_robot_system) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/object_detector_node.dir/build.make:76\xef\xbc\x9aCMakeFiles/object_detector_node.dir/src/object_detector_node.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[15.754783] (service_robot_system) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:645\xef\xbc\x9aCMakeFiles/object_detector_node.dir/all] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[15.756199] (service_robot_system) StderrLine: {'line': b'gmake: *** [Makefile:146\xef\xbc\x9aall] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[15.761875] (service_robot_system) CommandEnded: {'returncode': 2}
+[15.784219] (service_robot_system) JobEnded: {'identifier': 'service_robot_system', 'rc': 2}
+[15.796335] (-) EventReactorShutdown: {}

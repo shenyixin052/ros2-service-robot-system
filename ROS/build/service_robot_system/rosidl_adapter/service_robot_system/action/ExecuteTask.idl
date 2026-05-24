@@ -1,0 +1,28 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from service_robot_system/action/ExecuteTask.action
+// generated code does not contain a copyright notice
+
+
+module service_robot_system {
+  module action {
+    @verbatim (language="comment", text=
+      "任务名称")
+    struct ExecuteTask_Goal {
+      string task_name;
+    };
+    @verbatim (language="comment", text=
+      "结果")
+    struct ExecuteTask_Result {
+      boolean success;
+
+      string message;
+    };
+    @verbatim (language="comment", text=
+      "反馈")
+    struct ExecuteTask_Feedback {
+      float progress_percent;
+
+      string current_step;
+    };
+  };
+};

@@ -1,0 +1,38 @@
+[  1%] Built target service_robot_system__rs
+[ 10%] Built target service_robot_system__rosidl_generator_c
+[ 12%] Built target service_robot_system__cpp
+[ 12%] Built target ament_cmake_python_copy_service_robot_system
+[ 21%] Built target service_robot_system__rosidl_typesupport_fastrtps_c
+[ 30%] Built target service_robot_system__rosidl_typesupport_fastrtps_cpp
+[ 39%] Built target service_robot_system__rosidl_typesupport_introspection_c
+[ 48%] Built target service_robot_system__rosidl_typesupport_c
+[ 66%] Built target service_robot_system__rosidl_typesupport_cpp
+[ 66%] Built target service_robot_system__rosidl_typesupport_introspection_cpp
+Consolidate compiler generated dependencies of target navigation_controller_node
+[ 69%] Built target navigation_controller_node
+Consolidate compiler generated dependencies of target object_detector_node
+[ 71%] Building CXX object CMakeFiles/object_detector_node.dir/src/object_detector_node.cpp.o
+running egg_info
+writing service_robot_system.egg-info/PKG-INFO
+writing dependency_links to service_robot_system.egg-info/dependency_links.txt
+writing top-level names to service_robot_system.egg-info/top_level.txt
+reading manifest file 'service_robot_system.egg-info/SOURCES.txt'
+writing manifest file 'service_robot_system.egg-info/SOURCES.txt'
+[ 71%] Built target ament_cmake_python_build_service_robot_system_egg
+Consolidate compiler generated dependencies of target task_executor_node
+[ 75%] Built target task_executor_node
+[ 78%] Built target task_scheduler_node
+[ 78%] Built target service_robot_system
+[ 80%] Built target service_robot_system__py
+[ 87%] Built target service_robot_system__rosidl_generator_py
+[ 91%] Built target service_robot_system__rosidl_typesupport_fastrtps_c__pyext
+In file included from /home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:1:
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/object_detector_node.hpp:7:10: fatal error: visualization_msgs/msg/marker_array.hpp: 没有那个文件或目录
+    7 | #include <visualization_msgs/msg/marker_array.hpp>
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+gmake[2]: *** [CMakeFiles/object_detector_node.dir/build.make:76：CMakeFiles/object_detector_node.dir/src/object_detector_node.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:645：CMakeFiles/object_detector_node.dir/all] 错误 2
+gmake[1]: *** 正在等待未完成的任务....
+[ 94%] Built target service_robot_system__rosidl_typesupport_introspection_c__pyext
+gmake: *** [Makefile:146：all] 错误 2

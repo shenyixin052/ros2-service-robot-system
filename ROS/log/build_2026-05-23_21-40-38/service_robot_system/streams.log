@@ -1,0 +1,270 @@
+[0.036s] Invoking command in '/home/ros2/ROS/build/service_robot_system': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS/build/service_robot_system -- -j2 -l2
+[0.286s] [  8%] Built target service_robot_system__rosidl_generator_c
+[0.307s] [ 10%] Built target service_robot_system__rs
+[0.357s] [ 12%] Built target service_robot_system__cpp
+[0.416s] [ 21%] Built target service_robot_system__rosidl_typesupport_introspection_c
+[0.437s] [ 30%] Built target service_robot_system__rosidl_typesupport_c
+[0.544s] [ 39%] Built target service_robot_system__rosidl_typesupport_cpp
+[0.557s] [ 48%] Built target service_robot_system__rosidl_typesupport_introspection_cpp
+[0.655s] [ 48%] Built target ament_cmake_python_copy_service_robot_system
+[0.686s] [ 51%] Built target navigation_controller_node
+[0.718s] Consolidate compiler generated dependencies of target object_detector_node
+[0.753s] Consolidate compiler generated dependencies of target task_executor_node
+[0.805s] [ 55%] Built target object_detector_node
+[0.839s] [ 58%] Built target task_executor_node
+[0.862s] Consolidate compiler generated dependencies of target task_scheduler_node
+[0.940s] [ 64%] Building CXX object CMakeFiles/task_scheduler_node.dir/src/task_scheduler_node.cpp.o
+[0.940s] [ 69%] Built target service_robot_system__rosidl_typesupport_fastrtps_c
+[1.069s] [ 78%] Built target service_robot_system__rosidl_typesupport_fastrtps_cpp
+[1.788s] running egg_info
+[1.794s] writing service_robot_system.egg-info/PKG-INFO
+[1.794s] writing dependency_links to service_robot_system.egg-info/dependency_links.txt
+[1.797s] writing top-level names to service_robot_system.egg-info/top_level.txt
+[1.805s] reading manifest file 'service_robot_system.egg-info/SOURCES.txt'
+[1.806s] writing manifest file 'service_robot_system.egg-info/SOURCES.txt'
+[1.937s] [ 78%] Built target ament_cmake_python_build_service_robot_system_egg
+[2.059s] [ 78%] Built target service_robot_system
+[2.197s] [ 80%] Generating Python code for ROS interfaces
+[7.523s] [ 80%] Built target service_robot_system__py
+[12.079s] [ 82%] Linking CXX executable task_scheduler_node
+[12.657s] [ 82%] Built target task_scheduler_node
+[12.726s] [ 83%] Building C object CMakeFiles/service_robot_system__rosidl_generator_py.dir/rosidl_generator_py/service_robot_system/action/_navigate_to_pose_s.c.o
+[13.302s] [ 85%] Building C object CMakeFiles/service_robot_system__rosidl_generator_py.dir/rosidl_generator_py/service_robot_system/action/_execute_task_s.c.o
+[13.634s] [ 87%] Building C object CMakeFiles/service_robot_system__rosidl_generator_py.dir/rosidl_generator_py/service_robot_system/msg/_object_position_s.c.o
+[13.889s] [ 89%] Linking C shared library rosidl_generator_py/service_robot_system/libservice_robot_system__rosidl_generator_py.so
+[14.035s] [ 89%] Built target service_robot_system__rosidl_generator_py
+[14.106s] [ 91%] Building C object CMakeFiles/service_robot_system__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/service_robot_system/_service_robot_system_s.ep.rosidl_typesupport_fastrtps_c.c.o
+[14.460s] [ 92%] Linking C shared library rosidl_generator_py/service_robot_system/service_robot_system_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[14.595s] [ 92%] Built target service_robot_system__rosidl_typesupport_fastrtps_c__pyext
+[14.661s] [ 94%] Building C object CMakeFiles/service_robot_system__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/service_robot_system/_service_robot_system_s.ep.rosidl_typesupport_introspection_c.c.o
+[15.043s] [ 96%] Linking C shared library rosidl_generator_py/service_robot_system/service_robot_system_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[15.186s] [ 96%] Built target service_robot_system__rosidl_typesupport_introspection_c__pyext
+[15.261s] [ 98%] Building C object CMakeFiles/service_robot_system__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/service_robot_system/_service_robot_system_s.ep.rosidl_typesupport_c.c.o
+[15.620s] [100%] Linking C shared library rosidl_generator_py/service_robot_system/service_robot_system_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[15.737s] [100%] Built target service_robot_system__rosidl_typesupport_c__pyext
+[15.790s] Invoked command in '/home/ros2/ROS/build/service_robot_system' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS/build/service_robot_system -- -j2 -l2
+[15.817s] Invoking command in '/home/ros2/ROS/build/service_robot_system': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/ROS/build/service_robot_system
+[15.846s] -- Install configuration: ""
+[15.847s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/ament_index/resource_index/rosidl_interfaces/service_robot_system
+[15.848s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system
+[15.849s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg
+[15.853s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/object_position.h
+[15.855s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail
+[15.855s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__type_support.h
+[15.855s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__struct.h
+[15.855s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__functions.h
+[15.855s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__functions.c
+[15.855s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/rosidl_generator_c__visibility_control.h
+[15.855s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action
+[15.855s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/navigate_to_pose.h
+[15.855s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/execute_task.h
+[15.856s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail
+[15.856s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__functions.c
+[15.858s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__struct.h
+[15.858s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__functions.h
+[15.858s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__type_support.h
+[15.860s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__functions.c
+[15.860s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__struct.h
+[15.860s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__type_support.h
+[15.861s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__functions.h
+[15.862s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/environment/library_path.sh
+[15.863s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/environment/library_path.dsv
+[15.864s] -- Installing: /home/ros2/ROS/install/service_robot_system/lib/libservice_robot_system__rosidl_generator_c.so
+[15.866s] -- Set runtime path of "/home/ros2/ROS/install/service_robot_system/lib/libservice_robot_system__rosidl_generator_c.so" to ""
+[15.866s] -- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system
+[15.866s] -- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg
+[15.867s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[15.867s] -- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail
+[15.871s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__rosidl_typesupport_fastrtps_c.h
+[15.871s] -- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action
+[15.871s] -- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail
+[15.871s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__rosidl_typesupport_fastrtps_c.h
+[15.872s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__rosidl_typesupport_fastrtps_c.h
+[15.872s] -- Installing: /home/ros2/ROS/install/service_robot_system/lib/libservice_robot_system__rosidl_typesupport_fastrtps_c.so
+[15.872s] -- Set runtime path of "/home/ros2/ROS/install/service_robot_system/lib/libservice_robot_system__rosidl_typesupport_fastrtps_c.so" to ""
+[15.872s] -- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system
+[15.872s] -- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg
+[15.872s] -- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail
+[15.872s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__struct.hpp
+[15.872s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__type_support.hpp
+[15.872s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__builder.hpp
+[15.872s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__traits.hpp
+[15.872s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/rosidl_generator_cpp__visibility_control.hpp
+[15.873s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/object_position.hpp
+[15.873s] -- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action
+[15.873s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/navigate_to_pose.hpp
+[15.873s] -- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail
+[15.873s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__builder.hpp
+[15.873s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__traits.hpp
+[15.873s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__struct.hpp
+[15.873s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__type_support.hpp
+[15.873s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__struct.hpp
+[15.874s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__traits.hpp
+[15.874s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__type_support.hpp
+[15.875s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__builder.hpp
+[15.875s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/execute_task.hpp
+[15.876s] -- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system
+[15.877s] -- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg
+[15.877s] -- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail
+[15.878s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/dds_fastrtps
+[15.878s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__rosidl_typesupport_fastrtps_cpp.hpp
+[15.878s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[15.878s] -- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action
+[15.878s] -- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail
+[15.878s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/dds_fastrtps
+[15.883s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__rosidl_typesupport_fastrtps_cpp.hpp
+[15.884s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[15.884s] -- Installing: /home/ros2/ROS/install/service_robot_system/lib/libservice_robot_system__rosidl_typesupport_fastrtps_cpp.so
+[15.890s] -- Set runtime path of "/home/ros2/ROS/install/service_robot_system/lib/libservice_robot_system__rosidl_typesupport_fastrtps_cpp.so" to ""
+[15.890s] -- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system
+[15.891s] -- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg
+[15.892s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[15.892s] -- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail
+[15.893s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__type_support.c
+[15.894s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__rosidl_typesupport_introspection_c.h
+[15.895s] -- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action
+[15.895s] -- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail
+[15.897s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__rosidl_typesupport_introspection_c.h
+[15.897s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__type_support.c
+[15.898s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__rosidl_typesupport_introspection_c.h
+[15.898s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__type_support.c
+[15.899s] -- Installing: /home/ros2/ROS/install/service_robot_system/lib/libservice_robot_system__rosidl_typesupport_introspection_c.so
+[15.899s] -- Set runtime path of "/home/ros2/ROS/install/service_robot_system/lib/libservice_robot_system__rosidl_typesupport_introspection_c.so" to ""
+[15.899s] -- Installing: /home/ros2/ROS/install/service_robot_system/lib/libservice_robot_system__rosidl_typesupport_c.so
+[15.899s] -- Set runtime path of "/home/ros2/ROS/install/service_robot_system/lib/libservice_robot_system__rosidl_typesupport_c.so" to ""
+[15.899s] -- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system
+[15.899s] -- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg
+[15.899s] -- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail
+[15.899s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__type_support.cpp
+[15.899s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/msg/detail/object_position__rosidl_typesupport_introspection_cpp.hpp
+[15.899s] -- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action
+[15.899s] -- Up-to-date: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail
+[15.899s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__rosidl_typesupport_introspection_cpp.hpp
+[15.899s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/navigate_to_pose__type_support.cpp
+[15.899s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__rosidl_typesupport_introspection_cpp.hpp
+[15.899s] -- Installing: /home/ros2/ROS/install/service_robot_system/include/service_robot_system/service_robot_system/action/detail/execute_task__type_support.cpp
+[15.901s] -- Installing: /home/ros2/ROS/install/service_robot_system/lib/libservice_robot_system__rosidl_typesupport_introspection_cpp.so
+[15.903s] -- Set runtime path of "/home/ros2/ROS/install/service_robot_system/lib/libservice_robot_system__rosidl_typesupport_introspection_cpp.so" to ""
+[15.903s] -- Installing: /home/ros2/ROS/install/service_robot_system/lib/libservice_robot_system__rosidl_typesupport_cpp.so
+[15.907s] -- Set runtime path of "/home/ros2/ROS/install/service_robot_system/lib/libservice_robot_system__rosidl_typesupport_cpp.so" to ""
+[15.907s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/environment/pythonpath.sh
+[15.907s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/environment/pythonpath.dsv
+[15.907s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system-0.1.0-py3.10.egg-info
+[15.907s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system-0.1.0-py3.10.egg-info/top_level.txt
+[15.907s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system-0.1.0-py3.10.egg-info/SOURCES.txt
+[15.907s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system-0.1.0-py3.10.egg-info/PKG-INFO
+[15.908s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system-0.1.0-py3.10.egg-info/dependency_links.txt
+[15.909s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system
+[15.910s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/__init__.py
+[15.910s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/_service_robot_system_s.ep.rosidl_typesupport_fastrtps_c.c
+[15.912s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/service_robot_system_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[15.918s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/msg
+[15.918s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/msg/_object_position_s.c
+[15.918s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/msg/__init__.py
+[15.919s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/msg/_object_position.py
+[15.919s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/service_robot_system_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[15.919s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/action
+[15.919s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/action/_navigate_to_pose.py
+[15.919s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/action/__init__.py
+[15.919s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/action/_execute_task.py
+[15.920s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/action/_navigate_to_pose_s.c
+[15.921s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/action/_execute_task_s.c
+[15.921s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/service_robot_system_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[15.922s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/_service_robot_system_s.ep.rosidl_typesupport_c.c
+[15.923s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/_service_robot_system_s.ep.rosidl_typesupport_introspection_c.c
+[15.925s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/libservice_robot_system__rosidl_generator_py.so
+[16.036s] Listing '/home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system'...
+[16.036s] Compiling '/home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/__init__.py'...
+[16.036s] Listing '/home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/action'...
+[16.036s] Compiling '/home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/action/__init__.py'...
+[16.036s] Compiling '/home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/action/_execute_task.py'...
+[16.036s] Compiling '/home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/action/_navigate_to_pose.py'...
+[16.036s] Listing '/home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/msg'...
+[16.036s] Compiling '/home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/msg/__init__.py'...
+[16.036s] Compiling '/home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/msg/_object_position.py'...
+[16.048s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/service_robot_system_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[16.048s] -- Set runtime path of "/home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/service_robot_system_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[16.049s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/service_robot_system_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[16.051s] -- Set runtime path of "/home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/service_robot_system_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[16.052s] -- Installing: /home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/service_robot_system_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[16.054s] -- Set runtime path of "/home/ros2/ROS/install/service_robot_system/local/lib/python3.10/dist-packages/service_robot_system/service_robot_system_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[16.055s] -- Installing: /home/ros2/ROS/install/service_robot_system/lib/libservice_robot_system__rosidl_generator_py.so
+[16.055s] -- Set runtime path of "/home/ros2/ROS/install/service_robot_system/lib/libservice_robot_system__rosidl_generator_py.so" to ""
+[16.055s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/ament_index/resource_index/rust_packages/service_robot_system
+[16.055s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/rust
+[16.059s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/rust/src
+[16.059s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/rust/src/lib.rs
+[16.059s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/rust/src/msg
+[16.060s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/rust/src/msg/rmw.rs
+[16.060s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/rust/src/msg.rs
+[16.060s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/rust/src/action
+[16.060s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/rust/src/action/rmw.rs
+[16.060s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/rust/src/action.rs
+[16.060s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/rust/build.rs
+[16.060s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/rust/Cargo.toml
+[16.060s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/action/NavigateToPose.idl
+[16.060s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/action/ExecuteTask.idl
+[16.060s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/msg/ObjectPosition.idl
+[16.060s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/action/NavigateToPose.action
+[16.061s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/action/ExecuteTask.action
+[16.061s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/msg/ObjectPosition.msg
+[16.061s] -- Installing: /home/ros2/ROS/install/service_robot_system/lib/service_robot_system/navigation_controller_node
+[16.066s] -- Set runtime path of "/home/ros2/ROS/install/service_robot_system/lib/service_robot_system/navigation_controller_node" to ""
+[16.066s] -- Installing: /home/ros2/ROS/install/service_robot_system/lib/service_robot_system/object_detector_node
+[16.076s] -- Set runtime path of "/home/ros2/ROS/install/service_robot_system/lib/service_robot_system/object_detector_node" to ""
+[16.077s] -- Installing: /home/ros2/ROS/install/service_robot_system/lib/service_robot_system/task_executor_node
+[16.092s] -- Set runtime path of "/home/ros2/ROS/install/service_robot_system/lib/service_robot_system/task_executor_node" to ""
+[16.092s] -- Installing: /home/ros2/ROS/install/service_robot_system/lib/service_robot_system/task_scheduler_node
+[16.095s] -- Set runtime path of "/home/ros2/ROS/install/service_robot_system/lib/service_robot_system/task_scheduler_node" to ""
+[16.095s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/config
+[16.096s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/config/nav2
+[16.096s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/config/nav2/burger.yaml
+[16.097s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/config/task_config.yaml
+[16.098s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/config/nav_points.yaml
+[16.098s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/launch
+[16.098s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/launch/task_execution.launch.py
+[16.098s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/worlds
+[16.099s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/worlds/custom_map.world
+[16.100s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/worlds/maps
+[16.100s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/worlds/maps/map.pgm
+[16.100s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/worlds/maps/map.yaml
+[16.100s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/ament_index/resource_index/package_run_dependencies/service_robot_system
+[16.100s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/ament_index/resource_index/parent_prefix_path/service_robot_system
+[16.101s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/environment/ament_prefix_path.sh
+[16.103s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/environment/ament_prefix_path.dsv
+[16.103s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/environment/path.sh
+[16.106s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/environment/path.dsv
+[16.106s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/local_setup.bash
+[16.106s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/local_setup.sh
+[16.106s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/local_setup.zsh
+[16.107s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/local_setup.dsv
+[16.107s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/package.dsv
+[16.108s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/ament_index/resource_index/packages/service_robot_system
+[16.109s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/export_service_robot_system__rosidl_generator_cExport.cmake
+[16.111s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/export_service_robot_system__rosidl_generator_cExport-noconfig.cmake
+[16.112s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/export_service_robot_system__rosidl_typesupport_fastrtps_cExport.cmake
+[16.112s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/export_service_robot_system__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[16.112s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/export_service_robot_system__rosidl_generator_cppExport.cmake
+[16.112s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/export_service_robot_system__rosidl_typesupport_fastrtps_cppExport.cmake
+[16.112s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/export_service_robot_system__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[16.113s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/service_robot_system__rosidl_typesupport_introspection_cExport.cmake
+[16.113s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/service_robot_system__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[16.114s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/service_robot_system__rosidl_typesupport_cExport.cmake
+[16.114s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/service_robot_system__rosidl_typesupport_cExport-noconfig.cmake
+[16.114s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/service_robot_system__rosidl_typesupport_introspection_cppExport.cmake
+[16.115s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/service_robot_system__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[16.115s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/service_robot_system__rosidl_typesupport_cppExport.cmake
+[16.119s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/service_robot_system__rosidl_typesupport_cppExport-noconfig.cmake
+[16.119s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/export_service_robot_system__rosidl_generator_pyExport.cmake
+[16.120s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/export_service_robot_system__rosidl_generator_pyExport-noconfig.cmake
+[16.120s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/rosidl_cmake-extras.cmake
+[16.123s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/ament_cmake_export_dependencies-extras.cmake
+[16.123s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/ament_cmake_export_include_directories-extras.cmake
+[16.123s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/ament_cmake_export_libraries-extras.cmake
+[16.124s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/ament_cmake_export_targets-extras.cmake
+[16.124s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[16.124s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[16.124s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/service_robot_systemConfig.cmake
+[16.126s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/cmake/service_robot_systemConfig-version.cmake
+[16.126s] -- Installing: /home/ros2/ROS/install/service_robot_system/share/service_robot_system/package.xml
+[16.131s] Invoked command in '/home/ros2/ROS/build/service_robot_system' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ros2/ROS/build/service_robot_system

@@ -1,0 +1,100 @@
+CMake Error at CMakeLists.txt:61 (add_executable):
+  Target "navigation_controller_node" links to target "std_msgs::std_msgs"
+  but the target was not found.  Perhaps a find_package() call is missing for
+  an IMPORTED target, or an ALIAS target is missing?
+
+
+CMake Error at CMakeLists.txt:61 (add_executable):
+  Target "navigation_controller_node" links to target
+  "geometry_msgs::geometry_msgs" but the target was not found.  Perhaps a
+  find_package() call is missing for an IMPORTED target, or an ALIAS target
+  is missing?
+
+
+CMake Error at CMakeLists.txt:61 (add_executable):
+  Target "navigation_controller_node" links to target "nav2_msgs::nav2_msgs"
+  but the target was not found.  Perhaps a find_package() call is missing for
+  an IMPORTED target, or an ALIAS target is missing?
+
+
+CMake Error at CMakeLists.txt:61 (add_executable):
+  Target "navigation_controller_node" links to target
+  "sensor_msgs::sensor_msgs" but the target was not found.  Perhaps a
+  find_package() call is missing for an IMPORTED target, or an ALIAS target
+  is missing?
+
+
+CMake Error at CMakeLists.txt:78 (add_executable):
+  Target "object_detector_node" links to target "std_msgs::std_msgs" but the
+  target was not found.  Perhaps a find_package() call is missing for an
+  IMPORTED target, or an ALIAS target is missing?
+
+
+CMake Error at CMakeLists.txt:78 (add_executable):
+  Target "object_detector_node" links to target
+  "geometry_msgs::geometry_msgs" but the target was not found.  Perhaps a
+  find_package() call is missing for an IMPORTED target, or an ALIAS target
+  is missing?
+
+
+CMake Error at CMakeLists.txt:78 (add_executable):
+  Target "object_detector_node" links to target "nav2_msgs::nav2_msgs" but
+  the target was not found.  Perhaps a find_package() call is missing for an
+  IMPORTED target, or an ALIAS target is missing?
+
+
+CMake Error at CMakeLists.txt:78 (add_executable):
+  Target "object_detector_node" links to target "sensor_msgs::sensor_msgs"
+  but the target was not found.  Perhaps a find_package() call is missing for
+  an IMPORTED target, or an ALIAS target is missing?
+
+
+CMake Error at CMakeLists.txt:94 (add_executable):
+  Target "task_executor_node" links to target "std_msgs::std_msgs" but the
+  target was not found.  Perhaps a find_package() call is missing for an
+  IMPORTED target, or an ALIAS target is missing?
+
+
+CMake Error at CMakeLists.txt:94 (add_executable):
+  Target "task_executor_node" links to target "geometry_msgs::geometry_msgs"
+  but the target was not found.  Perhaps a find_package() call is missing for
+  an IMPORTED target, or an ALIAS target is missing?
+
+
+CMake Error at CMakeLists.txt:94 (add_executable):
+  Target "task_executor_node" links to target "nav2_msgs::nav2_msgs" but the
+  target was not found.  Perhaps a find_package() call is missing for an
+  IMPORTED target, or an ALIAS target is missing?
+
+
+CMake Error at CMakeLists.txt:94 (add_executable):
+  Target "task_executor_node" links to target "sensor_msgs::sensor_msgs" but
+  the target was not found.  Perhaps a find_package() call is missing for an
+  IMPORTED target, or an ALIAS target is missing?
+
+
+CMake Error at CMakeLists.txt:110 (add_executable):
+  Target "task_scheduler_node" links to target "std_msgs::std_msgs" but the
+  target was not found.  Perhaps a find_package() call is missing for an
+  IMPORTED target, or an ALIAS target is missing?
+
+
+CMake Error at CMakeLists.txt:110 (add_executable):
+  Target "task_scheduler_node" links to target "geometry_msgs::geometry_msgs"
+  but the target was not found.  Perhaps a find_package() call is missing for
+  an IMPORTED target, or an ALIAS target is missing?
+
+
+CMake Error at CMakeLists.txt:110 (add_executable):
+  Target "task_scheduler_node" links to target "nav2_msgs::nav2_msgs" but the
+  target was not found.  Perhaps a find_package() call is missing for an
+  IMPORTED target, or an ALIAS target is missing?
+
+
+CMake Error at CMakeLists.txt:110 (add_executable):
+  Target "task_scheduler_node" links to target "sensor_msgs::sensor_msgs" but
+  the target was not found.  Perhaps a find_package() call is missing for an
+  IMPORTED target, or an ALIAS target is missing?
+
+
+CMake Generate step failed.  Build files cannot be regenerated correctly.

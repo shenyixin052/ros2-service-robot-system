@@ -1,0 +1,311 @@
+In file included from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:36:98: error: ‘ExecuteTask’ was not declared in this scope; did you mean ‘service_robot_system::action::ExecuteTask’?
+   36 |   void goal_response_callback(std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<ExecuteTask>>> future);
+      |                                                                                                  ^~~~~~~~~~~
+      |                                                                                                  service_robot_system::action::ExecuteTask
+In file included from /home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/execute_task.hpp:7,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:11,
+                 from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:
+/home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/detail/execute_task__struct.hpp:1086:28: note: ‘service_robot_system::action::ExecuteTask’ declared here
+ 1086 | typedef struct ExecuteTask ExecuteTask;
+      |                            ^~~~~~~~~~~
+In file included from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:36:98: error: template argument 1 is invalid
+   36 |   void goal_response_callback(std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<ExecuteTask>>> future);
+      |                                                                                                  ^~~~~~~~~~~
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:36:109: error: template argument 1 is invalid
+   36 |   void goal_response_callback(std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<ExecuteTask>>> future);
+      |                                                                                                             ^~
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:36:111: error: template argument 1 is invalid
+   36 |   void goal_response_callback(std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<ExecuteTask>>> future);
+      |                                                                                                               ^
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:37:58: error: ‘ExecuteTask’ was not declared in this scope; did you mean ‘service_robot_system::action::ExecuteTask’?
+   37 |   void feedback_callback(rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr, const std::shared_ptr<const ExecuteTask::Feedback> feedback);
+      |                                                          ^~~~~~~~~~~
+      |                                                          service_robot_system::action::ExecuteTask
+In file included from /home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/execute_task.hpp:7,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:11,
+                 from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:
+/home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/detail/execute_task__struct.hpp:1086:28: note: ‘service_robot_system::action::ExecuteTask’ declared here
+ 1086 | typedef struct ExecuteTask ExecuteTask;
+      |                            ^~~~~~~~~~~
+In file included from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:37:69: error: template argument 1 is invalid
+   37 |   void feedback_callback(rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr, const std::shared_ptr<const ExecuteTask::Feedback> feedback);
+      |                                                                     ^
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:37:122: error: ISO C++ forbids declaration of ‘type name’ with no type [-fpermissive]
+   37 |   void feedback_callback(rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr, const std::shared_ptr<const ExecuteTask::Feedback> feedback);
+      |                                                                                                                          ^~
+In file included from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:37:132: error: template argument 1 is invalid
+   37 |   void feedback_callback(rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr, const std::shared_ptr<const ExecuteTask::Feedback> feedback);
+      |                                                                                                                                    ^
+In file included from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:37:122: error: ISO C++ forbids declaration of ‘type name’ with no type [-fpermissive]
+   37 |   void feedback_callback(rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr, const std::shared_ptr<const ExecuteTask::Feedback> feedback);
+      |                                                                                                                          ^~
+In file included from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:37:132: error: template argument 1 is invalid
+   37 |   void feedback_callback(rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr, const std::shared_ptr<const ExecuteTask::Feedback> feedback);
+      |                                                                                                                                    ^
+In file included from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:37:122: error: ISO C++ forbids declaration of ‘type name’ with no type [-fpermissive]
+   37 |   void feedback_callback(rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr, const std::shared_ptr<const ExecuteTask::Feedback> feedback);
+      |                                                                                                                          ^~
+In file included from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:37:132: error: template argument 1 is invalid
+   37 |   void feedback_callback(rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr, const std::shared_ptr<const ExecuteTask::Feedback> feedback);
+      |                                                                                                                                    ^
+In file included from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:37:89: error: invalid template-id
+   37 |   void feedback_callback(rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr, const std::shared_ptr<const ExecuteTask::Feedback> feedback);
+      |                                                                                         ^~~
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:37:122: error: ISO C++ forbids declaration of ‘type name’ with no type [-fpermissive]
+   37 |   void feedback_callback(rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr, const std::shared_ptr<const ExecuteTask::Feedback> feedback);
+      |                                                                                                                          ^~
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:37:105: error: expected primary-expression before ‘const’
+   37 |   void feedback_callback(rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr, const std::shared_ptr<const ExecuteTask::Feedback> feedback);
+      |                                                                                                         ^~~~~
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:37:105: error: expected ‘>’ before ‘const’
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:37:83: error: class template placeholder ‘std::shared_ptr’ not permitted in this context
+   37 |   void feedback_callback(rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr, const std::shared_ptr<const ExecuteTask::Feedback> feedback);
+      |                                                                                   ^~~~~
+In file included from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:38:62: error: ‘ExecuteTask’ was not declared in this scope; did you mean ‘service_robot_system::action::ExecuteTask’?
+   38 |   void result_callback(const rclcpp_action::ClientGoalHandle<ExecuteTask>::WrappedResult & result);
+      |                                                              ^~~~~~~~~~~
+      |                                                              service_robot_system::action::ExecuteTask
+In file included from /home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/execute_task.hpp:7,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:11,
+                 from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:
+/home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/detail/execute_task__struct.hpp:1086:28: note: ‘service_robot_system::action::ExecuteTask’ declared here
+ 1086 | typedef struct ExecuteTask ExecuteTask;
+      |                            ^~~~~~~~~~~
+In file included from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:38:73: error: template argument 1 is invalid
+   38 |   void result_callback(const rclcpp_action::ClientGoalHandle<ExecuteTask>::WrappedResult & result);
+      |                                                                         ^
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:38:90: error: expected ‘,’ or ‘...’ before ‘&’ token
+   38 |   void result_callback(const rclcpp_action::ClientGoalHandle<ExecuteTask>::WrappedResult & result);
+      |                                                                                          ^
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:44:25: error: ‘ExecuteTask’ was not declared in this scope; did you mean ‘service_robot_system::action::ExecuteTask’?
+   44 |   rclcpp_action::Client<ExecuteTask>::SharedPtr execute_task_client_;
+      |                         ^~~~~~~~~~~
+      |                         service_robot_system::action::ExecuteTask
+In file included from /home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/execute_task.hpp:7,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:11,
+                 from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:
+/home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/detail/execute_task__struct.hpp:1086:28: note: ‘service_robot_system::action::ExecuteTask’ declared here
+ 1086 | typedef struct ExecuteTask ExecuteTask;
+      |                            ^~~~~~~~~~~
+In file included from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:44:36: error: template argument 1 is invalid
+   44 |   rclcpp_action::Client<ExecuteTask>::SharedPtr execute_task_client_;
+      |                                    ^
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:44:39: error: expected ‘;’ at end of member declaration
+   44 |   rclcpp_action::Client<ExecuteTask>::SharedPtr execute_task_client_;
+      |                                       ^~~~~~~~~
+      |                                                ;
+/home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:44:49: error: ‘execute_task_client_’ does not name a type
+   44 |   rclcpp_action::Client<ExecuteTask>::SharedPtr execute_task_client_;
+      |                                                 ^~~~~~~~~~~~~~~~~~~~
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp: In member function ‘virtual rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface::CallbackReturn service_robot_system::TaskSchedulerNode::on_configure(const rclcpp_lifecycle::State&)’:
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:34:45: error: ‘class rclcpp::Parameter’ has no member named ‘as’
+   34 |     task_list_ = get_parameter("task_list").as<std::vector<std::string>>();
+      |                                             ^~
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:34:71: error: expected primary-expression before ‘>’ token
+   34 |     task_list_ = get_parameter("task_list").as<std::vector<std::string>>();
+      |                                                                       ^~
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:34:74: error: expected primary-expression before ‘)’ token
+   34 |     task_list_ = get_parameter("task_list").as<std::vector<std::string>>();
+      |                                                                          ^
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:46:3: error: ‘execute_task_client_’ was not declared in this scope; did you mean ‘execute_task_sequence’?
+   46 |   execute_task_client_ = rclcpp_action::create_client<ExecuteTask>(this, "execute_task");
+      |   ^~~~~~~~~~~~~~~~~~~~
+      |   execute_task_sequence
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:46:55: error: ‘ExecuteTask’ was not declared in this scope; did you mean ‘service_robot_system::action::ExecuteTask’?
+   46 |   execute_task_client_ = rclcpp_action::create_client<ExecuteTask>(this, "execute_task");
+      |                                                       ^~~~~~~~~~~
+      |                                                       service_robot_system::action::ExecuteTask
+In file included from /home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/execute_task.hpp:7,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:11,
+                 from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:
+/home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/detail/execute_task__struct.hpp:1086:28: note: ‘service_robot_system::action::ExecuteTask’ declared here
+ 1086 | typedef struct ExecuteTask ExecuteTask;
+      |                            ^~~~~~~~~~~
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:46:67: error: no matching function for call to ‘create_client<<expression error> >(service_robot_system::TaskSchedulerNode*, const char [13])’
+   46 |   execute_task_client_ = rclcpp_action::create_client<ExecuteTask>(this, "execute_task");
+      |                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~
+In file included from /opt/ros/humble/include/rclcpp_action/rclcpp_action/rclcpp_action.hpp:38,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:6,
+                 from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:
+/opt/ros/humble/include/rclcpp_action/rclcpp_action/create_client.hpp:44:1: note: candidate: ‘template<class ActionT> typename rclcpp_action::Client<ActionT>::SharedPtr rclcpp_action::create_client(rclcpp::node_interfaces::NodeBaseInterface::SharedPtr, rclcpp::node_interfaces::NodeGraphInterface::SharedPtr, rclcpp::node_interfaces::NodeLoggingInterface::SharedPtr, rclcpp::node_interfaces::NodeWaitablesInterface::SharedPtr, const string&, rclcpp::CallbackGroup::SharedPtr, const rcl_action_client_options_t&)’
+   44 | create_client(
+      | ^~~~~~~~~~~~~
+/opt/ros/humble/include/rclcpp_action/rclcpp_action/create_client.hpp:44:1: note:   template argument deduction/substitution failed:
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:46:67: error: template argument 1 is invalid
+   46 |   execute_task_client_ = rclcpp_action::create_client<ExecuteTask>(this, "execute_task");
+      |                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~
+In file included from /opt/ros/humble/include/rclcpp_action/rclcpp_action/rclcpp_action.hpp:38,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:6,
+                 from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:
+/opt/ros/humble/include/rclcpp_action/rclcpp_action/create_client.hpp:105:1: note: candidate: ‘template<class ActionT, class NodeT> typename rclcpp_action::Client<ActionT>::SharedPtr rclcpp_action::create_client(NodeT, const string&, rclcpp::CallbackGroup::SharedPtr, const rcl_action_client_options_t&)’
+  105 | create_client(
+      | ^~~~~~~~~~~~~
+/opt/ros/humble/include/rclcpp_action/rclcpp_action/create_client.hpp:105:1: note:   template argument deduction/substitution failed:
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:46:67: error: template argument 1 is invalid
+   46 |   execute_task_client_ = rclcpp_action::create_client<ExecuteTask>(this, "execute_task");
+      |                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp: In member function ‘virtual rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface::CallbackReturn service_robot_system::TaskSchedulerNode::on_cleanup(const rclcpp_lifecycle::State&)’:
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:73:3: error: ‘execute_task_client_’ was not declared in this scope; did you mean ‘execute_task_sequence’?
+   73 |   execute_task_client_.reset();
+      |   ^~~~~~~~~~~~~~~~~~~~
+      |   execute_task_sequence
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp: In member function ‘void service_robot_system::TaskSchedulerNode::execute_task_sequence()’:
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:84:8: error: ‘execute_task_client_’ was not declared in this scope; did you mean ‘execute_task_sequence’?
+   84 |   if (!execute_task_client_->wait_for_action_server(std::chrono::seconds(5))) {
+      |        ^~~~~~~~~~~~~~~~~~~~
+      |        execute_task_sequence
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:92:15: error: ‘ExecuteTask’ has not been declared
+   92 |   auto goal = ExecuteTask::Goal();
+      |               ^~~~~~~~~~~
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:97:50: error: ‘ExecuteTask’ was not declared in this scope; did you mean ‘service_robot_system::action::ExecuteTask’?
+   97 |   auto send_goal_options = rclcpp_action::Client<ExecuteTask>::SendGoalOptions();
+      |                                                  ^~~~~~~~~~~
+      |                                                  service_robot_system::action::ExecuteTask
+In file included from /home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/execute_task.hpp:7,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:11,
+                 from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:
+/home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/detail/execute_task__struct.hpp:1086:28: note: ‘service_robot_system::action::ExecuteTask’ declared here
+ 1086 | typedef struct ExecuteTask ExecuteTask;
+      |                            ^~~~~~~~~~~
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:97:61: error: template argument 1 is invalid
+   97 |   auto send_goal_options = rclcpp_action::Client<ExecuteTask>::SendGoalOptions();
+      |                                                             ^
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:105:3: error: ‘execute_task_client_’ was not declared in this scope; did you mean ‘execute_task_sequence’?
+  105 |   execute_task_client_->async_send_goal(goal, send_goal_options);
+      |   ^~~~~~~~~~~~~~~~~~~~
+      |   execute_task_sequence
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp: At global scope:
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:109:70: error: ‘ExecuteTask’ was not declared in this scope; did you mean ‘service_robot_system::action::ExecuteTask’?
+  109 |   std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<ExecuteTask>>> future)
+      |                                                                      ^~~~~~~~~~~
+      |                                                                      service_robot_system::action::ExecuteTask
+In file included from /home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/execute_task.hpp:7,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:11,
+                 from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:
+/home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/detail/execute_task__struct.hpp:1086:28: note: ‘service_robot_system::action::ExecuteTask’ declared here
+ 1086 | typedef struct ExecuteTask ExecuteTask;
+      |                            ^~~~~~~~~~~
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:109:70: error: template argument 1 is invalid
+  109 |   std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<ExecuteTask>>> future)
+      |                                                                      ^~~~~~~~~~~
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:109:81: error: template argument 1 is invalid
+  109 |   std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<ExecuteTask>>> future)
+      |                                                                                 ^~
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:109:83: error: template argument 1 is invalid
+  109 |   std::shared_future<std::shared_ptr<rclcpp_action::ClientGoalHandle<ExecuteTask>>> future)
+      |                                                                                   ^
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp: In member function ‘void service_robot_system::TaskSchedulerNode::goal_response_callback(int)’:
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:111:29: error: request for member ‘get’ in ‘future’, which is of non-class type ‘int’
+  111 |   auto goal_handle = future.get();
+      |                             ^~~
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp: At global scope:
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:121:35: error: ‘ExecuteTask’ was not declared in this scope; did you mean ‘service_robot_system::action::ExecuteTask’?
+  121 |   rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr,
+      |                                   ^~~~~~~~~~~
+      |                                   service_robot_system::action::ExecuteTask
+In file included from /home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/execute_task.hpp:7,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:11,
+                 from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:
+/home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/detail/execute_task__struct.hpp:1086:28: note: ‘service_robot_system::action::ExecuteTask’ declared here
+ 1086 | typedef struct ExecuteTask ExecuteTask;
+      |                            ^~~~~~~~~~~
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:121:46: error: template argument 1 is invalid
+  121 |   rclcpp_action::ClientGoalHandle<ExecuteTask>::SharedPtr,
+      |                                              ^
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:122:42: error: ISO C++ forbids declaration of ‘type name’ with no type [-fpermissive]
+  122 |   const std::shared_ptr<const ExecuteTask::Feedback> feedback)
+      |                                          ^~
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:122:52: error: template argument 1 is invalid
+  122 |   const std::shared_ptr<const ExecuteTask::Feedback> feedback)
+      |                                                    ^
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:122:42: error: ISO C++ forbids declaration of ‘type name’ with no type [-fpermissive]
+  122 |   const std::shared_ptr<const ExecuteTask::Feedback> feedback)
+      |                                          ^~
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:122:52: error: template argument 1 is invalid
+  122 |   const std::shared_ptr<const ExecuteTask::Feedback> feedback)
+      |                                                    ^
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:122:42: error: ISO C++ forbids declaration of ‘type name’ with no type [-fpermissive]
+  122 |   const std::shared_ptr<const ExecuteTask::Feedback> feedback)
+      |                                          ^~
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:122:52: error: template argument 1 is invalid
+  122 |   const std::shared_ptr<const ExecuteTask::Feedback> feedback)
+      |                                                    ^
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:122:9: error: invalid template-id
+  122 |   const std::shared_ptr<const ExecuteTask::Feedback> feedback)
+      |         ^~~
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:122:42: error: ISO C++ forbids declaration of ‘type name’ with no type [-fpermissive]
+  122 |   const std::shared_ptr<const ExecuteTask::Feedback> feedback)
+      |                                          ^~
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:122:25: error: expected primary-expression before ‘const’
+  122 |   const std::shared_ptr<const ExecuteTask::Feedback> feedback)
+      |                         ^~~~~
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:122:25: error: expected ‘>’ before ‘const’
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:122:3: error: class template placeholder ‘std::shared_ptr’ not permitted in this context
+  122 |   const std::shared_ptr<const ExecuteTask::Feedback> feedback)
+      |   ^~~~~
+In file included from /opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40,
+                 from /opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24,
+                 from /opt/ros/humble/include/rclcpp_lifecycle/rclcpp_lifecycle/lifecycle_node.hpp:55,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:4,
+                 from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp: In member function ‘void service_robot_system::TaskSchedulerNode::feedback_callback(...)’:
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:125:5: error: ‘feedback’ was not declared in this scope
+  125 |     feedback->progress_percent, feedback->current_step.c_str());
+      |     ^~~~~~~~
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp: At global scope:
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:129:41: error: ‘ExecuteTask’ was not declared in this scope; did you mean ‘service_robot_system::action::ExecuteTask’?
+  129 |   const rclcpp_action::ClientGoalHandle<ExecuteTask>::WrappedResult & result)
+      |                                         ^~~~~~~~~~~
+      |                                         service_robot_system::action::ExecuteTask
+In file included from /home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/execute_task.hpp:7,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:11,
+                 from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:
+/home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/detail/execute_task__struct.hpp:1086:28: note: ‘service_robot_system::action::ExecuteTask’ declared here
+ 1086 | typedef struct ExecuteTask ExecuteTask;
+      |                            ^~~~~~~~~~~
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:129:52: error: template argument 1 is invalid
+  129 |   const rclcpp_action::ClientGoalHandle<ExecuteTask>::WrappedResult & result)
+      |                                                    ^
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:129:69: error: expected ‘,’ or ‘...’ before ‘&’ token
+  129 |   const rclcpp_action::ClientGoalHandle<ExecuteTask>::WrappedResult & result)
+      |                                                                     ^
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp: In member function ‘void service_robot_system::TaskSchedulerNode::result_callback(int)’:
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:131:7: error: ‘result’ was not declared in this scope
+  131 |   if (result.code == rclcpp_action::ResultCode::SUCCEEDED) {
+      |       ^~~~~~
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:137:19: error: ‘ExecuteTask’ has not been declared
+  137 |       auto goal = ExecuteTask::Goal();
+      |                   ^~~~~~~~~~~
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:140:54: error: ‘ExecuteTask’ was not declared in this scope; did you mean ‘service_robot_system::action::ExecuteTask’?
+  140 |       auto send_goal_options = rclcpp_action::Client<ExecuteTask>::SendGoalOptions();
+      |                                                      ^~~~~~~~~~~
+      |                                                      service_robot_system::action::ExecuteTask
+In file included from /home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/execute_task.hpp:7,
+                 from /home/ros2/ROS/src/service_robot_system/include/service_robot_system/task_scheduler_node.hpp:11,
+                 from /home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:1:
+/home/ros2/ROS/build/service_robot_system/rosidl_generator_cpp/service_robot_system/action/detail/execute_task__struct.hpp:1086:28: note: ‘service_robot_system::action::ExecuteTask’ declared here
+ 1086 | typedef struct ExecuteTask ExecuteTask;
+      |                            ^~~~~~~~~~~
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:140:65: error: template argument 1 is invalid
+  140 |       auto send_goal_options = rclcpp_action::Client<ExecuteTask>::SendGoalOptions();
+      |                                                                 ^
+/home/ros2/ROS/src/service_robot_system/src/task_scheduler_node.cpp:148:7: error: ‘execute_task_client_’ was not declared in this scope; did you mean ‘execute_task_sequence’?
+  148 |       execute_task_client_->async_send_goal(goal, send_goal_options);
+      |       ^~~~~~~~~~~~~~~~~~~~
+      |       execute_task_sequence
+gmake[2]: *** [CMakeFiles/task_scheduler_node.dir/build.make:76：CMakeFiles/task_scheduler_node.dir/src/task_scheduler_node.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:699：CMakeFiles/task_scheduler_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

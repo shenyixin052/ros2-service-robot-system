@@ -1,0 +1,40 @@
+[0.023s] Invoking command in '/home/ros2/ROS/build/service_robot_system': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS/build/service_robot_system -- -j2 -l2
+[0.224s] [  1%] Built target service_robot_system__rs
+[0.257s] [ 10%] Built target service_robot_system__rosidl_generator_c
+[0.310s] [ 12%] Built target service_robot_system__cpp
+[0.387s] [ 12%] Built target ament_cmake_python_copy_service_robot_system
+[0.434s] [ 21%] Built target service_robot_system__rosidl_typesupport_fastrtps_c
+[0.518s] [ 30%] Built target service_robot_system__rosidl_typesupport_fastrtps_cpp
+[0.551s] [ 39%] Built target service_robot_system__rosidl_typesupport_introspection_c
+[0.600s] [ 48%] Built target service_robot_system__rosidl_typesupport_c
+[0.682s] [ 66%] Built target service_robot_system__rosidl_typesupport_cpp
+[0.682s] [ 66%] Built target service_robot_system__rosidl_typesupport_introspection_cpp
+[0.765s] Consolidate compiler generated dependencies of target navigation_controller_node
+[0.852s] [ 69%] Built target navigation_controller_node
+[0.935s] Consolidate compiler generated dependencies of target object_detector_node
+[1.027s] [ 71%] Building CXX object CMakeFiles/object_detector_node.dir/src/object_detector_node.cpp.o
+[1.401s] running egg_info
+[1.403s] writing service_robot_system.egg-info/PKG-INFO
+[1.405s] writing dependency_links to service_robot_system.egg-info/dependency_links.txt
+[1.411s] writing top-level names to service_robot_system.egg-info/top_level.txt
+[1.416s] reading manifest file 'service_robot_system.egg-info/SOURCES.txt'
+[1.419s] writing manifest file 'service_robot_system.egg-info/SOURCES.txt'
+[1.519s] [ 71%] Built target ament_cmake_python_build_service_robot_system_egg
+[1.585s] Consolidate compiler generated dependencies of target task_executor_node
+[1.636s] [ 75%] Built target task_executor_node
+[1.742s] [ 78%] Built target task_scheduler_node
+[1.818s] [ 78%] Built target service_robot_system
+[1.901s] [ 80%] Built target service_robot_system__py
+[1.988s] [ 87%] Built target service_robot_system__rosidl_generator_py
+[2.069s] [ 91%] Built target service_robot_system__rosidl_typesupport_fastrtps_c__pyext
+[2.106s] In file included from /home/ros2/ROS/src/service_robot_system/src/object_detector_node.cpp:1:
+[2.106s] /home/ros2/ROS/src/service_robot_system/include/service_robot_system/object_detector_node.hpp:7:10: fatal error: visualization_msgs/msg/marker_array.hpp: 没有那个文件或目录
+[2.107s]     7 | #include <visualization_msgs/msg/marker_array.hpp>
+[2.107s]       |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[2.107s] compilation terminated.
+[2.125s] gmake[2]: *** [CMakeFiles/object_detector_node.dir/build.make:76：CMakeFiles/object_detector_node.dir/src/object_detector_node.cpp.o] 错误 1
+[2.125s] gmake[1]: *** [CMakeFiles/Makefile2:645：CMakeFiles/object_detector_node.dir/all] 错误 2
+[2.125s] gmake[1]: *** 正在等待未完成的任务....
+[2.164s] [ 94%] Built target service_robot_system__rosidl_typesupport_introspection_c__pyext
+[2.170s] gmake: *** [Makefile:146：all] 错误 2
+[2.179s] Invoked command in '/home/ros2/ROS/build/service_robot_system' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ros2/ROS/build/service_robot_system -- -j2 -l2

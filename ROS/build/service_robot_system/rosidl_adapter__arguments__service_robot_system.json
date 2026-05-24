@@ -1,0 +1,8 @@
+{
+  "package_name": "service_robot_system",
+  "non_idl_tuples": [
+    "/home/ros2/ROS/src/service_robot_system:action/NavigateToPose.action",
+    "/home/ros2/ROS/src/service_robot_system:action/ExecuteTask.action",
+    "/home/ros2/ROS/src/service_robot_system:msg/ObjectPosition.msg"
+  ]
+}

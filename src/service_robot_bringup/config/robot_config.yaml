@@ -1,0 +1,39 @@
+service_robot:
+  task_list:
+    - go_to_kitchen
+    - detect_red_box
+    - go_to_living_room
+    - detect_blue_box
+
+  locations:
+    kitchen:
+      x: 2.0
+      y: 1.0
+      z: 0.0
+      yaw: 0.0
+    living_room:
+      x: -1.0
+      y: 2.0
+      z: 0.0
+      yaw: 1.57
+    bedroom:
+      x: 3.0
+      y: -2.0
+      z: 0.0
+      yaw: 3.14
+
+  navigation:
+    timeout: 120.0
+    distance_threshold: 0.3
+    linear_speed: 0.5
+    angular_speed: 0.5
+
+  vision:
+    target_color: red
+    detection_timeout: 15.0
+    min_contour_area: 500
+    confidence_threshold: 0.5
+
+  task_execution:
+    delay_between_tasks: 2.0
+    retry_count: 3

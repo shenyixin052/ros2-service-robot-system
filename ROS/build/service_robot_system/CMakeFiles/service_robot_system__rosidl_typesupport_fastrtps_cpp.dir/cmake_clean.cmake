@@ -1,0 +1,21 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/service_robot_system__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/service_robot_system/action/detail/dds_fastrtps/execute_task__type_support.cpp.o"
+  "CMakeFiles/service_robot_system__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/service_robot_system/action/detail/dds_fastrtps/execute_task__type_support.cpp.o.d"
+  "CMakeFiles/service_robot_system__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/service_robot_system/action/detail/dds_fastrtps/navigate_to_pose__type_support.cpp.o"
+  "CMakeFiles/service_robot_system__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/service_robot_system/action/detail/dds_fastrtps/navigate_to_pose__type_support.cpp.o.d"
+  "CMakeFiles/service_robot_system__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/service_robot_system/msg/detail/dds_fastrtps/object_position__type_support.cpp.o"
+  "CMakeFiles/service_robot_system__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/service_robot_system/msg/detail/dds_fastrtps/object_position__type_support.cpp.o.d"
+  "libservice_robot_system__rosidl_typesupport_fastrtps_cpp.pdb"
+  "libservice_robot_system__rosidl_typesupport_fastrtps_cpp.so"
+  "rosidl_typesupport_fastrtps_cpp/service_robot_system/action/detail/dds_fastrtps/execute_task__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/service_robot_system/action/detail/dds_fastrtps/navigate_to_pose__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/service_robot_system/action/detail/execute_task__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/service_robot_system/action/detail/navigate_to_pose__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/service_robot_system/msg/detail/dds_fastrtps/object_position__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/service_robot_system/msg/detail/object_position__rosidl_typesupport_fastrtps_cpp.hpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/service_robot_system__rosidl_typesupport_fastrtps_cpp.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()
